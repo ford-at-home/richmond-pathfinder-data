@@ -29,7 +29,8 @@ export const Route = createFileRoute("/feedback")({
       { property: "og:title", content: "Feedback — Richmond Workforce Transition" },
       {
         property: "og:description",
-        content: "Send a correction, question, or comment about the Richmond VA MSA workforce transition data.",
+        content:
+          "Send a correction, question, or comment about the Richmond VA MSA workforce transition data.",
       },
     ],
   }),
@@ -79,7 +80,7 @@ function FeedbackPage() {
   }
 
   return (
-    <main id="main">
+    <div>
       <PageHeader
         eyebrow="Contact"
         title="Feedback"
@@ -150,6 +151,6 @@ function FeedbackPage() {
           published on the site. Providing a name or email is optional.
         </p>
       </ProseContainer>
-    </main>
+    </div>
   );
 }

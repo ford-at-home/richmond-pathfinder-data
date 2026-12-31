@@ -45,3 +45,14 @@ export const primaryNav: NavItem[] = [
     description: "Send a correction, question, or comment about this project.",
   },
 ];
+
+/**
+ * Which menu item a page belongs under, so the menu shows where the reader is
+ * on every page and not only on the four it links to.
+ */
+export function sectionOf(pathname: string): string {
+  if (pathname === "/" || pathname.startsWith("/job/")) return "/";
+  if (pathname.startsWith("/routes")) return "/routes";
+  if (pathname.startsWith("/feedback")) return "/feedback";
+  return "/research";
+}

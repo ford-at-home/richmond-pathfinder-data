@@ -1,12 +1,16 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { primaryNav, siteConfig } from "@/config/site";
+import { primaryNav, sectionOf, siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const pathname = useLocation({ select: (l) => l.pathname });
+  const section = sectionOf(pathname);
+  const current = (to: string) =>
+    to !== section ? undefined : pathname === to ? ("page" as const) : ("true" as const);
 
   useEffect(() => {
     if (!open) return;
@@ -42,25 +46,20 @@ export function SiteHeader() {
             <Link
               key={item.to}
               to={item.to}
-              activeOptions={{ exact: item.to === "/" }}
-              className="relative flex items-center px-3.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
-              activeProps={{
-                className: "text-foreground",
-                "aria-current": "page",
-              }}
-            >
-              {({ isActive }) => (
-                <>
-                  <span>{item.label}</span>
-                  <span
-                    aria-hidden="true"
-                    className={cn(
-                      "absolute inset-x-3 bottom-0 h-[2px] transition-colors",
-                      isActive ? "bg-foreground" : "bg-transparent",
-                    )}
-                  />
-                </>
+              aria-current={current(item.to)}
+              className={cn(
+                "relative flex items-center px-3.5 text-sm transition-colors hover:text-foreground",
+                item.to === section ? "text-foreground" : "text-muted-foreground",
               )}
+            >
+              <span>{item.label}</span>
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "absolute inset-x-3 bottom-0 h-[2px] transition-colors",
+                  item.to === section ? "bg-foreground" : "bg-transparent",
+                )}
+              />
             </Link>
           ))}
         </nav>
@@ -92,12 +91,16 @@ export function SiteHeader() {
               <li key={item.to} className="border-b border-border last:border-b-0">
                 <Link
                   to={item.to}
-                  activeOptions={{ exact: item.to === "/" }}
+                  aria-current={current(item.to)}
                   onClick={() => setOpen(false)}
                   className="block py-3 text-sm text-foreground"
-                  activeProps={{ className: "text-foreground", "aria-current": "page" }}
                 >
-                  <span className="font-medium">{item.label}</span>
+                  <span className="font-medium">
+                    {item.label}
+                    {item.to === section ? (
+                      <span className="ml-2 annotation font-normal">You are here</span>
+                    ) : null}
+                  </span>
                   <span className="mt-0.5 block annotation">{item.description}</span>
                 </Link>
               </li>

@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
 import { useMemo, useState } from "react";
 
 import { DataTable, FilterBar, FilterGroup, VisualizationFrame } from "@/components/data";
@@ -58,6 +59,7 @@ function TransitionMapPage() {
   return (
     <ProseContainer width="wide">
       <PageHeader
+        trail={EVIDENCE_TRAIL}
         eyebrow="Section 01"
         title="Transition Map"
         lead="This table is the analysis screen for declining jobs. To look up an exposed starting job, use Find your job."

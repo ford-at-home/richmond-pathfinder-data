@@ -1,8 +1,15 @@
 import { Link } from "@tanstack/react-router";
 
-import { SELF_STUDY_CAVEAT, type SelfStudyOption } from "@/content/bridge";
+import { InfoNote } from "@/components/page/InfoNote";
+import {
+  buildId,
+  isDefaultGate,
+  SELF_STUDY_CAVEAT,
+  type SelfStudyOption,
+  type Training,
+} from "@/content/bridge";
 import { claimFor, LABEL_ON_SCREEN, type Claimed } from "@/content/claims";
-import type { RouteCard } from "@/content/screen/card";
+import { leadAndRest, type RouteCard } from "@/content/screen/card";
 
 /** The reader-facing weight of a claim. OPEN has none: the empty state carries its own reason. */
 function Weight({ of }: { of: Claimed }) {
@@ -37,9 +44,59 @@ function FreeToStart({ options }: { options: SelfStudyOption[] }) {
           </li>
         ))}
       </ul>
-      <p className="mt-2 annotation">{SELF_STUDY_CAVEAT.text}</p>
     </div>
   );
+}
+
+/**
+ * How each skill family is built, once per screen. Every row that asks for a
+ * family links here instead of carrying its own copy.
+ */
+export function BuildSkills({ build }: { build: Training[] }) {
+  const anyFree = build.some((t) => t.selfStudy.length > 0);
+  return (
+    <section aria-labelledby="build">
+      <h2 id="build" className="font-display text-lg font-semibold text-foreground">
+        Ways to build the skills
+      </h2>
+      <div className="mt-2 max-w-2xl">
+        {build.map((training) => (
+          <details
+            key={training.group}
+            id={buildId(training)}
+            className="border-t border-border first:border-t-0"
+          >
+            <summary className="cursor-pointer py-3 font-medium text-foreground">
+              {training.group}
+            </summary>
+            <div className="pb-5">
+              <p className="text-sm leading-relaxed text-muted-foreground">{training.detail}</p>
+              {training.options.length > 0 ? (
+                <ul className="mt-2 list-disc space-y-1 pl-5 annotation">
+                  {training.options.map((o) => (
+                    <li key={o.name}>
+                      {o.name} — {o.provider} · {o.cost} · {o.scope}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              <Weight of={{ text: training.detail, claim: training.claim }} />
+              {training.selfStudy.length > 0 ? <FreeToStart options={training.selfStudy} /> : null}
+            </div>
+          </details>
+        ))}
+        {anyFree ? (
+          <p className="border-t border-border pt-4 annotation">{SELF_STUDY_CAVEAT.text}</p>
+        ) : null}
+      </div>
+    </section>
+  );
+}
+
+/** A row's link lands on a folded entry, so the click unfolds it first. */
+function openEntry(id: string) {
+  const entry = document.getElementById(id);
+  if (entry instanceof HTMLDetailsElement) entry.open = true;
 }
 
 function WhatItTakes({ route }: { route: RouteCard }) {
@@ -55,12 +112,20 @@ function WhatItTakes({ route }: { route: RouteCard }) {
       </summary>
 
       <div className="mt-4 border-l-2 border-border pl-4">
-        {bridge.gate.need.map((block) => (
-          <div key={block.text} className="mt-3 first:mt-0">
-            <p className="text-sm leading-relaxed text-foreground">{block.text}</p>
-            <Weight of={block} />
-          </div>
-        ))}
+        {isDefaultGate(bridge.gate) ? (
+          <p className="text-sm text-foreground">
+            <InfoNote label="License or degree: none named here">
+              {sentences(bridge.gate.need)}
+            </InfoNote>
+          </p>
+        ) : (
+          bridge.gate.need.map((block) => (
+            <div key={block.text} className="mt-3 first:mt-0">
+              <p className="text-sm leading-relaxed text-foreground">{block.text}</p>
+              <Weight of={block} />
+            </div>
+          ))
+        )}
 
         {bridge.course ? (
           <div className="mt-5">
@@ -77,26 +142,36 @@ function WhatItTakes({ route }: { route: RouteCard }) {
           </div>
         ) : null}
 
-        {bridge.training.map(({ training, skills }) => (
-          <div key={training.group} className="mt-5">
-            <p className="label-sm">{training.group}</p>
-            <p className="mt-1 text-sm text-foreground">{skills.join(", ")}</p>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{training.detail}</p>
-            {training.options.length > 0 ? (
-              <ul className="mt-2 list-disc space-y-1 pl-5 annotation">
-                {training.options.map((o) => (
-                  <li key={o.name}>
-                    {o.name} — {o.provider} · {o.cost} · {o.scope}
-                  </li>
-                ))}
-              </ul>
-            ) : null}
-            <Weight of={{ text: training.detail, claim: training.claim }} />
-            {training.selfStudy.length > 0 ? <FreeToStart options={training.selfStudy} /> : null}
+        {bridge.training.length > 0 ? (
+          <div className="mt-5">
+            <p className="label-sm">Skills to build</p>
+            <ul className="mt-1 space-y-1 text-sm text-foreground">
+              {bridge.training.map(({ training, skills }) => (
+                <li key={training.group}>
+                  {skills.join(", ")}.{" "}
+                  <a
+                    href={`#${buildId(training)}`}
+                    onClick={() => openEntry(buildId(training))}
+                    className="editorial-link inline-block py-1"
+                  >
+                    {training.group}: ways to build it
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
-        ))}
+        ) : null}
       </div>
     </details>
+  );
+}
+
+function AiUse({ of }: { of: Claimed }) {
+  const { lead, rest } = leadAndRest(of);
+  return (
+    <p className="mt-1 annotation">
+      {lead} {rest ? <InfoNote label="What that means">{rest}</InfoNote> : null}
+    </p>
   );
 }
 
@@ -120,7 +195,7 @@ export function DestinationList({ routes }: { routes: RouteCard[] }) {
             {r.different ? (
               <p className="mt-1 text-sm text-foreground">{r.different.text}</p>
             ) : null}
-            {r.aiUse ? <p className="mt-1 annotation">{r.aiUse.text}</p> : null}
+            {r.aiUse ? <AiUse of={r.aiUse} /> : null}
             {r.tested ? <p className="mt-2 text-sm text-foreground">{r.tested.text}</p> : null}
             {r.shrinking ? (
               <p className="mt-2 text-sm text-foreground">{r.shrinking.text}</p>

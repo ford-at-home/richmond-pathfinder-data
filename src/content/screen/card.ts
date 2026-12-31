@@ -1,4 +1,10 @@
-import { bridgeFor, bridgeSummary, routeDuration, type Bridge } from "@/content/bridge";
+import {
+  bridgeFor,
+  bridgeSummary,
+  routeDuration,
+  type Bridge,
+  type Training,
+} from "@/content/bridge";
 import type { Claimed } from "@/content/claims";
 import { inRoleFor, type InRole } from "@/content/inRole";
 import {
@@ -44,6 +50,11 @@ export type Card = {
   /** Present when at least one route exists. */
   routesIntro: Claimed | null;
   routes: RouteCard[];
+  /**
+   * Each skill family the routes ask for, once. A row names its skills and links
+   * here, so how a family is built is written one time per screen.
+   */
+  build: Training[];
   /** Empty state B, present only when there are no routes at all. */
   noRoutes: Claimed | null;
   stay: InRole;
@@ -132,6 +143,7 @@ const UNTESTED =
 
 export function cardFor(job: WorkforceOccupation): Card {
   const routes = sortDestinations(routesOf(job));
+  const cards = routes.map((d) => routeCard(job.soc, d));
 
   return {
     soc: job.soc,
@@ -156,7 +168,8 @@ export function cardFor(job: WorkforceOccupation): Card {
             claim: "onet.related",
           }
         : null,
-    routes: routes.map((d) => routeCard(job.soc, d)),
+    routes: cards,
+    build: [...new Set(cards.flatMap((r) => r.bridge.training.map((t) => t.training)))],
     noRoutes: routes.length === 0 ? EMPTY_ROUTES : null,
     stay: inRoleFor(job.soc),
   };
@@ -203,4 +216,14 @@ export function destinationCardFor(job: {
         : null,
     tested: testedInto(job.code),
   };
+}
+
+/**
+ * A claim's first sentence and whatever follows it. A list prints the first on
+ * every row and keeps the rest, which is the same on every row, behind a note.
+ */
+export function leadAndRest(claimed: Claimed): { lead: string; rest: string | null } {
+  const cut = claimed.text.search(/(?<=[.?!])\s+(?=[A-Z])/);
+  if (cut === -1) return { lead: claimed.text, rest: null };
+  return { lead: claimed.text.slice(0, cut), rest: claimed.text.slice(cut).trim() };
 }

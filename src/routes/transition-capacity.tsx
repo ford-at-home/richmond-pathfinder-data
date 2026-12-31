@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
 
 import { DataTable } from "@/components/data";
 import { LiveFigure } from "@/components/research/LiveFigure";
@@ -51,6 +52,7 @@ function TransitionCapacityPage() {
   return (
     <ProseContainer>
       <PageHeader
+        trail={EVIDENCE_TRAIL}
         eyebrow="Section 02"
         title="Transition Capacity"
         lead="The published report on whether shrinking jobs have a next step. The live map is Find your job."

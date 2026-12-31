@@ -2,8 +2,11 @@ import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
 
+import { Trail, type Crumb } from "@/components/page/Wayfinding";
+
 export function PageHeader({
   eyebrow,
+  trail,
   title,
   lead,
   meta,
@@ -11,6 +14,8 @@ export function PageHeader({
   className,
 }: {
   eyebrow?: string | undefined;
+  /** Links back up the site. Shown in place of the eyebrow. */
+  trail?: Crumb[] | undefined;
   title: string;
   lead?: string | undefined;
   meta?: { label: string; value: string }[] | undefined;
@@ -19,7 +24,7 @@ export function PageHeader({
 }) {
   return (
     <header className={cn("border-b-[5px] border-foreground pb-8 pt-10 md:pt-14", className)}>
-      {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
+      {trail ? <Trail crumbs={trail} /> : eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
       <h1 className="mt-3 page-title">{title}</h1>
       {lead ? <p className="mt-5 section-lead max-w-[66ch]">{lead}</p> : null}
       {meta && meta.length > 0 ? (

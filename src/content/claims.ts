@@ -156,17 +156,17 @@ export const CLAIMS = {
     reviewMonths: 12,
   },
   /**
-   * Nine of the 110 routes carry a length because a real programme is attached.
+   * Nine of the 110 routes carry a length because a real program is attached.
    * The other 101 carry a job-zone distance, which compares how much preparation
    * two occupations are rated as needing — not a schedule anyone publishes.
    * Printing the second as the first is how "2+ years" comes to look like a
-   * course you could enrol in, so they carry different claims and read
+   * course you could enroll in, so they carry different claims and read
    * differently on screen.
    */
   "course.published-length": {
     label: "REPORTED",
     basis:
-      "Published length of the training programme linked to this destination in the pinned slice",
+      "Published length of the training program linked to this destination in the pinned slice",
     retrieved: PINNED,
     priceStatus: "no price",
     reviewMonths: 6,
@@ -183,7 +183,7 @@ export const CLAIMS = {
   "map.open-door": {
     label: "MODELLED",
     basis:
-      "Destination rated at or below the origin's job zone with no training programme attached — nothing to finish before applying",
+      "Destination rated at or below the origin's job zone with no training program attached — nothing to finish before applying",
     retrieved: PINNED,
     priceStatus: "no price",
     reviewMonths: 12,
@@ -226,7 +226,7 @@ export const CLAIMS = {
   "gate.hired-on-work": {
     label: "MODELLED",
     basis:
-      "No licence found for this occupation; hiring practice inferred from the destination's job zone and the regional research",
+      "No license found for this occupation; hiring practice inferred from the destination's job zone and the regional research",
     retrieved: RESEARCHED,
     priceStatus: "no price",
     reviewMonths: 12,
@@ -250,7 +250,7 @@ export const CLAIMS = {
   "gate.none-seen": {
     label: "MODELLED",
     basis:
-      "No licence or degree named for this destination. The map compares skill ratings only and cannot see either",
+      "No license or degree named for this destination. The map compares skill ratings only and cannot see either",
     retrieved: PINNED,
     priceStatus: "no price",
     reviewMonths: 12,
@@ -272,7 +272,7 @@ export const CLAIMS = {
     priceStatus: "no price",
     reviewMonths: 6,
   },
-  "training.maths-for-credit": {
+  "training.math-for-credit": {
     label: "MODELLED",
     basis:
       "Reynolds and Brightpoint for-credit mathematics; no short workforce course found targeting the O*NET Mathematics skill",
@@ -283,7 +283,7 @@ export const CLAIMS = {
   "training.hands-on-hours": {
     label: "MODELLED",
     basis:
-      "Regional workforce research, August 2026 — trades entry through apprenticeship or a technician programme",
+      "Regional workforce research, August 2026 — trades entry through apprenticeship or a technician program",
     retrieved: RESEARCHED,
     priceStatus: "no price",
     reviewMonths: 12,
@@ -325,7 +325,7 @@ export const CLAIMS = {
     priceStatus: "not published",
     reviewMonths: 6,
   },
-  "course.community-college-maths": {
+  "course.community-college-math": {
     label: "REPORTED",
     basis:
       "Reynolds and Brightpoint for-credit tuition; financial aid eligibility per each college's published policy",
@@ -417,7 +417,7 @@ export const CLAIMS = {
   "help.workforce-board": {
     label: "REPORTED",
     basis:
-      "Virginia Career Works Capital Region — published centres, eligibility assessment and funding priorities",
+      "Virginia Career Works Capital Region — published centers, eligibility assessment and funding priorities",
     url: "https://vcwcapital.com/",
     retrieved: RESEARCHED,
     priceStatus: "published",

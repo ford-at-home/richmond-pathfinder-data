@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { OnThisPage } from "@/components/page/Wayfinding";
 
 import {
   PageHeader,
@@ -47,14 +48,19 @@ function RoutesPage() {
   return (
     <ProseContainer>
       <PageHeader eyebrow="Tested routes" title={routesProse.headline} lead={routesLead}>
-        <p className="mt-6 text-sm">
-          <a href="#find" className="editorial-link">
-            Find the routes out of one job
-          </a>
-        </p>
+        <OnThisPage
+          items={[
+            { id: "at-baseline", label: "Where things stand" },
+            { id: "at-found", label: "What the study found" },
+            { id: "find", label: "Find the routes out of one job" },
+            { id: "at-checks", label: "What was checked" },
+            { id: "at-limits", label: "What this does not show" },
+            { id: "at-method", label: "How a route is tested" },
+          ]}
+        />
       </PageHeader>
 
-      <PageSection labelledBy="baseline">
+      <PageSection id="at-baseline" labelledBy="baseline">
         <SectionIntro eyebrow="Baseline" title="Where things stand, December 2026">
           <span id="baseline" className="sr-only">
             Where things stand, December 2026
@@ -63,7 +69,7 @@ function RoutesPage() {
         <Prose html={routesProse.baseline} wide />
       </PageSection>
 
-      <PageSection labelledBy="found" className="rule-t">
+      <PageSection id="at-found" labelledBy="found" className="rule-t">
         <SectionIntro eyebrow="Findings" title="What this study found">
           <span id="found" className="sr-only">
             What this study found
@@ -93,7 +99,7 @@ function RoutesPage() {
         </div>
       </PageSection>
 
-      <PageSection labelledBy="checks" className="rule-t">
+      <PageSection id="at-checks" labelledBy="checks" className="rule-t">
         <SectionIntro eyebrow="Checks" title="What was checked, and how it came out">
           <span id="checks" className="sr-only">
             Checks
@@ -102,7 +108,7 @@ function RoutesPage() {
         <Prose html={routesProse.checks} wide />
       </PageSection>
 
-      <PageSection labelledBy="limits" className="rule-t">
+      <PageSection id="at-limits" labelledBy="limits" className="rule-t">
         <SectionIntro eyebrow="Limitations" title="What this does not show">
           <span id="limits" className="sr-only">
             What this does not show
@@ -111,7 +117,7 @@ function RoutesPage() {
         <Prose html={routesProse.limits} />
       </PageSection>
 
-      <PageSection labelledBy="method" className="rule-t">
+      <PageSection id="at-method" labelledBy="method" className="rule-t">
         <SectionIntro eyebrow="Method" title="How a route is tested">
           <span id="method" className="sr-only">
             Method

@@ -104,9 +104,9 @@ export const NOT_A_COURSE = "How long: not a course.";
  * A job zone distance is a rating of how much preparation two occupations are
  * held to need. It is not a schedule, and only nine of the 110 routes have one
  * of those. Saying which is which here is the difference between "2+ years" read
- * as a course you could enrol in and read as what it is.
+ * as a course you could enroll in and read as what it is.
  */
-/** The two lengths the linked programmes actually publish. */
+/** The two lengths the linked programs actually publish. */
 const SCHEDULE: Record<string, string> = {
   "3–6 months": "How long: three to six months.",
   "No fixed schedule": "How long: the provider publishes no fixed length for this one.",
@@ -156,7 +156,7 @@ const GATES_BY_SOC: Record<string, Gate> = {
   "15-1252": {
     need: [
       {
-        text: "No licence. Employers hire on demonstrated work, so the course below is a start and not the whole door.",
+        text: "No license. Employers hire on demonstrated work, so the course below is a start and not the whole door.",
         claim: "gate.hired-on-work",
       },
     ],
@@ -164,7 +164,7 @@ const GATES_BY_SOC: Record<string, Gate> = {
   "13-2053": {
     need: [
       {
-        text: "Underwriting is usually unlicensed, but employers decide who does it. The insurance licence you may have heard of applies to selling, not to underwriting.",
+        text: "Underwriting is usually unlicensed, but employers decide who does it. The insurance license you may have heard of applies to selling, not to underwriting.",
         claim: "gate.underwriting-licence",
       },
     ],
@@ -254,11 +254,21 @@ const GATES_BY_PREFIX: [string, Gate][] = [
 const DEFAULT_GATE: Gate = {
   need: [
     {
-      text: "Nothing here names a licence or a degree — this map compares skill ratings only and cannot see them. Ask the employer what they require.",
+      text: "Nothing here names a license or a degree — this map compares skill ratings only and cannot see them. Ask the employer what they require.",
       claim: "gate.none-seen",
     },
   ],
 };
+
+/** True where the map saw no credential at all, which is most rows. */
+export const isDefaultGate = (gate: Gate): boolean => gate === DEFAULT_GATE;
+
+/** The anchor of a skill family's one entry on a job screen. */
+export const buildId = (training: Training): string =>
+  `build-${training.group
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")}`;
 
 export function gateFor(soc: string): Gate {
   const exact = GATES_BY_SOC[soc];
@@ -295,7 +305,7 @@ const HANDS_ON = new Set([
  * serves this region.
  *
  * What each provider covers is quoted from them. Whether that builds a given
- * O*NET skill is a judgement made here by topic, which is why the caveat below
+ * O*NET skill is a judgment made here by topic, which is why the caveat below
  * travels with the list.
  */
 /**
@@ -324,7 +334,7 @@ const LEARNING_EXPRESS: SelfStudyOption = {
   name: "EBSCO Learning Express",
   provider: "Richmond Public Library",
   access: "Free with a library card",
-  covers: "Maths, reading and writing tutorials, plus practice tests and skill-building exercises",
+  covers: "Math, reading and writing tutorials, plus practice tests and skill-building exercises",
   url: "https://learningexpresshub.com/?Authtoken=A4E8DAD5-B884-47C9-894E-7E2960880642",
   claim: "free.learning-express",
 };
@@ -375,7 +385,7 @@ const TRAINING: Record<string, Training> = {
   supervising: {
     group: "Running a team or a budget",
     detail:
-      "Nothing local that we could find. No school or programme in Greater Richmond sells a course in managing people. It is built by supervising people and by being given the responsibility. These are the nearest things the region sells, and none of them teaches the same skill.",
+      "Nothing local that we could find. No school or program in Greater Richmond sells a course in managing people. It is built by supervising people and by being given the responsibility. These are the nearest things the region sells, and none of them teaches the same skill.",
     claim: "training.no-local-supervising",
     options: [
       {
@@ -424,14 +434,14 @@ const TRAINING: Record<string, Training> = {
     group: "Working with numbers",
     detail:
       "No short workforce course targets this. The honest local answer is for-credit mathematics at a community college, which financial aid and G3 can cover.",
-    claim: "training.maths-for-credit",
+    claim: "training.math-for-credit",
     options: [
       {
         name: "For-credit mathematics",
         provider: "Reynolds or Brightpoint Community College",
         cost: "In-state tuition, financial aid eligible",
         scope: "Greater Richmond",
-        claim: "course.community-college-maths",
+        claim: "course.community-college-math",
       },
     ],
     selfStudy: [KHAN_MATH, LEARNING_EXPRESS],
@@ -439,7 +449,7 @@ const TRAINING: Record<string, Training> = {
   handsOn: {
     group: "Working with equipment",
     detail:
-      "Learned in an apprenticeship or a community-college technician programme, where you are paid while you learn. There is no short version, and no certificate stands in for the hours.",
+      "Learned in an apprenticeship or a community-college technician program, where you are paid while you learn. There is no short version, and no certificate stands in for the hours.",
     claim: "training.hands-on-hours",
     options: [],
     // Deliberately empty. Nothing read online substitutes for hours on the tools.
@@ -478,7 +488,7 @@ export const FREE_LOCAL_HELP = {
     ],
   },
   fastForward: {
-    text: "The Community College Workforce Alliance, run by Reynolds and Brightpoint community colleges, sells short credential courses at a state-subsidised price: the student pays one-third, and only after finishing. In the July–December 2026 catalogue that share is $1,165 for nurse aide, $1,250 for CompTIA A+, $1,500 for pharmacy technician and $2,000 for a truck-driving licence, with most courses taking 3 to 21 weeks.",
+    text: "The Community College Workforce Alliance, run by Reynolds and Brightpoint community colleges, sells short credential courses at a state-subsidised price: the student pays one-third, and only after finishing. In the July–December 2026 catalogue that share is $1,165 for nurse aide, $1,250 for CompTIA A+, $1,500 for pharmacy technician and $2,000 for a truck-driving license, with most courses taking 3 to 21 weeks.",
     claim: "help.fastforward-prices",
     links: [
       {
@@ -489,14 +499,14 @@ export const FREE_LOCAL_HELP = {
     ],
   },
   g3: {
-    text: "The state G3 programme can cover the rest, bringing the price to $0 for Virginia residents who meet its income rules and enrol in a listed programme. It is not automatic: ask the college before you pay.",
+    text: "The state G3 program can cover the rest, bringing the price to $0 for Virginia residents who meet its income rules and enroll in a listed program. It is not automatic: ask the college before you pay.",
     claim: "help.g3",
     links: [
       { label: "G3 at Brightpoint", url: "https://www.brightpoint.edu/training-workforce/g3/" },
     ],
   },
   board: {
-    text: "Virginia Career Works Capital Region is the regional workforce board, federally funded and free, with centres in Chesterfield, Henrico and Richmond West. Where this page says the region sells no course, or sells one at a price, they are who to ask about paying for it. Training there is not automatic: they assess eligibility over one to two weeks, give priority by need, and fund training for the occupations their own published list names.",
+    text: "Virginia Career Works Capital Region is the regional workforce board, federally funded and free, with centers in Chesterfield, Henrico and Richmond West. Where this page says the region sells no course, or sells one at a price, they are who to ask about paying for it. Training there is not automatic: they assess eligibility over one to two weeks, give priority by need, and fund training for the occupations their own published list names.",
     claim: "help.workforce-board",
     links: [{ label: "Virginia Career Works Capital Region", url: "https://vcwcapital.com/" }],
   },

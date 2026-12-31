@@ -1,4 +1,5 @@
 import { queryOptions, useSuspenseQuery } from "@tanstack/react-query";
+import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
 import { createFileRoute, Link, useHydrated, useRouter } from "@tanstack/react-router";
 import { csvFormatRows } from "d3-dsv";
 import { ArrowDown, ArrowUp, ChevronLeft, ChevronRight, Download, RotateCcw } from "lucide-react";
@@ -134,6 +135,7 @@ function DataExplorer() {
   return (
     <ProseContainer className="pb-14">
       <PageHeader
+        trail={EVIDENCE_TRAIL}
         eyebrow="Evidence / Open data"
         title="Data explorer"
         lead="The published data behind Richmond’s workforce and AI exposure analysis."
@@ -410,7 +412,9 @@ function DataExplorer() {
         <h2 id="provenance" className="text-xl">
           Data provenance & limitations
         </h2>
-        <p className="mt-3 annotation">Source snapshot {pinShort} · synced {pinSynced} · Richmond, VA MSA (BLS 40060)</p>
+        <p className="mt-3 annotation">
+          Source snapshot {pinShort} · synced {pinSynced} · Richmond, VA MSA (BLS 40060)
+        </p>
         <div className="mt-4 grid gap-5 text-sm leading-6 md:grid-cols-2">
           <p>
             BLS Occupational Employment and Wage Statistics provide employment and average annual

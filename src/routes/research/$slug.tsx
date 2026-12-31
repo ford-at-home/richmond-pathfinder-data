@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
 
 import { PageHeader, PageSection, ProseContainer } from "@/components/page/PageHeader";
 import { RelatedResearch } from "@/components/research";
@@ -42,6 +43,7 @@ function StoryNotFound() {
   return (
     <ProseContainer width="narrow">
       <PageHeader
+        trail={EVIDENCE_TRAIL}
         eyebrow="Research"
         title="That research page doesn't exist"
         lead="The entry may have been renamed. Source URLs under /report/:slug redirect here."
@@ -66,6 +68,7 @@ function ResearchStoryPage() {
   return (
     <ProseContainer width="wide">
       <PageHeader
+        trail={EVIDENCE_TRAIL}
         eyebrow={`${story.topic} · ${GEOGRAPHY_SHORT}`}
         title={story.title}
         lead={story.thesis}

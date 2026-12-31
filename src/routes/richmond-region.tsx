@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
 
 import { DataTable, VisualizationFrame } from "@/components/data";
 import { LimitationNote, MetricCallout } from "@/components/editorial";
@@ -45,6 +46,7 @@ function RichmondRegionPage() {
   return (
     <ProseContainer width="wide">
       <PageHeader
+        trail={EVIDENCE_TRAIL}
         eyebrow="Section 03"
         title="Richmond Region Data"
         lead="Geography is the Richmond, VA metropolitan statistical area, BLS area code 40060, unless stated otherwise. That is not the City of Richmond."

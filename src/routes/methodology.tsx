@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
 
 import { DefinitionCallout, LimitationNote } from "@/components/editorial";
 import {
@@ -46,6 +47,7 @@ function MethodologyPage() {
   return (
     <ProseContainer>
       <PageHeader
+        trail={EVIDENCE_TRAIL}
         eyebrow="Reference"
         title="Methodology, definitions, and limitations"
         lead="The construction, the metrics, and the limits that any use of the data needs to carry. Body text below is the pinned methodology document, not a paraphrase."

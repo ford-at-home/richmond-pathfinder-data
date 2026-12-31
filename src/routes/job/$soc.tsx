@@ -1,7 +1,8 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
-import { DestinationList } from "@/components/job/DestinationList";
+import { BuildSkills, DestinationList } from "@/components/job/DestinationList";
 import { PageHeader, PageSection, ProseContainer } from "@/components/page/PageHeader";
+import { OnThisPage, type Crumb } from "@/components/page/Wayfinding";
 import { FREE_LOCAL_HELP, PARTIAL_COURSE_LIST } from "@/content/bridge";
 import type { Claimed } from "@/content/claims";
 import { occupations as analysisOccupations } from "@/content/occupations";
@@ -50,6 +51,8 @@ export const Route = createFileRoute("/job/$soc")({
   component: JobPage,
 });
 
+const TRAIL: Crumb[] = [{ label: "Find your job", to: "/" }];
+
 /** The SOC code belongs under the title in small type, or in the URL. Never mid-sentence. */
 function SocCode({ soc }: { soc: string }) {
   return <p className="mt-2 annotation">{soc}</p>;
@@ -89,7 +92,7 @@ function JobPage() {
     const card = destinationCardFor(data.job);
     return (
       <ProseContainer>
-        <PageHeader eyebrow={card.group} title={card.title} lead={card.lead.text}>
+        <PageHeader trail={TRAIL} title={card.title} lead={card.lead.text}>
           <SocCode soc={card.soc} />
           <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
             {card.aiUse.text}
@@ -150,7 +153,7 @@ function JobPage() {
 
   return (
     <ProseContainer>
-      <PageHeader eyebrow={card.group} title={card.title} lead={card.aiUse.text}>
+      <PageHeader trail={TRAIL} title={card.title} lead={card.aiUse.text}>
         <SocCode soc={card.soc} />
         <div className="mt-6 max-w-2xl space-y-1">
           <p className="label-sm">This job in Greater Richmond</p>
@@ -158,6 +161,15 @@ function JobPage() {
             {card.scale.map((c) => c.text).join(" ")}
           </p>
         </div>
+        <OnThisPage
+          items={[
+            ...(card.tested ? [{ id: "tested", label: "Tested moves" }] : []),
+            { id: "next-jobs", label: "Similar jobs" },
+            ...(card.build.length > 0 ? [{ id: "build", label: "Building the skills" }] : []),
+            { id: "staying", label: "Staying in this job" },
+            { id: "free-help", label: "Free help" },
+          ]}
+        />
       </PageHeader>
 
       {card.tested ? (
@@ -206,6 +218,12 @@ function JobPage() {
           </>
         )}
       </PageSection>
+
+      {card.build.length > 0 ? (
+        <PageSection>
+          <BuildSkills build={card.build} />
+        </PageSection>
+      ) : null}
 
       <Staying stay={card.stay} />
 
@@ -267,10 +285,10 @@ function JobPage() {
           </dl>
           <ul className="mt-6 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
             <li>
-              Skill ratings describe jobs on average, from national surveys. They are not a
-              judgement about any person.
+              Skill ratings describe jobs on average, from national surveys. They are not a judgment
+              about any person.
             </li>
-            <li>Similar jobs come from national judgements of similarity.</li>
+            <li>Similar jobs come from national judgments of similarity.</li>
             <li>
               Pay is an annual average across everyone doing the job in this region. Most people
               earn less than the average.

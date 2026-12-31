@@ -319,6 +319,14 @@
   border-top: 1px solid var(--rule-solid);
 }
 
+@utility info-note {
+  cursor: pointer;
+  padding-block: 0.25rem;
+  text-align: left;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.25em;
+}
+
 @utility editorial-link {
   color: var(--signal-700);
   text-decoration: none;
@@ -358,6 +366,10 @@
 /* A long address or file path wraps inside its column on a phone, and a code
    block scrolls inside itself, so no page scrolls sideways. */
 @layer base {
+  /* A jump lands below the fixed header, not under it. */
+  main [id] {
+    scroll-margin-top: 5.5rem;
+  }
   main :where(a, code) {
     overflow-wrap: break-word;
   }
