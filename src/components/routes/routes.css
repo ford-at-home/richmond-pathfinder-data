@@ -1,0 +1,155 @@
+/*
+ * Styles for the prose the analysis writes for /routes. The HTML arrives from
+ * data/source/routes/page.json with its own class names (pt, eye, why, note,
+ * stack); this sheet dresses those in the site's tokens and adds no content.
+ */
+.routes-prose {
+  font-family: var(--font-family-serif);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-700);
+  max-width: 76ch;
+}
+
+.routes-prose.routes-prose--wide {
+  max-width: none;
+}
+
+.routes-prose p,
+.routes-prose ul,
+.routes-prose ol {
+  margin: 0 0 1em;
+}
+
+.routes-prose ul,
+.routes-prose ol {
+  padding-left: 1.25em;
+}
+
+.routes-prose ul {
+  list-style: disc;
+}
+
+.routes-prose ol {
+  list-style: decimal;
+}
+
+.routes-prose li {
+  margin-bottom: 0.5em;
+}
+
+.routes-prose a {
+  color: var(--signal-700);
+  border-bottom: 1px solid var(--signal-500);
+  text-decoration: none;
+}
+
+.routes-prose b {
+  font-weight: 600;
+  color: var(--ink-900);
+}
+
+/* One national point beside what the Richmond data can say about it. */
+.routes-prose .pt {
+  display: grid;
+  gap: 0.75rem 2rem;
+  border-top: 1px solid var(--rule-solid);
+  padding: 1.5rem 0;
+  max-width: none;
+}
+
+.routes-prose .pt h3 {
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+.routes-prose .pt p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.routes-prose .eye,
+.routes-prose .pt p.eye {
+  font-family: var(--font-family-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  margin-bottom: 0.4rem !important;
+}
+
+@media (min-width: 900px) {
+  .routes-prose .pt {
+    grid-template-columns: 1fr 1fr;
+  }
+  .routes-prose .pt h3 {
+    grid-column: 1 / -1;
+  }
+}
+
+.routes-prose .why {
+  border-top: 1px solid var(--rule-solid);
+  padding-top: 1.25rem;
+  color: var(--ink-900);
+}
+
+.routes-prose .note {
+  font-family: var(--font-family-mono);
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink-500);
+}
+
+.routes-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-family-sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.routes-prose th {
+  text-align: left;
+  font-family: var(--font-family-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  border-bottom: 1px solid var(--ink-900);
+  padding: 0 1rem 0.5rem 0;
+}
+
+.routes-prose td {
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.75rem 1rem 0.75rem 0;
+}
+
+.routes-prose td:first-child {
+  color: var(--ink-900);
+  font-weight: 500;
+}
+
+.routes-prose details summary {
+  cursor: pointer;
+  color: var(--signal-700);
+}
+
+@media (max-width: 700px) {
+  .routes-prose table.stack thead {
+    position: absolute;
+    left: -9999px;
+  }
+  .routes-prose table.stack tr {
+    display: block;
+    border-bottom: 1px solid var(--ink-900);
+    padding: 0.75rem 0;
+  }
+  .routes-prose table.stack td {
+    display: block;
+    border: 0;
+    padding: 0.15rem 0;
+  }
+}

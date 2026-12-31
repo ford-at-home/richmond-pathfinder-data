@@ -12,3 +12,7 @@ Do not edit the markdown reports or the CSV/TXT tables here. They are pinned by 
 JSON under `src/content/data/` is the site-shaped form of these tables, produced by `scripts/build-data.mjs` in the source site. Re-run that script against `data/source/output/` rather than editing the JSON by hand.
 
 PNG figures under `public/figures/` are the published report figures, copied from the same pin.
+
+## Tested routes (later pin)
+
+`routes/page.json` and `reports/tested-routes.md` come from a later commit of the same repository than the files above. Their commit and SHA-256 hashes are in `src/content/data/routes.lock.json`, not `analysis.lock.json`. Refresh them with `node scripts/pin-routes.mjs`; do not edit them.

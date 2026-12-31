@@ -32,12 +32,13 @@ describe("navigation content", () => {
     expect(countSteps(n).map((s) => s.value)).toEqual(["523", "71", "39", "28"]);
   });
 
-  it("exposes the four published reports and no placeholder stories", () => {
+  it("exposes the five published reports and no placeholder stories", () => {
     expect(researchStories.map((s) => s.slug)).toEqual([
       "ai-exposure-and-employment-change",
       "transition-capacity",
       "technical-appendix",
       "training-bridges-and-career-ladders",
+      "tested-routes",
     ]);
     for (const story of researchStories) {
       expect(story.isPlaceholder).toBe(false);

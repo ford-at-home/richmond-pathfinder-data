@@ -5,9 +5,8 @@ import { RelatedResearch } from "@/components/research";
 import { ReportDocument } from "@/components/research/ReportDocument";
 import { SourceList } from "@/components/sources";
 import { DepthLabel, FindingList, HowTheNumbersRelate, SkipToDocument } from "@/components/story";
-import { getSources, getStory, researchStories } from "@/content/research";
+import { getSources, getStory, researchStories, storyPin } from "@/content/research";
 import { GEOGRAPHY_SHORT } from "@/lib/geography";
-import { pinShort, pinSynced } from "@/lib/pin";
 
 export const Route = createFileRoute("/research/$slug")({
   loader: ({ params }) => {
@@ -72,8 +71,8 @@ function ResearchStoryPage() {
         lead={story.thesis}
         meta={[
           { label: "Published", value: story.publishedAt },
-          { label: "Analysis pin", value: pinShort },
-          { label: "Synced", value: pinSynced },
+          { label: "Analysis pin", value: storyPin(story.slug).short },
+          { label: "Synced", value: storyPin(story.slug).synced },
           { label: "Reading time", value: `${story.readingMinutes} min` },
         ]}
       />
@@ -125,7 +124,9 @@ function ResearchStoryPage() {
         <div className="mb-8">
           <h2 className="text-xl">Cite this report</h2>
           <p className="mt-3 max-w-3xl text-sm leading-6 break-words">{story.citation.reference}</p>
-          <a href={story.citation.url} className="mt-3 inline-block editorial-link text-sm">{story.citation.title}</a>
+          <a href={story.citation.url} className="mt-3 inline-block editorial-link text-sm">
+            {story.citation.title}
+          </a>
         </div>
         <h2 id="provenance" className="sr-only">
           Sources

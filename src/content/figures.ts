@@ -99,6 +99,12 @@ export const REPORTS = [
     blurb:
       "What local training costs and how long it takes, which destinations actually pay more, and where hiring friction, transit, equity and employer evidence is still unmeasured.",
   },
+  {
+    slug: "tested-routes",
+    short: "Tested Routes",
+    blurb:
+      "Each plausible next job for the shrinking occupations, tested for growth beyond sampling error and for starting pay, with the routes that survive and what they rest on.",
+  },
 ] as const;
 
 export function isFigureId(id: string): id is FigureId {

@@ -2,11 +2,13 @@ import exposureMd from "../../data/source/reports/ai-exposure-and-employment-cha
 import capacityMd from "../../data/source/reports/transition-capacity.md?raw";
 import appendixMd from "../../data/source/reports/technical-appendix.md?raw";
 import trainingMd from "../../data/source/reports/training-bridges-and-career-ladders.md?raw";
+import routesMd from "../../data/source/reports/tested-routes.md?raw";
 
 import { REPORTS } from "./figures";
 import type { ResearchSection, ResearchStory, Source } from "./types";
 import { numberedFindings, readingMinutes, splitReport } from "@/lib/reports";
-import { pinRef, pinRepoUrl } from "@/lib/pin";
+import { pinRef, pinRepoUrl, pinShort, pinSynced } from "@/lib/pin";
+import routesLock from "./data/routes.lock.json";
 
 /**
  * Source register. Titles, dates, and retrieval notes are taken from the
@@ -106,7 +108,29 @@ const RAW: Record<string, string> = {
   "transition-capacity": capacityMd,
   "technical-appendix": appendixMd,
   "training-bridges-and-career-ladders": trainingMd,
+  "tested-routes": routesMd,
 };
+
+/**
+ * Reports copied from a later commit of the analysis than the July pin. Each is
+ * cited at the commit it was copied from, recorded in its own lock file.
+ */
+const LATER_PIN: Record<string, { ref: string; date: string; label: string; copied: string }> = {
+  "tested-routes": {
+    ref: routesLock.ref,
+    date: "2026-12",
+    label: "December 2026",
+    copied: routesLock.pinnedAt.slice(0, 10),
+  },
+};
+
+/** The commit a report was copied from, and the day it was copied. */
+export function storyPin(slug: string): { short: string; synced: string } {
+  const later = LATER_PIN[slug];
+  return later
+    ? { short: later.ref.slice(0, 12), synced: later.copied }
+    : { short: pinShort, synced: pinSynced };
+}
 
 /** Reports researched after the pinned analysis. Cited at their own page, dated, not pinned. */
 const UNPINNED: Record<string, { date: string; label: string }> = {
@@ -118,6 +142,7 @@ const RELATED: Record<string, string[]> = {
   "transition-capacity": ["ai-exposure-and-employment-change", "technical-appendix"],
   "technical-appendix": ["ai-exposure-and-employment-change", "transition-capacity"],
   "training-bridges-and-career-ladders": ["transition-capacity", "technical-appendix"],
+  "tested-routes": ["transition-capacity", "training-bridges-and-career-ladders"],
 };
 
 const SOURCE_IDS: Record<string, string[]> = {
@@ -131,6 +156,7 @@ const SOURCE_IDS: Record<string, string[]> = {
     "grp-employers",
   ],
   "training-bridges-and-career-ladders": ["ccwa-catalog", "jlarc-608", "bls-oews", "bls-cps-11"],
+  "tested-routes": ["anthropic-economic-index", "bls-oews", "onet"],
 };
 
 function toStory(slug: string): ResearchStory {
@@ -141,7 +167,7 @@ function toStory(slug: string): ResearchStory {
   if (!meta) throw new Error(`No REPORTS entry for ${slug}`);
 
   const summary = split.sections.find((s) => s.heading.toLowerCase().includes("summary"));
-  const tldr = split.sections.find((s) => s.heading.toLowerCase() === "tl;dr");
+  const tldr = split.sections.find((s) => ["tl;dr", "findings"].includes(s.heading.toLowerCase()));
   const findings = summary
     ? numberedFindings(summary.markdown)
     : tldr
@@ -151,6 +177,8 @@ function toStory(slug: string): ResearchStory {
           .filter(Boolean)
       : [];
   const unpinned = UNPINNED[slug];
+  const later = LATER_PIN[slug];
+  const ref = later?.ref ?? pinRef;
 
   const sections: ResearchSection[] = split.sections.map((s) => ({
     heading: s.heading,
@@ -166,7 +194,7 @@ function toStory(slug: string): ResearchStory {
     title: split.title,
     topic: meta.short,
     thesis: meta.blurb,
-    publishedAt: unpinned?.date ?? "2026-07",
+    publishedAt: unpinned?.date ?? later?.date ?? "2026-07",
     readingMinutes: readingMinutes(raw),
     sourceIds: SOURCE_IDS[slug] ?? [],
     citation: unpinned
@@ -177,8 +205,8 @@ function toStory(slug: string): ResearchStory {
         }
       : {
           title: split.title,
-          url: `${pinRepoUrl}/blob/${pinRef}/reports/${slug}.md`,
-          reference: `${split.title}. hack4rva/richmond-ai-impact-analysis. July 2026. Revision ${pinRef}.`,
+          url: `${pinRepoUrl}/blob/${ref}/reports/${slug}.md`,
+          reference: `${split.title}. hack4rva/richmond-ai-impact-analysis. ${later?.label ?? "July 2026"}. Revision ${ref}.`,
         },
     keyFindings: findings,
     preambleHtml: split.preambleHtml,

@@ -113,6 +113,15 @@ function ResearchLibrary() {
         <p className="mt-8 annotation">Also here</p>
         <ul className="mt-3 grid grid-cols-1 gap-2 text-sm">
           <li>
+            <Link to="/routes" className="editorial-link">
+              Tested routes
+            </Link>
+            <span className="text-muted-foreground">
+              {" "}
+              — route finder for 33 shrinking jobs, with the December 2026 baseline
+            </span>
+          </li>
+          <li>
             <Link
               to="/data"
               search={{ dataset: "exposure", ...defaultFilters }}

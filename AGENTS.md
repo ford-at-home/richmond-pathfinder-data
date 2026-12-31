@@ -32,3 +32,5 @@ Explorer filters, sorting, and pagination live in validated URL search parameter
 
 Research findings cite one immutable pinned report URL through the required report citation object; keep dataset source registers separate so a single report citation never hides the underlying evidence.
 
+
+`/routes` and the Tested Routes report are a byte-for-byte copy of the analysis repository's own page export (`data/source/routes/page.json`, `data/source/reports/tested-routes.md`), pinned in `src/content/data/routes.lock.json` at a later commit than the July analysis pin. Do not write or edit a sentence or number on that page here: change it in the analysis and run `node scripts/pin-routes.mjs`. `tests/routes.test.ts` fails if the copies differ from the lock.

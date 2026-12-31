@@ -14,6 +14,7 @@ import { Route as DataRouteImport } from './routes/data'
 import { Route as FeedbackRouteImport } from './routes/feedback'
 import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as RichmondRegionRouteImport } from './routes/richmond-region'
+import { Route as RoutesRouteImport } from './routes/routes'
 import { Route as TransitionCapacityRouteImport } from './routes/transition-capacity'
 import { Route as TransitionMapRouteImport } from './routes/transition-map'
 import { Route as JobSocRouteImport } from './routes/job/$soc'
@@ -44,6 +45,11 @@ const MethodologyRoute = MethodologyRouteImport.update({
 const RichmondRegionRoute = RichmondRegionRouteImport.update({
   id: '/richmond-region',
   path: '/richmond-region',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RoutesRoute = RoutesRouteImport.update({
+  id: '/routes',
+  path: '/routes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TransitionCapacityRoute = TransitionCapacityRouteImport.update({
@@ -83,6 +89,7 @@ export interface FileRoutesByFullPath {
   '/feedback': typeof FeedbackRoute
   '/methodology': typeof MethodologyRoute
   '/richmond-region': typeof RichmondRegionRoute
+  '/routes': typeof RoutesRoute
   '/transition-capacity': typeof TransitionCapacityRoute
   '/transition-map': typeof TransitionMapRoute
   '/job/$soc': typeof JobSocRoute
@@ -96,6 +103,7 @@ export interface FileRoutesByTo {
   '/feedback': typeof FeedbackRoute
   '/methodology': typeof MethodologyRoute
   '/richmond-region': typeof RichmondRegionRoute
+  '/routes': typeof RoutesRoute
   '/transition-capacity': typeof TransitionCapacityRoute
   '/transition-map': typeof TransitionMapRoute
   '/job/$soc': typeof JobSocRoute
@@ -110,6 +118,7 @@ export interface FileRoutesById {
   '/feedback': typeof FeedbackRoute
   '/methodology': typeof MethodologyRoute
   '/richmond-region': typeof RichmondRegionRoute
+  '/routes': typeof RoutesRoute
   '/transition-capacity': typeof TransitionCapacityRoute
   '/transition-map': typeof TransitionMapRoute
   '/job/$soc': typeof JobSocRoute
@@ -125,6 +134,7 @@ export interface FileRouteTypes {
     | '/feedback'
     | '/methodology'
     | '/richmond-region'
+    | '/routes'
     | '/transition-capacity'
     | '/transition-map'
     | '/job/$soc'
@@ -138,6 +148,7 @@ export interface FileRouteTypes {
     | '/feedback'
     | '/methodology'
     | '/richmond-region'
+    | '/routes'
     | '/transition-capacity'
     | '/transition-map'
     | '/job/$soc'
@@ -151,6 +162,7 @@ export interface FileRouteTypes {
     | '/feedback'
     | '/methodology'
     | '/richmond-region'
+    | '/routes'
     | '/transition-capacity'
     | '/transition-map'
     | '/job/$soc'
@@ -165,6 +177,7 @@ export interface RootRouteChildren {
   FeedbackRoute: typeof FeedbackRoute
   MethodologyRoute: typeof MethodologyRoute
   RichmondRegionRoute: typeof RichmondRegionRoute
+  RoutesRoute: typeof RoutesRoute
   TransitionCapacityRoute: typeof TransitionCapacityRoute
   TransitionMapRoute: typeof TransitionMapRoute
   JobSocRoute: typeof JobSocRoute
@@ -208,6 +221,13 @@ declare module '@tanstack/react-router' {
       path: '/richmond-region'
       fullPath: '/richmond-region'
       preLoaderRoute: typeof RichmondRegionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/routes': {
+      id: '/routes'
+      path: '/routes'
+      fullPath: '/routes'
+      preLoaderRoute: typeof RoutesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/transition-capacity': {
@@ -261,6 +281,7 @@ const rootRouteChildren: RootRouteChildren = {
   FeedbackRoute: FeedbackRoute,
   MethodologyRoute: MethodologyRoute,
   RichmondRegionRoute: RichmondRegionRoute,
+  RoutesRoute: RoutesRoute,
   TransitionCapacityRoute: TransitionCapacityRoute,
   TransitionMapRoute: TransitionMapRoute,
   JobSocRoute: JobSocRoute,

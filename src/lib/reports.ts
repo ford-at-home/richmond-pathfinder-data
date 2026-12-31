@@ -1,6 +1,7 @@
 import { marked } from "marked";
 
 import { PLACEMENT, REPORTS, type FigureId } from "@/content/figures";
+import routesLock from "@/content/data/routes.lock.json";
 
 marked.use({ gfm: true, breaks: false });
 
@@ -24,13 +25,16 @@ export function sectionNumber(heading: string): number | null {
 }
 
 /**
- * Rewrite the two link forms that only make sense on disk.
+ * Rewrite the link forms that only make sense on disk.
  *
  * Source used `/report/$slug`. This project keeps that URL as a redirect and
- * serves the document at `/research/$slug`.
+ * serves the document at `/research/$slug`. A link up and out of `reports/`
+ * points at a file this site does not copy, so it goes to that file in the
+ * analysis repository at the commit the newest report was copied from.
  */
 export function resolveLinks(md: string): string {
   return md
+    .replace(/\]\(\.\.\//g, `](https://github.com/${routesLock.repo}/blob/${routesLock.ref}/`)
     .replace(/\]\(figures\//g, "](/figures/")
     .replace(/\]\(([a-z0-9-]+)\.md(#[^)]*)?\)/g, "](/research/$1$2)");
 }
