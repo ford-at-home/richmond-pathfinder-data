@@ -5,6 +5,8 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { routesData, routesPin, routesProse } from "@/content/routes";
+import { cardFor } from "@/content/screen/card";
+import { workforceOccupations } from "@/content/workforce";
 
 const ROOT = join(__dirname, "..");
 const COPIES: Record<string, string> = {
@@ -50,5 +52,41 @@ describe("tested routes", () => {
   it("opens with the national baseline and says it was not checked here", () => {
     expect(routesProse.baseline).toContain("The Wall Street Journal");
     expect(routesProse.baseline).toContain("This study has not checked them.");
+  });
+
+  it("tells each job screen what the study tested for that job, counted from the export", () => {
+    for (const job of workforceOccupations) {
+      const card = cardFor(job);
+      const all = routesData.routes.filter((r) => r.src === job.soc);
+      if (all.length === 0) {
+        expect(card.tested, job.soc).toBeNull();
+        continue;
+      }
+      const usable = all.filter((r) => r.usable);
+      expect(card.tested?.intro.text).toContain(
+        `tested ${all.length} move${all.length === 1 ? "" : "s"} out of this job`,
+      );
+      expect(card.tested?.usable).toEqual(usable.map((r) => r.dst_title));
+      if (usable.length === 0) expect(card.tested?.intro.text).toContain("None of them");
+    }
+  });
+
+  it("marks a listed next job that the study counts as shrinking, with the study's own figure", () => {
+    const shrinking = new Map(routesData.sources.map((s) => [s.src, s.lost]));
+    let marked = 0;
+    for (const job of workforceOccupations) {
+      for (const route of cardFor(job).routes) {
+        const lost = shrinking.get(route.soc);
+        if (lost === undefined) {
+          expect(route.shrinking, `${job.soc} to ${route.soc}`).toBeNull();
+        } else {
+          marked += 1;
+          expect(route.shrinking?.text).toContain(
+            `lost ${lost.toLocaleString("en-US")} of these jobs`,
+          );
+        }
+      }
+    }
+    expect(marked).toBeGreaterThan(0);
   });
 });

@@ -73,6 +73,7 @@ function routeRows(soc: string, route: RouteCard, index: number): AppendixRow[] 
     ...rows(`${at} / different`, route.different),
     ...rows(`${at} / summary`, route.summary),
     ...rows(`${at} / ai-use`, route.aiUse),
+    ...rows(`${at} / shrinking`, route.shrinking),
     ...rows(`${at} / gate`, bridge.gate.need),
     ...bridge.training.flatMap(({ training }) => [
       ...rows(`${at} / training`, { text: training.detail, claim: training.claim }),
@@ -100,6 +101,7 @@ export function rowsForCard(card: Card): AppendixRow[] {
   return [
     ...rows(`${soc} / header / scale`, card.scale),
     ...rows(`${soc} / header / ai-use`, card.aiUse),
+    ...rows(`${soc} / tested / intro`, card.tested?.intro),
     ...rows(`${soc} / routes / intro`, card.routesIntro),
     ...rows(`${soc} / routes / none`, card.noRoutes),
     ...card.routes.flatMap((r, i) => routeRows(soc, r, i)),

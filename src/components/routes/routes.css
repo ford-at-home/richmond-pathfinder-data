@@ -71,7 +71,7 @@
 .routes-prose .eye,
 .routes-prose .pt p.eye {
   font-family: var(--font-family-mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.13em;
   text-transform: uppercase;
@@ -96,7 +96,7 @@
 
 .routes-prose .note {
   font-family: var(--font-family-mono);
-  font-size: 11.5px;
+  font-size: 13px;
   line-height: 1.5;
   color: var(--ink-500);
 }
@@ -112,7 +112,7 @@
 .routes-prose th {
   text-align: left;
   font-family: var(--font-family-mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.13em;
   text-transform: uppercase;

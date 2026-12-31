@@ -31,7 +31,7 @@ function Ext({ url, text }: { url: string | null; text: string }) {
 
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="grid grid-cols-[9.5rem_1fr] gap-3 border-b border-border py-2 last:border-b-0">
+    <div className="grid grid-cols-1 gap-1 border-b sm:grid-cols-[11rem_1fr] sm:gap-3 border-border py-2 last:border-b-0">
       <dt className="label-sm pt-0.5">{label}</dt>
       <dd className="text-sm text-foreground">{children}</dd>
     </div>

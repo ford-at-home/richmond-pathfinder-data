@@ -2,19 +2,21 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { JobSearch } from "@/components/job/JobSearch";
 import { PageHeader, PageSection, ProseContainer } from "@/components/page/PageHeader";
-import { siteConfig } from "@/config/site";
 import { listCounts } from "@/content/listCounts";
+
+const LEAD =
+  "These are the Greater Richmond jobs where people already use AI a lot. Pick the one you do now to see nearby jobs that pay more and use AI less.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Find AI-exposed jobs in Richmond — Richmond Workforce Transition" },
-      { name: "description", content: siteConfig.tagline },
+      { name: "description", content: LEAD },
       {
         property: "og:title",
         content: "Find AI-exposed jobs in Richmond — Richmond Workforce Transition",
       },
-      { property: "og:description", content: siteConfig.tagline },
+      { property: "og:description", content: LEAD },
     ],
   }),
   component: Home,
@@ -25,10 +27,7 @@ function Home() {
 
   return (
     <ProseContainer>
-      <PageHeader
-        title="Find a job"
-        lead="These are the Greater Richmond jobs where people already use AI a lot. Pick the one you do now to see nearby jobs that pay more and use AI less."
-      />
+      <PageHeader title="Find a job" lead={LEAD} />
 
       <PageSection labelledBy="job-list">
         <span id="job-list" className="sr-only">

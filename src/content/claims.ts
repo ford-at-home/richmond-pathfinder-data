@@ -14,6 +14,8 @@
  * rather than scattered through prose where nobody will find them again.
  */
 
+import routesLock from "@/content/data/routes.lock.json";
+
 export type Label = "REPORTED" | "MODELLED" | "UNVERIFIED" | "OPEN";
 
 export type PriceStatus = "published" | "not published" | "conflicting" | "no price";
@@ -41,6 +43,9 @@ const PINNED = "2026-08-15";
 
 /** Date the regional training and free-study research was last confirmed. */
 const RESEARCHED = "2026-08-17";
+
+/** The December tested-routes report, at the commit the routes page is pinned to. */
+const TESTED_ROUTES_URL = `https://github.com/${routesLock.repo}/blob/${routesLock.ref}/reports/tested-routes.md`;
 
 const OEWS = "BLS Occupational Employment and Wage Statistics, May 2025, Richmond VA MSA (40060)";
 const OEWS_URL = "https://www.bls.gov/oes/current/oes_40060.htm";
@@ -461,6 +466,15 @@ export const CLAIMS = {
     retrieved: RESEARCHED,
     priceStatus: "no price",
     reviewMonths: 24,
+  },
+  "routes.tested": {
+    label: "REPORTED",
+    basis:
+      "Tested Routes to Better-Paid Work, Richmond Metropolitan Area (hack4rva/richmond-ai-impact-analysis, December 2026), pinned export",
+    url: TESTED_ROUTES_URL,
+    retrieved: routesLock.pinnedAt.slice(0, 10),
+    priceStatus: "no price",
+    reviewMonths: 6,
   },
   "stay.employer-captures": {
     label: "MODELLED",

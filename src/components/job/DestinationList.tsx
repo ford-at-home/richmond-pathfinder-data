@@ -47,7 +47,7 @@ function WhatItTakes({ route }: { route: RouteCard }) {
 
   return (
     <details className="mt-3">
-      <summary className="cursor-pointer text-sm font-medium text-foreground">
+      <summary className="cursor-pointer py-2 text-sm font-medium text-foreground">
         What it takes
         <span className="mt-1 block font-normal annotation">
           {route.summary.map((c) => c.text).join(" · ")}
@@ -112,7 +112,7 @@ export function DestinationList({ routes }: { routes: RouteCard[] }) {
             <Link
               to="/job/$soc"
               params={{ soc: r.soc }}
-              className="font-medium text-foreground no-underline hover:underline"
+              className="inline-block py-2 font-medium text-foreground no-underline hover:underline"
             >
               {r.title}
             </Link>
@@ -121,6 +121,9 @@ export function DestinationList({ routes }: { routes: RouteCard[] }) {
               <p className="mt-1 text-sm text-foreground">{r.different.text}</p>
             ) : null}
             {r.aiUse ? <p className="mt-1 annotation">{r.aiUse.text}</p> : null}
+            {r.shrinking ? (
+              <p className="mt-2 text-sm text-foreground">{r.shrinking.text}</p>
+            ) : null}
             <WhatItTakes route={r} />
           </li>
         ))}

@@ -1,6 +1,7 @@
 import { bridgeFor, bridgeSummary, routeDuration, type Bridge } from "@/content/bridge";
 import type { Claimed } from "@/content/claims";
 import { inRoleFor, type InRole } from "@/content/inRole";
+import { shrinkingNote, testedFor, type TestedMoves } from "@/content/screen/tested";
 import { plainSkillList } from "@/content/skillWords";
 import {
   routesOf,
@@ -31,6 +32,8 @@ export type Card = {
   scale: Claimed[];
   /** One sentence about AI use. Never the score. */
   aiUse: Claimed;
+  /** What the December study tested for this job. Absent where it tested nothing. */
+  tested: TestedMoves | null;
   /** Present when at least one route exists. */
   routesIntro: Claimed | null;
   routes: RouteCard[];
@@ -49,6 +52,8 @@ export type RouteCard = {
   /** Collapsed summary of the row, so it can be skipped without being opened. */
   summary: Claimed[];
   aiUse: Claimed | null;
+  /** Present when the December study counts this next job as shrinking. */
+  shrinking: Claimed | null;
   bridge: Bridge;
 };
 
@@ -102,6 +107,7 @@ function routeCard(d: Destination): RouteCard {
       : null,
     summary: bridgeSummary(bridgeFor(d), d.build.length),
     aiUse: d.exposure === 0 ? null : BAND_MEANING[band],
+    shrinking: shrinkingNote(d.soc),
     bridge: bridgeFor(d),
   };
 }
@@ -121,6 +127,7 @@ export function cardFor(job: WorkforceOccupation): Card {
       ...(job.wage != null ? paySentences(job.wage, "The average pay is") : []),
     ],
     aiUse: BAND_MEANING[exposureBand(job.exposure)],
+    tested: testedFor(job.soc),
     routesIntro:
       routes.length > 0
         ? {
