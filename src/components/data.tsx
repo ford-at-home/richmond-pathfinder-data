@@ -60,7 +60,7 @@ export function VisualizationFrame({
             <button
               type="button"
               disabled
-              title="Export becomes available when data is migrated"
+              title="No data to export yet"
               className="inline-flex items-center gap-1.5 border border-input px-2.5 py-1.5 text-xs font-medium text-muted-foreground disabled:cursor-not-allowed"
             >
               <Download className="size-3.5" aria-hidden="true" />
@@ -247,7 +247,7 @@ export function DataTable({
   caption,
   columns,
   rows,
-  emptyLabel = "Not yet migrated",
+  emptyLabel = "Not published",
 }: {
   caption: string;
   columns: { key: string; label: string; numeric?: boolean | undefined }[];

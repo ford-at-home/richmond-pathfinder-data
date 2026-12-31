@@ -209,6 +209,7 @@ function toStory(slug: string): ResearchStory {
           reference: `${split.title}. hack4rva/richmond-ai-impact-analysis. ${later?.label ?? "July 2026"}. Revision ${ref}.`,
         },
     keyFindings: findings,
+    summaryAnchor: findings.length > 0 ? (summary ?? tldr)?.anchor : undefined,
     preambleHtml: split.preambleHtml,
     sections,
     limitations: [],

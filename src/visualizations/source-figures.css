@@ -241,7 +241,7 @@
   }
 
   .axis-label {
-    font-size: 11px;
+    font-size: 12px;
     fill: var(--ink-faint);
     font-variant-numeric: tabular-nums;
   }
@@ -256,7 +256,7 @@
   }
 
   .gutter-label {
-    font-size: 9.5px;
+    font-size: 12px;
     fill: var(--ink-faint);
     letter-spacing: 0.02em;
   }
@@ -267,7 +267,7 @@
   }
 
   .threshold-label {
-    font-size: 11px;
+    font-size: 12px;
     fill: var(--ink-faint);
   }
 
@@ -417,7 +417,7 @@
   .lev-tick,
   .premium__value,
   .placebo__value {
-    font-size: 11px;
+    font-size: 12px;
     fill: var(--ink-soft);
     font-variant-numeric: tabular-nums;
   }
@@ -455,7 +455,7 @@
   }
 
   .lev-reference-label {
-    font-size: 10.5px;
+    font-size: 12px;
     fill: var(--ink-faint);
   }
 
@@ -648,6 +648,19 @@
   .scarcity__row[data-none] .scarcity__ratio {
     color: var(--ink);
     font-weight: 700;
+  }
+
+  /* On a phone the squares had one cell of width and stacked into a column.
+   They get a line of their own under the job's name and count. */
+  @media (max-width: 40rem) {
+    .scarcity__row {
+      grid-template-columns: minmax(0, 1fr) auto 3rem;
+    }
+
+    .scarcity__waffle {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
   }
 
   .scarcity__detail {

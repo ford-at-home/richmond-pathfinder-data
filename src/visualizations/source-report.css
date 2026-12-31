@@ -129,6 +129,24 @@
     line-height: 24px;
   }
 
+  /* A whole document set into a page, as on the methodology page, carries its
+   own second-level headings. Inside a report they sit outside the prose. */
+  .prose h2 {
+    font-size: 1.15rem;
+    margin: 2.25rem 0 0.75rem;
+  }
+
+  .prose > :first-child {
+    margin-top: 0;
+  }
+
+  .prose p,
+  .prose ul,
+  .prose ol,
+  .prose pre {
+    margin-bottom: 0.85rem;
+  }
+
   .prose h3 {
     font-size: 1.02rem;
     margin: 2rem 0 0.6rem;
@@ -224,6 +242,12 @@
 
   /* Numerals are set in the mono face throughout, so a column of them lines up
    without depending on a proportional face having tabular figures. */
+  /* Code inside a table cell would shrink twice and fall under 12px. */
+  .prose td code,
+  .prose th code {
+    font-size: 1em;
+  }
+
   .prose td:not(:first-child),
   .prose th:not(:first-child) {
     font-family: var(--mono);

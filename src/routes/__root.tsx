@@ -141,8 +141,45 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+/**
+ * A link to a folded entry opens it. Without this a reader lands on a closed
+ * heading and has to work out that the answer is inside.
+ */
+function useOpenOnArrival() {
+  useEffect(() => {
+    const open = (hash: string) => {
+      if (hash.length < 2) return;
+      let target: HTMLElement | null = null;
+      try {
+        target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      } catch {
+        return;
+      }
+      const entry = target?.closest("details");
+      if (!target || !entry || entry.open) return;
+      entry.open = true;
+      target.scrollIntoView();
+    };
+    const onClick = (e: MouseEvent) => {
+      const link = e.target instanceof Element ? e.target.closest("a[href*='#']") : null;
+      if (link instanceof HTMLAnchorElement && link.pathname === window.location.pathname) {
+        open(link.hash);
+      }
+    };
+    const onHash = () => open(window.location.hash);
+    onHash();
+    document.addEventListener("click", onClick);
+    window.addEventListener("hashchange", onHash);
+    return () => {
+      document.removeEventListener("click", onClick);
+      window.removeEventListener("hashchange", onHash);
+    };
+  }, []);
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useOpenOnArrival();
 
   return (
     <QueryClientProvider client={queryClient}>

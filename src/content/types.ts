@@ -137,6 +137,8 @@ export type ResearchStory = {
   sourceIds: string[];
   citation: ReportCitation;
   keyFindings: string[];
+  /** Anchor of the section the findings were taken from. The page shows it once, at the top. */
+  summaryAnchor?: string | undefined;
   preambleHtml: string;
   sections: ResearchSection[];
   limitations: string[];

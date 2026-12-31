@@ -6,8 +6,15 @@ import type { Definition, Limitation } from "./types";
 
 marked.use({ gfm: true });
 
+/**
+ * The page gives each document its own heading, so the document's title line is
+ * dropped, and a link to the companion file points at its place on the page.
+ */
 function html(md: string): string {
-  return marked.parse(md, { async: false }) as string;
+  const out = marked.parse(md, { async: false }) as string;
+  return out
+    .replace(/^\s*<h1[^>]*>[\s\S]*?<\/h1>/, "")
+    .replace(/href="robustness\.md"/g, 'href="#robustness"');
 }
 
 /** Full methodology page body, from the pinned docs. Not paraphrased. */

@@ -30,7 +30,7 @@ export function SourceList({
             <span className="numeric text-xs text-muted-foreground" aria-hidden="true">
               {String(i + 1).padStart(2, "0")}
             </span>
-            <div>
+            <div className="min-w-0 break-words">
               <p className="text-sm text-foreground">{s.title}</p>
               <p className="mt-0.5 annotation">
                 {s.publisher}
@@ -38,7 +38,7 @@ export function SourceList({
               </p>
               {s.url ? (
                 <p className="mt-1">
-                  <a href={s.url} className="editorial-link text-xs">
+                  <a href={s.url} className="editorial-link text-xs break-all">
                     {s.url}
                   </a>
                 </p>
@@ -70,8 +70,8 @@ export function DataProvenance({ provenance }: { provenance: Provenance }) {
       <dl className="grid gap-x-8 gap-y-2 px-4 pb-4 pt-1 sm:grid-cols-2">
         <ProvenanceItem label="Source" value={provenance.source} />
         <ProvenanceItem label="Geography" value={provenance.geography} />
-        <ProvenanceItem label="Unit" value={provenance.unit ?? "Not yet migrated"} />
-        <ProvenanceItem label="Reference period" value={provenance.period ?? "Not yet migrated"} />
+        <ProvenanceItem label="Unit" value={provenance.unit ?? "Not published"} />
+        <ProvenanceItem label="Reference period" value={provenance.period ?? "Not published"} />
         {provenance.note ? <ProvenanceItem label="Note" value={provenance.note} span /> : null}
       </dl>
     </details>

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
+import { EVIDENCE_TRAIL, OnThisPage } from "@/components/page/Wayfinding";
 
 import { DefinitionCallout, LimitationNote } from "@/components/editorial";
 import {
@@ -9,7 +9,6 @@ import {
   SectionIntro,
 } from "@/components/page/PageHeader";
 import { SourceList } from "@/components/sources";
-import { DepthLabel, SkipToDocument } from "@/components/story";
 import {
   definitions,
   methodologyHtml,
@@ -50,19 +49,27 @@ function MethodologyPage() {
         trail={EVIDENCE_TRAIL}
         eyebrow="Reference"
         title="Methodology, definitions, and limitations"
-        lead="The construction, the metrics, and the limits that any use of the data needs to carry. Body text below is the pinned methodology document, not a paraphrase."
+        lead="The construction, the metrics, and the limits that any use of the data needs to carry."
         meta={[
           { label: "Geography", value: GEOGRAPHY },
           { label: "Analysis pin", value: pinShort },
           { label: "Synced", value: pinSynced },
         ]}
-      />
+      >
+        <OnThisPage
+          items={[
+            { id: "handling", label: "How evidence is presented" },
+            { id: "definitions", label: "Terms" },
+            { id: "limits", label: "What this site does not claim" },
+            { id: "documents", label: "The full method" },
+            { id: "sources", label: "Sources" },
+          ]}
+        />
+      </PageHeader>
 
       <PageSection labelledBy="handling">
-        <DepthLabel>In two minutes</DepthLabel>
         <SectionIntro
-          className="mt-2"
-          eyebrow="Source handling"
+          eyebrow="In two minutes"
           title="How evidence is presented"
           lead="These rules apply to every page, chart, and table on the site."
         >
@@ -81,7 +88,6 @@ function MethodologyPage() {
             </li>
           ))}
         </ol>
-        <SkipToDocument href="#document" />
       </PageSection>
 
       <PageSection labelledBy="definitions" className="rule-t">
@@ -102,40 +108,6 @@ function MethodologyPage() {
         </div>
       </PageSection>
 
-      <PageSection labelledBy="document" className="rule-t">
-        <DepthLabel>The documents</DepthLabel>
-        <SectionIntro
-          className="mt-2"
-          eyebrow="Pinned document"
-          title="Methodology"
-          lead="Reproduced from data/source/docs/methodology.md."
-        >
-          <span id="document" className="sr-only">
-            Methodology document
-          </span>
-        </SectionIntro>
-        <div
-          className="source-report source-figure prose mt-8 max-w-3xl"
-          dangerouslySetInnerHTML={{ __html: methodologyHtml }}
-        />
-      </PageSection>
-
-      <PageSection labelledBy="robustness" className="rule-t">
-        <SectionIntro
-          eyebrow="Pinned companion"
-          title="Robustness"
-          lead="The methodology says to run this before making any exposure claim. Reproduced from data/source/docs/robustness.md."
-        >
-          <span id="robustness" className="sr-only">
-            Robustness
-          </span>
-        </SectionIntro>
-        <div
-          className="source-report source-figure prose mt-8 max-w-3xl"
-          dangerouslySetInnerHTML={{ __html: robustnessHtml }}
-        />
-      </PageSection>
-
       <PageSection labelledBy="limits" className="rule-t">
         <SectionIntro eyebrow="Limitations" title="What this site does not claim">
           <span id="limits" className="sr-only">
@@ -148,6 +120,42 @@ function MethodologyPage() {
               {l.body}
             </LimitationNote>
           ))}
+        </div>
+      </PageSection>
+
+      <PageSection labelledBy="documents" className="rule-t">
+        <SectionIntro
+          eyebrow="The documents"
+          title="The full method, as written"
+          lead="Both are copied unchanged from the analysis. Open one to read it."
+        >
+          <span id="documents" className="sr-only">
+            The documents
+          </span>
+        </SectionIntro>
+        <div className="mt-8 max-w-3xl border-b border-border">
+          <details id="document" className="border-t border-border">
+            <summary className="cursor-pointer py-4 font-display text-lg text-foreground">
+              Methodology
+              <span className="mt-1 block font-sans annotation">
+                The join, the metrics, what the exposure measure is, and its limits.
+              </span>
+            </summary>
+            <div className="source-report source-figure pb-8">
+              <div className="prose" dangerouslySetInnerHTML={{ __html: methodologyHtml }} />
+            </div>
+          </details>
+          <details id="robustness" className="border-t border-border">
+            <summary className="cursor-pointer py-4 font-display text-lg text-foreground">
+              Robustness protocol
+              <span className="mt-1 block font-sans annotation">
+                The twelve checks the methodology says to run before any exposure claim.
+              </span>
+            </summary>
+            <div className="source-report source-figure pb-8">
+              <div className="prose" dangerouslySetInnerHTML={{ __html: robustnessHtml }} />
+            </div>
+          </details>
         </div>
       </PageSection>
 

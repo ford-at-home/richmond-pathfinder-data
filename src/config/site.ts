@@ -54,5 +54,19 @@ export function sectionOf(pathname: string): string {
   if (pathname === "/" || pathname.startsWith("/job/")) return "/";
   if (pathname.startsWith("/routes")) return "/routes";
   if (pathname.startsWith("/feedback")) return "/feedback";
-  return "/research";
+  if (EVIDENCE_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`))) {
+    return "/research";
+  }
+  return "";
 }
+
+/** Pages kept under Evidence in the menu. An address outside every list has no section. */
+const EVIDENCE_PATHS = [
+  "/research",
+  "/report",
+  "/methodology",
+  "/data",
+  "/transition-map",
+  "/transition-capacity",
+  "/richmond-region",
+];

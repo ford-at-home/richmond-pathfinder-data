@@ -3,7 +3,14 @@ import { Link } from "@tanstack/react-router";
 import { PlaceholderBadge } from "@/components/editorial";
 import type { ResearchStory } from "@/content/types";
 
-export function ResearchCard({ story }: { story: ResearchStory }) {
+export function ResearchCard({
+  story,
+  note,
+}: {
+  story: ResearchStory;
+  /** What the report holds, shown with its date and length. */
+  note?: string | undefined;
+}) {
   return (
     <article className="flex h-full flex-col border border-border bg-surface p-5 transition-colors hover:border-rule">
       <div className="flex flex-wrap items-center gap-2">
@@ -18,12 +25,15 @@ export function ResearchCard({ story }: { story: ResearchStory }) {
       <p className="mt-2 font-serif text-[17px] leading-6 text-muted-foreground">{story.thesis}</p>
       <div className="mt-auto pt-5">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-3 annotation">
-          <a href={story.citation.url} className="editorial-link">1 source · Report</a>
+          <a href={story.citation.url} className="editorial-link">
+            1 source · Report
+          </a>
           <span>
             <span className="sr-only">Published </span>
             {story.updatedAt ? `Updated ${story.updatedAt}` : story.publishedAt}
           </span>
           <span>{story.readingMinutes} min read</span>
+          {note ? <span>{note}</span> : null}
         </div>
       </div>
     </article>

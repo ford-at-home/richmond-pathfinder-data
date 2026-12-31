@@ -133,3 +133,25 @@ describe("tested routes", () => {
     expect(linked).toBeGreaterThan(0);
   });
 });
+
+describe("a destination page names where its tested moves start", () => {
+  it("lists each starting job once, and only jobs the study has routes for", async () => {
+    const { testedOrigins } = await import("@/content/screen/tested");
+    const { routesData } = await import("@/content/routes");
+    const dst = routesData.routes[0]!.dst;
+    const origins = testedOrigins(dst);
+    expect(origins.length).toBeGreaterThan(0);
+    expect(new Set(origins.map((o) => o.soc)).size).toBe(origins.length);
+    for (const o of origins) {
+      expect(routesData.sources.some((s) => s.src === o.soc)).toBe(true);
+      expect(o.title).not.toBe(o.soc);
+    }
+  });
+
+  it("shows no job ad the study recorded as closed", async () => {
+    const { routesData } = await import("@/content/routes");
+    const ads = Object.values(routesData.facts).flatMap((f) => f.postings);
+    expect(ads.length).toBeGreaterThan(0);
+    for (const ad of ads) expect(String(ad.status ?? "").toLowerCase()).not.toMatch(/^closed/);
+  });
+});

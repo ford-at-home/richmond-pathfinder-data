@@ -11,7 +11,7 @@ import {
 } from "@/components/page/PageHeader";
 import { DelineationSchematic } from "@/components/region/DelineationSchematic";
 import { QcewSeries } from "@/components/region/QcewSeries";
-import { DepthLabel, ReservedDisclosure } from "@/components/story";
+import { ReservedDisclosure } from "@/components/story";
 import { qcewCurrent, regionLimitations, regionMeasures } from "@/content/region";
 import { GEOGRAPHY } from "@/lib/geography";
 
@@ -58,10 +58,8 @@ function RichmondRegionPage() {
       />
 
       <PageSection labelledBy="measures">
-        <DepthLabel>In two minutes</DepthLabel>
         <SectionIntro
-          className="mt-2"
-          eyebrow="Regional overview"
+          eyebrow="In two minutes"
           title="Key measures"
           lead="Headline counts taken from the codebook and the QCEW fixed-geography table."
         >
@@ -154,7 +152,7 @@ function RichmondRegionPage() {
           <div className="mt-8">
             <ReservedDisclosure
               title="Hiring demand and training providers (no file)"
-              summary="Unresolved (U4). No postings or seat-count dataset was migrated. A locality choropleth of AI exposure cannot be built from these files (U5)."
+              summary="The analysis holds no job-postings file and no count of training seats, so neither is shown. A map of AI exposure by city or county cannot be built from these files."
             >
               <div className="grid gap-5 sm:grid-cols-2">
                 {unpublished.map((m) => (

@@ -71,12 +71,12 @@ export const evidenceSections = [
   {
     id: "demand",
     label: "Employer demand",
-    note: "What regional employers are actually hiring for. No postings file is in the source (U4).",
+    note: "What regional employers are actually hiring for. No postings file is in the source.",
   },
   {
     id: "training",
     label: "Training capacity",
-    note: "Providers, programs, seats, and throughput. No seat-count file is in the source (U4).",
+    note: "Providers, programs, seats, and throughput. No seat-count file is in the source.",
   },
   { id: "time", label: "Time", note: "How long a transition takes end to end." },
   { id: "cost", label: "Cost", note: "Direct cost, forgone wages, and who bears them." },

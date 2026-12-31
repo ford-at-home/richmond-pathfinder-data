@@ -107,11 +107,15 @@ function JobPage() {
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
               {card.tested.text}
             </p>
-            <p className="mt-5 text-sm">
-              <Link to="/routes" className="editorial-link">
-                See the tested routes
-              </Link>
-            </p>
+            <ul className="mt-3 max-w-2xl text-sm">
+              {card.testedFrom.map((j) => (
+                <li key={j.soc}>
+                  <Link to="/routes" hash={j.soc} className="editorial-link inline-block py-1.5">
+                    See the tested routes out of {j.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </PageSection>
         ) : null}
 
@@ -209,12 +213,7 @@ function JobPage() {
           </>
         ) : (
           <>
-            {card.routesIntro ? (
-              <p className="mb-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-                {card.routesIntro.text}
-              </p>
-            ) : null}
-            <DestinationList routes={card.routes} />
+            <DestinationList routes={card.routes} intro={card.routesIntro?.text} />
           </>
         )}
       </PageSection>

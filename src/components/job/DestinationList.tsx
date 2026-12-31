@@ -175,12 +175,22 @@ function AiUse({ of }: { of: Claimed }) {
   );
 }
 
-export function DestinationList({ routes }: { routes: RouteCard[] }) {
+export function DestinationList({
+  routes,
+  intro,
+}: {
+  routes: RouteCard[];
+  /** What the list is, said once under its heading. */
+  intro?: string | undefined;
+}) {
   return (
     <section aria-labelledby="next-jobs">
       <h2 id="next-jobs" className="font-display text-lg font-semibold text-foreground">
         Similar jobs that pay more
       </h2>
+      {intro ? (
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">{intro}</p>
+      ) : null}
       <ul className="mt-6 grid grid-cols-1">
         {routes.map((r) => (
           <li key={r.soc} className="border-t border-border py-5">

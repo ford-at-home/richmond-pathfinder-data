@@ -81,16 +81,16 @@ function ResearchStoryPage() {
       />
 
       {hasFindings ? (
-        <PageSection labelledBy="findings">
+        <PageSection labelledBy={story.summaryAnchor ?? "summary"}>
           <DepthLabel>In two minutes</DepthLabel>
-          <h2 id="findings" className="mt-2 section-lead">
+          <h2 id={story.summaryAnchor ?? "summary"} className="mt-2 section-lead">
             Summary of findings
           </h2>
           <p className="mt-2 max-w-2xl annotation">
             Numbered items are the report&apos;s own summary, not a rewrite. Interactive figures sit
             in the sections that make the claims.
           </p>
-          <FindingList findings={story.keyFindings} citation={story.citation} className="mt-6" />
+          <FindingList findings={story.keyFindings} className="mt-6" />
           {story.slug === "ai-exposure-and-employment-change" ? (
             <HowTheNumbersRelate variant="appendix" />
           ) : null}

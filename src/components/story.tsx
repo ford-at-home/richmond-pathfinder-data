@@ -37,24 +37,29 @@ export function FindingList({
   className,
 }: {
   findings: string[];
-  citation: ReportCitation;
+  /** Named once under the list. Left out on the report's own page, which is the source. */
+  citation?: ReportCitation | undefined;
   className?: string | undefined;
 }) {
   if (findings.length === 0) return null;
   return (
-    <ol className={cn("max-w-3xl", className)}>
-      {findings.map((finding, i) => (
-        <KeyFinding key={i} index={i + 1}>
-          <span dangerouslySetInnerHTML={{ __html: findingHtml(finding) }} />
-          <p className="mt-3 text-xs font-sans leading-5 text-muted-foreground">
-            Source:{" "}
-            <a href={`${citation.url}#summary-of-findings`} className="editorial-link">
-              {citation.title}
-            </a>
-          </p>
-        </KeyFinding>
-      ))}
-    </ol>
+    <div className={cn("max-w-3xl", className)}>
+      <ol>
+        {findings.map((finding, i) => (
+          <KeyFinding key={i} index={i + 1}>
+            <span dangerouslySetInnerHTML={{ __html: findingHtml(finding) }} />
+          </KeyFinding>
+        ))}
+      </ol>
+      {citation ? (
+        <p className="mt-4 text-xs font-sans leading-5 text-muted-foreground">
+          Source for every item:{" "}
+          <a href={citation.url} className="editorial-link">
+            {citation.title}
+          </a>
+        </p>
+      ) : null}
+    </div>
   );
 }
 

@@ -108,7 +108,8 @@ export function splitReport(slug: string, raw: string): SplitReport {
 /** Numbered items from a "Summary of findings" section, kept verbatim. */
 export function numberedFindings(markdown: string): string[] {
   const parts = markdown.split(/^\d+\.\s+/m).slice(1);
-  return parts.map((p) => p.trim()).filter(Boolean);
+  // A rule that closes the section belongs to the document, not to the last item.
+  return parts.map((p) => p.replace(/\n\s*-{3,}\s*$/, "").trim()).filter(Boolean);
 }
 
 /**

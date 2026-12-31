@@ -90,7 +90,10 @@ export const regionMeasures: RegionMeasure[] = [
   {
     id: "qcew-total",
     label: "QCEW employment, current 17-county set",
-    value: totalCurrent?.emp2025 == null ? null : String(Math.round(totalCurrent.emp2025)),
+    value:
+      totalCurrent?.emp2025 == null
+        ? null
+        : Math.round(totalCurrent.emp2025).toLocaleString("en-US"),
     unit: "jobs (annual average, private ownership except all-ownerships total)",
     provenance: {
       source: "BLS QCEW county files, aggregated in qcew_fixed_geography.csv",
@@ -110,7 +113,7 @@ export const regionMeasures: RegionMeasure[] = [
       source: "No file in the pinned analysis",
       geography: GEOGRAPHY_SHORT,
       unit: "postings",
-      note: "Unresolved (U4). No job-postings dataset was migrated.",
+      note: "The analysis holds no job-postings file.",
     },
     isPlaceholder: true,
   },
@@ -123,7 +126,7 @@ export const regionMeasures: RegionMeasure[] = [
       source: "No file in the pinned analysis",
       geography: GEOGRAPHY_SHORT,
       unit: "providers",
-      note: "Unresolved (U4). No training-seat dataset was migrated.",
+      note: "The analysis holds no count of training seats.",
     },
     isPlaceholder: true,
   },

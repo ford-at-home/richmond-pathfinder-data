@@ -88,3 +88,14 @@ export function testedInto(soc: string): Claimed | null {
           : `${usable} of them passed both tests and have a known way in that takes two years of training or less.`;
   return { text: `${tested} ${outcome}`, claim: "routes.tested" };
 }
+
+/** The shrinking jobs whose tested moves lead into this one, each once, in the export's order. */
+export function testedOrigins(soc: string): { soc: string; title: string }[] {
+  const seen = new Set<string>();
+  return routesData.routes
+    .filter((r) => r.dst === soc && !seen.has(r.src) && seen.add(r.src))
+    .map((r) => ({
+      soc: r.src,
+      title: routesData.sources.find((s) => s.src === r.src)?.title ?? r.src,
+    }));
+}

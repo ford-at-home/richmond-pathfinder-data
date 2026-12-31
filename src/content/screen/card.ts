@@ -12,6 +12,7 @@ import {
   shrinkingNote,
   testedFor,
   testedInto,
+  testedOrigins,
   type TestedMoves,
 } from "@/content/screen/tested";
 import { plainSkillList } from "@/content/skillWords";
@@ -186,6 +187,8 @@ export type DestinationCard = {
   from: { intro: Claimed; jobs: { soc: string; title: string }[] } | null;
   /** What the December study found on moves into this job. */
   tested: Claimed | null;
+  /** The shrinking jobs those tested moves start from. Each links to its routes. */
+  testedFrom: { soc: string; title: string }[];
 };
 
 export function destinationCardFor(job: {
@@ -215,6 +218,7 @@ export function destinationCardFor(job: {
           }
         : null,
     tested: testedInto(job.code),
+    testedFrom: testedOrigins(job.code),
   };
 }
 

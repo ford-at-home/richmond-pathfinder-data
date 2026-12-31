@@ -86,15 +86,17 @@ function ResearchLibrary() {
                   const n = liveCount(story.slug);
                   return (
                     <li key={story.slug}>
-                      <ResearchCard story={story} />
-                      <p className="mt-2 annotation">
-                        {n > 0
-                          ? `${n} interactive figure${n === 1 ? "" : "s"}`
-                          : "Generated tables"}
-                        {story.keyFindings.length > 0
-                          ? ` · ${story.keyFindings.length} numbered findings`
-                          : ""}
-                      </p>
+                      <ResearchCard
+                        story={story}
+                        note={
+                          (n > 0
+                            ? `${n} interactive figure${n === 1 ? "" : "s"}`
+                            : "Generated tables") +
+                          (story.keyFindings.length > 0
+                            ? ` · ${story.keyFindings.length} numbered findings`
+                            : "")
+                        }
+                      />
                     </li>
                   );
                 })}

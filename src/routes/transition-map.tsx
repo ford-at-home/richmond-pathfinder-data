@@ -85,8 +85,8 @@ function TransitionMapPage() {
           </SectionIntro>
           <LimitationNote title="A pair is not a recommendation" tone="note">
             The source report is explicit: adjacency indicates transferable skill rather than an
-            easy or likely move. This page does not rank workers, invent skill-gap lists, or draw a
-            metro-wide network — the source site had none.
+            easy or likely move. This page does not rank workers, list skill gaps, or draw a
+            metro-wide network.
           </LimitationNote>
         </div>
       </PageSection>

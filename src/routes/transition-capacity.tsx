@@ -64,7 +64,7 @@ function TransitionCapacityPage() {
       />
 
       <PageSection labelledBy="thesis">
-        <div className="grid gap-8 lg:grid-cols-[1.15fr_1fr]">
+        <div>
           <SectionIntro
             eyebrow="Published report"
             title="Capacity exists, reach does not"
@@ -81,20 +81,13 @@ function TransitionCapacityPage() {
               Read the full Transition Capacity report
             </Link>
           </SectionIntro>
-          <LimitationNote title="Until U2 is decided, this is not a second full copy" tone="note">
-            The full markdown lives at /research/transition-capacity (and
-            /report/transition-capacity redirects there). This route quotes the published summary
-            and shows the section 5 figure rather than paraphrasing the report.
-          </LimitationNote>
         </div>
       </PageSection>
 
       {story && findings.length > 0 ? (
         <PageSection labelledBy="findings" className="rule-t">
-          <DepthLabel>In two minutes</DepthLabel>
           <SectionIntro
-            className="mt-2"
-            eyebrow="Summary of findings"
+            eyebrow="In two minutes"
             title="From the published report"
             lead="Numbered items below are the report's own summary, not a rewrite."
           >

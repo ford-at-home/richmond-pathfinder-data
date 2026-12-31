@@ -66,7 +66,7 @@ export function MetricCallout({
     <div className="border-t border-foreground bg-surface p-4">
       <p className="label-sm">{label}</p>
       <p className="numeric mt-2 text-[22px] text-foreground">
-        {value ?? <span className="text-muted-foreground">Not yet migrated</span>}
+        {value ?? <span className="text-muted-foreground">Not published</span>}
       </p>
       {unit ? <p className="mt-1 annotation">{unit}</p> : null}
       {note ? <p className="mt-2 annotation">{note}</p> : null}
@@ -121,7 +121,7 @@ export function ProgressionSteps({
           </div>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{step.question}</p>
           <p className="numeric mt-4 text-lg text-foreground">
-            {step.value ?? <span className="text-sm text-muted-foreground">Not yet migrated</span>}
+            {step.value ?? <span className="text-sm text-muted-foreground">Not published</span>}
           </p>
           {step.unit ? <p className="annotation">{step.unit}</p> : null}
           {step.note ? <p className="mt-2 annotation">{step.note}</p> : null}

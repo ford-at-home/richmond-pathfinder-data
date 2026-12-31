@@ -73,3 +73,14 @@ describe("navigation content", () => {
     expect(latest?.difference).not.toBeNull();
   });
 });
+
+describe("the section a page sits under", () => {
+  it("places job and evidence pages, and gives an unknown address none", async () => {
+    const { sectionOf } = await import("@/config/site");
+    expect(sectionOf("/job/43-4051")).toBe("/");
+    expect(sectionOf("/methodology")).toBe("/research");
+    expect(sectionOf("/research/tested-routes")).toBe("/research");
+    expect(sectionOf("/routes")).toBe("/routes");
+    expect(sectionOf("/nope/nothing")).toBe("");
+  });
+});
