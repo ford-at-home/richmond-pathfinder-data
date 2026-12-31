@@ -7,6 +7,7 @@ import {
 } from "@/content/bridge";
 import type { Claimed } from "@/content/claims";
 import { inRoleFor, type InRole } from "@/content/inRole";
+import { scarcityFor, type Scarcity } from "@/content/screen/scarcity";
 import {
   pairNote,
   shrinkingNote,
@@ -48,6 +49,8 @@ export type Card = {
   aiUse: Claimed;
   /** What the December study tested for this job. Absent where it tested nothing. */
   tested: TestedMoves | null;
+  /** Why no related job passes the study's first screen. Absent where one does. */
+  scarcity: Scarcity | null;
   /** Present when at least one route exists. */
   routesIntro: Claimed | null;
   routes: RouteCard[];
@@ -159,6 +162,12 @@ export function cardFor(job: WorkforceOccupation): Card {
     ],
     aiUse: BAND_MEANING[exposureBand(job.exposure)],
     tested: testedFor(job.soc),
+    scarcity: scarcityFor({
+      soc: job.soc,
+      group: job.group,
+      wage: job.wage,
+      routeCount: routes.length,
+    }),
     routesIntro:
       routes.length > 0
         ? {

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { buildAppendix, rowsForCard, type AppendixRow } from "@/content/appendix";
+import { constraints } from "@/content/analysis";
 import { NOT_A_COURSE, routeDuration } from "@/content/bridge";
 import { CLAIMS, claimFor, reviewBy, type ClaimKey } from "@/content/claims";
 import { inRoleFor, SOURCED_IN_ROLE } from "@/content/inRole";
@@ -110,6 +111,46 @@ describe("3 — every empty is a written empty state", () => {
     for (const { screenId, sentence } of published) {
       expect(sentence.trim().length, screenId).toBeGreaterThan(0);
       expect(sentence, screenId).not.toMatch(/\bN\/A\b|\bTBD\b|—\s*$/);
+    }
+  });
+});
+
+describe("3b — a job with no passing move says why", () => {
+  it("shows the four-condition tally on the nine jobs where none passes, and nowhere else", () => {
+    const shown = cards.filter((c) => c.scarcity !== null).map((c) => c.soc);
+    expect(shown.sort()).toEqual(
+      constraints
+        .filter((c) => c.viable === 0 && workforceOccupations.some((o) => o.soc === c.code))
+        .map((c) => c.code)
+        .sort(),
+    );
+    expect(shown).toHaveLength(9);
+  });
+
+  it("prints the pinned counts for software developers and the family pattern", () => {
+    const s = cards.find((c) => c.soc === "15-1252")!.scarcity!;
+    const text = [s.intro, ...s.fails, s.most, s.payCeiling!, s.change!, s.family!]
+      .map((c) => c.text)
+      .join(" ");
+    expect(text).toContain("none of the 22 passes all four");
+    expect(text).toContain("10 are missing from Greater Richmond's job counts");
+    expect(text).toContain("12 have enough measured AI use");
+    expect(text).toContain("10 lost jobs here");
+    expect(text).toContain("11 pay less on average");
+    expect(text).toContain("Only 2 of the 39 starting jobs");
+    expect(text).toContain("210 fewer of these jobs");
+    expect(text).toContain("inside the survey's sampling error");
+    expect(text).toContain("Of the 8 jobs in that family that lost positions here, 7 have no");
+    expect(s.siblings).toHaveLength(6);
+  });
+
+  it("writes a zero count as a word, and never claims a tie it does not have", () => {
+    const support = cards.find((c) => c.soc === "15-1232")!.scarcity!;
+    expect(support.fails[3]!.text).toBe("None pays less on average than this job.");
+    expect(support.payCeiling).toBeNull();
+    for (const c of cards) {
+      if (c.scarcity)
+        expect(c.scarcity.most.text, c.soc).toMatch(/^The reasons? that comes? up most/);
     }
   });
 });

@@ -129,6 +129,35 @@ export const CLAIMS = {
     priceStatus: "no price",
     reviewMonths: 12,
   },
+  /**
+   * The July analysis's adjacency screen. The exposure cut point is 0.15 and is
+   * described on screen in words. Counts overlap: a related job can fail several
+   * conditions at once.
+   */
+  "study.four-conditions": {
+    label: "MODELLED",
+    basis:
+      "Pinned analysis, output/binding_constraints.csv — each O*NET-related occupation tested on four conditions: in the Richmond OEWS data with at least 500 jobs, exposure below 0.15, no employment loss 2023 to 2025, mean wage not below the origin's",
+    retrieved: PINNED,
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
+  "study.pay-ceiling": {
+    label: "MODELLED",
+    basis: `${OEWS} — this job's annual mean ranked against the other 38 starting jobs`,
+    url: OEWS_URL,
+    retrieved: PINNED,
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
+  "oews.change-and-error": {
+    label: "MODELLED",
+    basis: `${OEWS}, May 2023 and May 2025 — the employment change set against the combined published relative standard errors; inside error when under 1.96 of them`,
+    url: OEWS_URL,
+    retrieved: PINNED,
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
   "map.no-routes": {
     label: "OPEN",
     basis: "No O*NET-related occupation for this SOC clears the map's pay-and-exposure screen",
