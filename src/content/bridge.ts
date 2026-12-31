@@ -80,7 +80,7 @@ const MANAGEMENT_GATE: Gate = {
       claim: "gate.selection-unmeasured",
     },
     {
-      text: "There is no certificate that opens this door. Short leadership classes exist and can help, but they are not the thing being asked for.",
+      text: "There is no certificate that opens this door. A supervision class can help, but it is not the thing being asked for.",
       claim: "training.no-local-supervising",
     },
   ],
@@ -352,7 +352,8 @@ const UNIVERSAL_CLASS: SelfStudyOption = {
   name: "Universal Class",
   provider: "Richmond Public Library",
   access: "Free with a library card",
-  covers: "Over 500 courses with an instructor, most ending in a certificate of completion",
+  covers:
+    "Over 600 self-paced courses with graded assignments, each ending in a certificate of completion",
   url: "https://richmondva.universalclass.com/promo.htm",
   claim: "free.universal-class",
 };
@@ -385,22 +386,15 @@ const TRAINING: Record<string, Training> = {
   supervising: {
     group: "Running a team or a budget",
     detail:
-      "Nothing local that we could find. No school or program in Greater Richmond sells a course in managing people. It is built by supervising people and by being given the responsibility. These are the nearest things the region sells, and none of them teaches the same skill.",
+      "The skill is built by supervising people and by being given the responsibility. The region's workforce college lists no short course in managing people for January to June 2027. These are the nearest things the region sells.",
     claim: "training.no-local-supervising",
     options: [
       {
-        name: "Leadership and supervision modules",
-        provider: "Community College Workforce Alliance",
-        cost: "$145–$295 each, one month, online",
+        name: "Principles of Supervision (BUS 111)",
+        provider: "Reynolds or Brightpoint Community College",
+        cost: "3 credits at in-state tuition, $187.60 a credit at Reynolds; seven weeks, online",
         scope: "Greater Richmond",
-        claim: "course.ccwa-leadership",
-      },
-      {
-        name: "Making the Move to Supervisor",
-        provider: "Community College Workforce Alliance",
-        cost: "Price not published",
-        scope: "Greater Richmond",
-        claim: "course.ccwa-move-to-supervisor",
+        claim: "course.vccs-supervision",
       },
       {
         name: "Project management (CAPM, then PMP)",
@@ -415,13 +409,20 @@ const TRAINING: Record<string, Training> = {
   analysing: {
     group: "Taking a system apart and judging it",
     detail:
-      "Nothing local that we could find, and this is the largest single training gap on the map. The nearest local courses — data analysis, Six Sigma, Power BI — are neighbouring skills, not this one. This is on our list of what the region is missing.",
+      "No short workforce course in the region teaches this, and it is the largest single training gap on the map. The nearest short courses, in data analysis, Six Sigma and Power BI, are neighboring skills. One for-credit course comes closer, and it is about computer systems.",
     claim: "training.no-local-analysis",
     options: [
       {
+        name: "Systems Analysis and Design (ITP 251)",
+        provider: "Reynolds Community College",
+        cost: "3 credits at in-state tuition, $187.60 a credit; 16 weeks, online",
+        scope: "Greater Richmond",
+        claim: "course.vccs-systems-analysis",
+      },
+      {
         name: "Entry Certificate in Business Analysis (ECBA)",
         provider: "International Institute of Business Analysis",
-        cost: "Price not published",
+        cost: "$395 for the exam package, less for members",
         scope: "National",
         claim: "course.iiba-ecba",
       },
@@ -488,12 +489,12 @@ export const FREE_LOCAL_HELP = {
     ],
   },
   fastForward: {
-    text: "The Community College Workforce Alliance, run by Reynolds and Brightpoint community colleges, sells short credential courses at a state-subsidised price: the student pays one-third, and only after finishing. In the July–December 2026 catalogue that share is $1,165 for nurse aide, $1,250 for CompTIA A+, $1,500 for pharmacy technician and $2,000 for a truck-driving license, with most courses taking 3 to 21 weeks.",
+    text: "The Community College Workforce Alliance, run by Reynolds and Brightpoint community colleges, sells short credential courses at a state-subsidized price: the state covers two-thirds for Virginia residents who finish the course, and the student pays one-third. In the January–June 2027 catalog that share is $1,165 for nurse aide, $1,250 for CompTIA A+, $1,500 for pharmacy technician and $1,800 for a truck-driving license.",
     claim: "help.fastforward-prices",
     links: [
       {
-        label: "CCWA course catalogue",
-        url: "https://ccwatraining.org/resources/docs/ccwa-spr2026-catalog-111025-interactive.pdf",
+        label: "CCWA course catalog",
+        url: "https://ccwatraining.org/resources/docs/ccwa-spr2027-brochure.pdf",
       },
       { label: "All programs and prices", url: "/data?dataset=training" },
     ],
@@ -506,7 +507,7 @@ export const FREE_LOCAL_HELP = {
     ],
   },
   board: {
-    text: "Virginia Career Works Capital Region is the regional workforce board, federally funded and free, with centers in Chesterfield, Henrico and Richmond West. Where this page says the region sells no course, or sells one at a price, they are who to ask about paying for it. Training there is not automatic: they assess eligibility over one to two weeks, give priority by need, and fund training for the occupations their own published list names.",
+    text: "Virginia Career Works Capital Region is the regional workforce board, federally funded and free, with centers in Chesterfield, Henrico and Richmond West. Where this page says the region sells no course, or sells one at a price, they are who to ask about paying for it. Training there is not automatic: they assess eligibility over one to two weeks, give priority by need, and fund training only where the work is in high demand.",
     claim: "help.workforce-board",
     links: [{ label: "Virginia Career Works Capital Region", url: "https://vcwcapital.com/" }],
   },

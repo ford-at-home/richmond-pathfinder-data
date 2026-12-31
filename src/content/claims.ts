@@ -52,6 +52,10 @@ const OEWS_URL = "https://www.bls.gov/oes/current/oes_40060.htm";
 
 const CCWA = "Community College Workforce Alliance course catalogue, Summer/Fall 2026";
 
+/** The catalogue that replaced it. Claims re-read on 2026-12-31 cite this one. */
+const CCWA_SPRING = "Community College Workforce Alliance course catalogue, January–June 2027";
+const CCWA_SPRING_URL = "https://ccwatraining.org/resources/docs/ccwa-spr2027-brochure.pdf";
+
 export const CLAIMS = {
   "oews.employment": {
     label: "REPORTED",
@@ -202,8 +206,9 @@ export const CLAIMS = {
   "gate.payroll-exam-open": {
     label: "REPORTED",
     basis:
-      "PayrollOrg Fundamental Payroll Certification — published eligibility: no prerequisite, no experience requirement",
-    retrieved: RESEARCHED,
+      "PayrollOrg Fundamental Payroll Certification — the certification page and the May 2026 candidate handbook: open to all, no eligibility requirements, an application has to be approved before registering",
+    url: "https://payroll.org/certification/certification/fundamental-payroll-certification-(fpc)",
+    retrieved: "2026-12-31",
     priceStatus: "no price",
     reviewMonths: 6,
   },
@@ -260,23 +265,27 @@ export const CLAIMS = {
 
   "training.no-local-supervising": {
     label: "OPEN",
-    basis: `${CCWA}, Augusoft search; Reynolds and Brightpoint catalogues — no course found teaching Management of Personnel Resources`,
-    retrieved: RESEARCHED,
+    basis:
+      "Community College Workforce Alliance self-paced course list for January to June 2027, read course by course: accounting, bookkeeping, Six Sigma, data analysis, entrepreneurship and nonprofit courses, and none in leadership or supervision. Reynolds and Brightpoint each schedule one for-credit section of BUS 111",
+    url: "https://ccwatraining.org/training-for-individuals/professional-development/self-paced-online-courses",
+    retrieved: "2026-12-31",
     priceStatus: "no price",
     reviewMonths: 6,
   },
   "training.no-local-analysis": {
     label: "OPEN",
-    basis: `${CCWA}; Reynolds and Brightpoint catalogues — no course found teaching Systems Analysis, Systems Evaluation or Operations Analysis`,
-    retrieved: RESEARCHED,
+    basis:
+      "Community College Workforce Alliance self-paced course list for January to June 2027, read course by course: data analysis, Six Sigma and Power BI, and no course in systems analysis, systems evaluation or operations analysis. Reynolds schedules ITP 251 for credit, which covers computer systems",
+    url: "https://ccwatraining.org/training-for-individuals/professional-development/self-paced-online-courses",
+    retrieved: "2026-12-31",
     priceStatus: "no price",
     reviewMonths: 6,
   },
   "training.math-for-credit": {
     label: "MODELLED",
     basis:
-      "Reynolds and Brightpoint for-credit mathematics; no short workforce course found targeting the O*NET Mathematics skill",
-    retrieved: RESEARCHED,
+      "Reynolds and Brightpoint for-credit mathematics; the Community College Workforce Alliance course list for January to June 2027 has no short course targeting the O*NET Mathematics skill",
+    retrieved: "2026-12-31",
     priceStatus: "not published",
     reviewMonths: 6,
   },
@@ -296,40 +305,47 @@ export const CLAIMS = {
     priceStatus: "no price",
     reviewMonths: 12,
   },
-  "course.ccwa-leadership": {
+  "course.vccs-supervision": {
     label: "REPORTED",
-    basis: `${CCWA} — leadership and supervision modules`,
-    retrieved: RESEARCHED,
+    basis:
+      "Virginia community colleges' live schedule — BUS 111 Principles of Supervision I, one online section each at Reynolds (15 March to 30 April 2027) and Brightpoint (13 January to 5 March 2027), 3 credits; Reynolds in-state tuition and fees $187.60 a credit for 2026-27",
+    url: "https://courses.vccs.edu/colleges/reynolds/courses/BUS111-PrinciplesofSupervisionI",
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
-  "course.ccwa-move-to-supervisor": {
+  "course.vccs-systems-analysis": {
     label: "REPORTED",
-    basis: `${CCWA} — Making the Move to Supervisor; listed without a price`,
-    retrieved: RESEARCHED,
-    priceStatus: "not published",
+    basis:
+      "Virginia community colleges' live schedule — ITP 251 Systems Analysis and Design, one online section at Reynolds, 11 January to 3 May 2027, 3 credits; Reynolds in-state tuition and fees $187.60 a credit for 2026-27",
+    url: "https://courses.vccs.edu/colleges/reynolds/courses/ITP251-SystemsAnalysisandDesign",
+    retrieved: "2026-12-31",
+    priceStatus: "published",
     reviewMonths: 6,
   },
   "course.ccwa-project-management": {
     label: "REPORTED",
-    basis: `${CCWA} — CAPM and PMP preparation`,
-    retrieved: RESEARCHED,
+    basis: `${CCWA_SPRING} — CAPM and PMP certification courses`,
+    url: CCWA_SPRING_URL,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "course.iiba-ecba": {
     label: "REPORTED",
     basis:
-      "International Institute of Business Analysis — Entry Certificate in Business Analysis; no price published to non-members",
-    retrieved: RESEARCHED,
-    priceStatus: "not published",
+      "International Institute of Business Analysis — Entry Certificate in Business Analysis; published price $395 for the exam package, lower for members, no experience required",
+    url: "https://www.iiba.org/business-analysis-certifications/ecba/",
+    retrieved: "2026-12-31",
+    priceStatus: "published",
     reviewMonths: 6,
   },
   "course.community-college-math": {
     label: "REPORTED",
     basis:
-      "Reynolds and Brightpoint for-credit tuition; financial aid eligibility per each college's published policy",
-    retrieved: RESEARCHED,
+      "Reynolds and Brightpoint for-credit tuition, set by the State Board for Community Colleges; Reynolds publishes $187.60 a credit in-state for the 2026-27 federal aid year",
+    url: "https://www.reynolds.edu/pay_for_college/tuition.html",
+    retrieved: "2026-12-31",
     priceStatus: "not published",
     reviewMonths: 6,
   },
@@ -340,43 +356,44 @@ export const CLAIMS = {
     label: "REPORTED",
     basis: "Khan Academy mathematics curriculum, provider's own description",
     url: "https://www.khanacademy.org/math",
-    retrieved: RESEARCHED,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "free.learning-express": {
     label: "REPORTED",
     basis: "Richmond Public Library — EBSCO Learning Express, library's own listing",
-    retrieved: RESEARCHED,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "free.accel": {
     label: "REPORTED",
     basis: "Richmond Public Library — EBSCOlearning ACCEL, library's own listing",
-    retrieved: RESEARCHED,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "free.universal-class": {
     label: "REPORTED",
     basis: "Richmond Public Library — Universal Class, library's own listing",
-    retrieved: RESEARCHED,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "free.brainfuse": {
     label: "REPORTED",
     basis: "Richmond Public Library — Brainfuse E-Learning, library's own listing",
-    retrieved: RESEARCHED,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "free.henrico-computer": {
     label: "REPORTED",
-    basis: "Henrico County Public Library — computer classes, library's own listing",
+    basis:
+      "Henrico County Public Library — computer classes page, and its jobs and career page, which calls them free classes in basic computer skills, Microsoft Word, Excel and other Office apps",
     url: "https://www.henricolibrary.org/computer-classes",
-    retrieved: RESEARCHED,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
@@ -393,16 +410,16 @@ export const CLAIMS = {
     basis:
       "Richmond Public Library and Henrico County Public Library published card eligibility, including the reciprocal agreement",
     url: "https://rvalibrary.org/services/get-card/",
-    retrieved: RESEARCHED,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "help.fastforward-prices": {
     label: "REPORTED",
     basis:
-      "CCWA course catalog, July–December 2026 — FastForward student prices (one-third share); JLARC Report 608 on cost sharing",
-    url: "https://ccwatraining.org/resources/docs/ccwa-spr2026-catalog-111025-interactive.pdf",
-    retrieved: "2026-11-12",
+      "CCWA course catalog, January–June 2027 — FastForward student prices; CCWA FastForward page on the two-thirds the state covers for those who complete",
+    url: CCWA_SPRING_URL,
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
@@ -410,16 +427,16 @@ export const CLAIMS = {
     label: "REPORTED",
     basis: "Brightpoint and Reynolds G3 pages — eligibility for no-cost tuition",
     url: "https://www.brightpoint.edu/training-workforce/g3/",
-    retrieved: "2026-11-12",
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },
   "help.workforce-board": {
     label: "REPORTED",
     basis:
-      "Virginia Career Works Capital Region — published centers, eligibility assessment and funding priorities",
-    url: "https://vcwcapital.com/",
-    retrieved: RESEARCHED,
+      "Virginia Career Works Capital Region — published centers; its orientation page gives one to two weeks to determine eligibility, a priority of service, and training only where the industry is in high demand",
+    url: "https://vcwcapital.com/orientation",
+    retrieved: "2026-12-31",
     priceStatus: "published",
     reviewMonths: 6,
   },

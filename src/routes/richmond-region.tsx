@@ -11,7 +11,6 @@ import {
 } from "@/components/page/PageHeader";
 import { DelineationSchematic } from "@/components/region/DelineationSchematic";
 import { QcewSeries } from "@/components/region/QcewSeries";
-import { ReservedDisclosure } from "@/components/story";
 import { qcewCurrent, regionLimitations, regionMeasures } from "@/content/region";
 import { GEOGRAPHY } from "@/lib/geography";
 
@@ -149,25 +148,10 @@ function RichmondRegionPage() {
           ))}
         </div>
         {unpublished.length > 0 ? (
-          <div className="mt-8">
-            <ReservedDisclosure
-              title="Hiring demand and training providers (no file)"
-              summary="The analysis holds no job-postings file and no count of training seats, so neither is shown. A map of AI exposure by city or county cannot be built from these files."
-            >
-              <div className="grid gap-5 sm:grid-cols-2">
-                {unpublished.map((m) => (
-                  <MetricCallout
-                    key={m.id}
-                    label={m.label}
-                    value={m.value}
-                    unit={m.unit}
-                    note={m.provenance.note}
-                    isPlaceholder={m.isPlaceholder}
-                  />
-                ))}
-              </div>
-            </ReservedDisclosure>
-          </div>
+          <p className="mt-8 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+            The analysis holds no job-postings file and no count of training seats, so hiring demand
+            and training providers are not shown.
+          </p>
         ) : null}
       </PageSection>
     </ProseContainer>

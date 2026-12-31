@@ -1,27 +1,16 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { EVIDENCE_TRAIL } from "@/components/page/Wayfinding";
 
-import { DataTable } from "@/components/data";
 import { LiveFigure } from "@/components/research/LiveFigure";
-import {
-  LimitationNote,
-  MetricCallout,
-  PlaceholderBadge,
-  ProgressionSteps,
-} from "@/components/editorial";
+import { LimitationNote } from "@/components/editorial";
 import {
   PageHeader,
   PageSection,
   ProseContainer,
   SectionIntro,
 } from "@/components/page/PageHeader";
-import { DepthLabel, FindingList, ReservedDisclosure } from "@/components/story";
-import {
-  capacityLimitations,
-  capacityStages,
-  evidenceSections,
-  scenarioControls,
-} from "@/content/capacity";
+import { FindingList } from "@/components/story";
+import { capacityLimitations } from "@/content/capacity";
 import { getStory } from "@/content/research";
 import { GEOGRAPHY, REPORT_PERIOD } from "@/lib/geography";
 
@@ -127,74 +116,15 @@ function TransitionCapacityPage() {
         </div>
       </PageSection>
 
-      <PageSection labelledBy="reserved" className="rule-t">
-        <DepthLabel>Not in the source</DepthLabel>
-        <h2 id="reserved" className="mt-2 section-lead">
-          Reserved calculator
+      <PageSection labelledBy="not-computed" className="rule-t">
+        <h2 id="not-computed" className="section-lead">
+          What the report does not compute
         </h2>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-          The published report does not compute exposed workers minus openings minus seats. Opening
-          the panel below shows the empty scaffold. Nothing in it is a finding.
+          The published report does not work out exposed workers minus openings minus training
+          seats. No postings file and no seat count is in the source, so this page shows no gap
+          figure.
         </p>
-        <div className="mt-6">
-          <ReservedDisclosure
-            title="Six-stage gap calculator (empty)"
-            summary="Not in the published analysis. Values stay empty until a sourced file exists."
-          >
-            <ProgressionSteps
-              steps={capacityStages.map((s) => ({
-                id: s.id,
-                label: s.label,
-                question: s.question,
-                value: s.value === null ? null : String(s.value),
-                unit: s.unit,
-                note: s.note,
-              }))}
-            />
-            <div className="mt-6">
-              <DataTable
-                caption="Stage inputs as a table — empty because the chain is not in the source."
-                columns={[
-                  { key: "stage", label: "Stage" },
-                  { key: "question", label: "Question" },
-                  { key: "value", label: "Value", numeric: true },
-                  { key: "unit", label: "Unit" },
-                ]}
-                rows={capacityStages.map((s) => ({
-                  stage: s.label,
-                  question: s.question,
-                  value: s.value === null ? null : String(s.value),
-                  unit: s.unit ?? null,
-                }))}
-              />
-            </div>
-            <div className="mt-8 grid gap-5 md:grid-cols-2">
-              {evidenceSections.map((section) => (
-                <div key={section.id} className="border border-border bg-surface p-4">
-                  <p className="label-sm">{section.label}</p>
-                  <p className="mt-2 text-sm text-muted-foreground">{section.note}</p>
-                  <MetricCallout
-                    label="Headline measure"
-                    value={null}
-                    note="No sourced file."
-                    isPlaceholder
-                  />
-                </div>
-              ))}
-            </div>
-            <div className="mt-8 border border-border bg-surface p-5">
-              <PlaceholderBadge>Controls not in the source</PlaceholderBadge>
-              <ul className="mt-4 divide-y divide-border">
-                {scenarioControls.map((c) => (
-                  <li key={c.id} className="flex items-center justify-between gap-4 py-3">
-                    <span className="text-sm text-foreground">{c.label}</span>
-                    <span className="annotation">{c.state}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </ReservedDisclosure>
-        </div>
       </PageSection>
     </ProseContainer>
   );

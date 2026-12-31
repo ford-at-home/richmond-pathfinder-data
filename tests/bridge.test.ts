@@ -88,10 +88,16 @@ describe("gates", () => {
 });
 
 describe("training honesty", () => {
-  it("publishes no Greater Richmond course for business analysis", () => {
+  it("claims no short local course for business analysis, and names the one for-credit course as what it is", () => {
+    // Re-checked 2026-12-31: the workforce college still lists nothing, but
+    // Reynolds schedules ITP 251 for credit. Leaving it out would be a claim
+    // the schedule contradicts; calling it the same skill would erase the gap.
     const analysing = trainingForSkill("Systems Analysis");
-    expect(analysing.options.every((o) => o.scope === "National")).toBe(true);
-    expect(analysing.detail).toMatch(/nothing local that we could find/i);
+    expect(analysing.detail).toMatch(/no short workforce course in the region teaches this/i);
+    expect(analysing.detail).toMatch(/largest single training gap/i);
+    const local = analysing.options.filter((o) => o.scope !== "National");
+    expect(local.map((o) => o.claim)).toEqual(["course.vccs-systems-analysis"]);
+    expect(local[0]!.cost).toMatch(/credits/);
   });
 
   it("mints no certificate for skills that experience builds", () => {
