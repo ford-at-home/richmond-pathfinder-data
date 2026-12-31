@@ -1,10 +1,9 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { JobSearch } from "@/components/job/JobSearch";
 import { PageHeader, PageSection, ProseContainer } from "@/components/page/PageHeader";
 import { siteConfig } from "@/config/site";
 import { listCounts } from "@/content/listCounts";
-import { workforceOccupations } from "@/content/workforce";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -27,14 +26,8 @@ function Home() {
   return (
     <ProseContainer>
       <PageHeader
-        eyebrow="Richmond VA MSA (BLS 40060)"
         title="Find a job"
-        lead={siteConfig.tagline}
-        meta={[
-          { label: "Starting jobs", value: String(workforceOccupations.length) },
-          { label: "Job families", value: String(n.families) },
-          { label: "Geography", value: "Richmond VA MSA" },
-        ]}
+        lead="These are the Greater Richmond jobs where people already use AI a lot. Pick the one you do now to see nearby jobs that pay more and use AI less."
       />
 
       <PageSection labelledBy="job-list">
@@ -48,6 +41,11 @@ function Home() {
         </p>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           This is not a ranking of people, and it is not a list of jobs to cut.
+        </p>
+        <p className="mt-6 max-w-2xl text-sm leading-relaxed text-foreground">
+          <Link to="/routes" className="editorial-link">
+            See which moves were tested against hiring, starting pay and local courses
+          </Link>
         </p>
       </PageSection>
     </ProseContainer>

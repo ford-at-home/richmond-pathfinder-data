@@ -53,8 +53,13 @@ export function JobSearch() {
       />
 
       {empty ? (
-        <p className="mt-6 text-sm text-muted-foreground" role="status">
-          No jobs on this list match that name.
+        <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground" role="status">
+          No jobs on this list match that name. The list has only office, sales, business and
+          computer jobs.{" "}
+          <Link to="/routes" className="editorial-link">
+            The tested routes cover some others
+          </Link>
+          .
         </p>
       ) : (
         <div className="mt-10 grid grid-cols-1 gap-10">

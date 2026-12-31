@@ -52,6 +52,8 @@ const lock = {
   pinnedAt: new Date().toISOString(),
   routeCount: page.data.routes.length,
   sourceCount: page.data.sources.length,
+  // The job pages link to the finder for these codes without loading the export.
+  sources: page.data.sources.map((s) => s.src).sort(),
   files,
 };
 writeFileSync(

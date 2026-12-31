@@ -136,7 +136,10 @@ export function RouteFinder({ data }: { data: RoutesData }) {
   useEffect(() => {
     const fromHash = () => {
       const h = window.location.hash.slice(1);
-      if (data.sources.some((s) => s.src === h)) setSrc(h);
+      if (!data.sources.some((s) => s.src === h)) return;
+      setSrc(h);
+      const mark = document.getElementById("finder");
+      (mark?.closest("section") ?? mark)?.scrollIntoView();
     };
     fromHash();
     window.addEventListener("hashchange", fromHash);

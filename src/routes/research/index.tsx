@@ -52,7 +52,7 @@ function ResearchLibrary() {
       <PageHeader
         eyebrow="Evidence"
         title="How we know"
-        lead="Explore the data underlying these mappings"
+        lead="The reports, data and method behind every number on this site."
       />
 
       <PageSection labelledBy="library">

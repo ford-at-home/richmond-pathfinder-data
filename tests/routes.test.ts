@@ -26,6 +26,7 @@ describe("tested routes", () => {
   it("carries every route and source the lock counted", () => {
     expect(routesData.routes).toHaveLength(routesPin.routeCount);
     expect(routesData.sources).toHaveLength(routesPin.sourceCount);
+    expect(routesData.sources.map((s) => s.src).sort()).toEqual(routesPin.sources);
   });
 
   it("states counts in its prose that match the data beside it", () => {

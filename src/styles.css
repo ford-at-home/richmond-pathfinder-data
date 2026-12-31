@@ -354,3 +354,19 @@
     }
   }
 }
+
+/* A long address or file path wraps inside its column on a phone, and a code
+   block scrolls inside itself, so no page scrolls sideways. */
+@layer base {
+  main :where(a, code) {
+    overflow-wrap: break-word;
+  }
+
+  main pre {
+    overflow-x: auto;
+  }
+
+  main pre code {
+    overflow-wrap: normal;
+  }
+}

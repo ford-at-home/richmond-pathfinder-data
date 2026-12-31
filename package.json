@@ -12,6 +12,7 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "appendix": "bun scripts/build-appendix.ts",
+    "sitemap": "bun scripts/build-sitemap.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

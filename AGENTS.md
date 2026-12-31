@@ -34,3 +34,5 @@ Research findings cite one immutable pinned report URL through the required repo
 
 
 `/routes` and the Tested Routes report are a byte-for-byte copy of the analysis repository's own page export (`data/source/routes/page.json`, `data/source/reports/tested-routes.md`), pinned in `src/content/data/routes.lock.json` at a later commit than the July analysis pin. Do not write or edit a sentence or number on that page here: change it in the analysis and run `node scripts/pin-routes.mjs`. `tests/routes.test.ts` fails if the copies differ from the lock.
+
+`public/sitemap.xml` is generated from the job and report lists. After adding a job or a report, run `bun run sitemap`; `tests/sitemap.test.ts` fails until the file matches.

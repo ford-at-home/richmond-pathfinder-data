@@ -11,12 +11,10 @@ import {
   routesData,
   routesLead,
   routesPin,
-  routesPinDate,
   routesPinShort,
   routesPinUrl,
   routesProse,
 } from "@/content/routes";
-import { GEOGRAPHY } from "@/lib/geography";
 
 import "@/components/routes/routes.css";
 
@@ -48,17 +46,13 @@ function Prose({ html, wide }: { html: string; wide?: boolean }) {
 function RoutesPage() {
   return (
     <ProseContainer>
-      <PageHeader
-        eyebrow="Tested routes"
-        title={routesProse.headline}
-        lead={routesLead}
-        meta={[
-          { label: "Geography", value: GEOGRAPHY },
-          { label: "Routes tested", value: String(routesPin.routeCount) },
-          { label: "Analysis pin", value: routesPinShort },
-          { label: "Copied", value: routesPinDate },
-        ]}
-      />
+      <PageHeader eyebrow="Tested routes" title={routesProse.headline} lead={routesLead}>
+        <p className="mt-6 text-sm">
+          <a href="#find" className="editorial-link">
+            Find the routes out of one job
+          </a>
+        </p>
+      </PageHeader>
 
       <PageSection labelledBy="baseline">
         <SectionIntro eyebrow="Baseline" title="Where things stand, December 2026">
@@ -83,6 +77,7 @@ function RoutesPage() {
         </p>
       </PageSection>
 
+      <div id="find" />
       <PageSection labelledBy="finder" className="rule-t">
         <SectionIntro
           eyebrow="Route finder"

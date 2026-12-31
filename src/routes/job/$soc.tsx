@@ -1,4 +1,4 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 import { DestinationList } from "@/components/job/DestinationList";
 import { PageHeader, PageSection, ProseContainer } from "@/components/page/PageHeader";
@@ -6,7 +6,11 @@ import { FREE_LOCAL_HELP, PARTIAL_COURSE_LIST } from "@/content/bridge";
 import type { Claimed } from "@/content/claims";
 import { occupations as analysisOccupations } from "@/content/occupations";
 import { cardFor, destinationCardFor, type Card } from "@/content/screen/card";
+import routesLock from "@/content/data/routes.lock.json";
 import { occupationBySoc, workforceMeta, type WorkforceOccupation } from "@/content/workforce";
+
+/** Jobs the December analysis tested routes out of. The finder opens on the job named in the link. */
+const TESTED = new Set<string>(routesLock.sources);
 
 type OriginPage = { kind: "origin"; job: WorkforceOccupation };
 type DestinationPage = {
@@ -39,7 +43,11 @@ export const Route = createFileRoute("/job/$soc")({
             "How much of this work people in Greater Richmond already do with AI, and nearby jobs that pay more and use it less.",
         },
         { property: "og:title", content: `${title} — Richmond Workforce Transition` },
-        { property: "og:description", content: "How much of this work people in Greater Richmond already do with AI, and nearby jobs that pay more and use it less." },
+        {
+          property: "og:description",
+          content:
+            "How much of this work people in Greater Richmond already do with AI, and nearby jobs that pay more and use it less.",
+        },
         { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary_large_image" },
       ],
@@ -131,6 +139,13 @@ function JobPage() {
             <DestinationList routes={card.routes} />
           </>
         )}
+        {TESTED.has(card.soc) ? (
+          <p className="mt-8 max-w-2xl text-sm leading-relaxed text-foreground">
+            <Link to="/routes" hash={card.soc} className="editorial-link">
+              See which moves out of this job were tested against hiring and starting pay
+            </Link>
+          </p>
+        ) : null}
       </PageSection>
 
       <Staying stay={card.stay} />
@@ -140,7 +155,12 @@ function JobPage() {
           Free help in Greater Richmond
         </h2>
         <dl className="mt-4 max-w-2xl space-y-4 text-sm">
-          {[FREE_LOCAL_HELP.card, FREE_LOCAL_HELP.fastForward, FREE_LOCAL_HELP.g3, FREE_LOCAL_HELP.board].map((item) => (
+          {[
+            FREE_LOCAL_HELP.card,
+            FREE_LOCAL_HELP.fastForward,
+            FREE_LOCAL_HELP.g3,
+            FREE_LOCAL_HELP.board,
+          ].map((item) => (
             <div key={item.text}>
               <dt className="leading-relaxed text-foreground">{item.text}</dt>
               <dd className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1">

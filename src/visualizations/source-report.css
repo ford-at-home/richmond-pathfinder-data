@@ -2,7 +2,6 @@
 
 /* Nested so report classes cannot restyle the Lovable shell. */
 .source-report {
-
   /* ---------- masthead additions ---------- */
 
   .masthead__kicker {
@@ -36,7 +35,7 @@
 
   @media (max-width: 68rem) {
     .report {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 1.5rem;
     }
   }
@@ -107,6 +106,7 @@
   /* ---------- the document ---------- */
 
   .report__body {
+    min-width: 0;
     max-width: 42rem;
     padding-bottom: 3rem;
   }
