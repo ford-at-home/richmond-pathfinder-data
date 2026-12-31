@@ -104,6 +104,7 @@ export function rowsForCard(card: Card): AppendixRow[] {
     ...rows(`${soc} / header / ai-use`, card.aiUse),
     ...rows(`${soc} / tested / intro`, card.tested?.intro),
     ...rows(`${soc} / scarcity / intro`, card.scarcity?.intro),
+    ...rows(`${soc} / scarcity / not-the-tests`, card.scarcity?.notTheTests),
     ...rows(`${soc} / scarcity / conditions`, card.scarcity?.fails),
     ...rows(`${soc} / scarcity / overlap`, card.scarcity?.overlap),
     ...rows(`${soc} / scarcity / most`, card.scarcity?.most),

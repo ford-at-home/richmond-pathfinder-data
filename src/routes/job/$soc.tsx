@@ -168,7 +168,17 @@ function JobPage() {
         <OnThisPage
           items={[
             ...(card.tested ? [{ id: "tested", label: "Tested moves" }] : []),
-            ...(card.scarcity ? [{ id: "scarcity", label: "Why no move passes" }] : []),
+            ...(card.scarcity
+              ? [
+                  {
+                    id: "scarcity",
+                    label:
+                      card.scarcity.passing.length > 0
+                        ? "Why so few pass the test"
+                        : "Why none passes the test",
+                  },
+                ]
+              : []),
             { id: "next-jobs", label: "Similar jobs" },
             ...(card.build.length > 0 ? [{ id: "build", label: "Building the skills" }] : []),
             { id: "staying", label: "Staying in this job" },
@@ -205,11 +215,34 @@ function JobPage() {
       {card.scarcity ? (
         <PageSection labelledBy="scarcity">
           <h2 id="scarcity" className="font-display text-lg font-semibold text-foreground">
-            Why no related job passes
+            {card.scarcity.passing.length > 0
+              ? "Why so few related jobs pass the test"
+              : "Why no related job passes the test"}
           </h2>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
             {card.scarcity.intro.text}
           </p>
+          {card.scarcity.passing.length > 0 ? (
+            <>
+              <ul className="mt-3 flex max-w-2xl flex-wrap gap-x-4 gap-y-1 text-sm">
+                {card.scarcity.passing.map((j) => (
+                  <li key={j.soc}>
+                    <Link to="/job/$soc" params={{ soc: j.soc }} className="editorial-link">
+                      {j.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              {card.scarcity.notTheTests ? (
+                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-foreground">
+                  {card.scarcity.notTheTests.text}
+                </p>
+              ) : null}
+              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
+                The rest fail at least one condition.
+              </p>
+            </>
+          ) : null}
           <ul className="mt-4 max-w-2xl list-disc space-y-1 pl-5 text-sm text-foreground">
             {card.scarcity.fails.map((f) => (
               <li key={f.text}>{f.text}</li>

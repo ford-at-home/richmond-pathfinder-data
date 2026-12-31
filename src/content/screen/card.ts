@@ -49,7 +49,7 @@ export type Card = {
   aiUse: Claimed;
   /** What the December study tested for this job. Absent where it tested nothing. */
   tested: TestedMoves | null;
-  /** Why no related job passes the study's first screen. Absent where one does. */
+  /** Why few related jobs, or none, pass the study's first screen. Absent where it did not look. */
   scarcity: Scarcity | null;
   /** Present when at least one route exists. */
   routesIntro: Claimed | null;
@@ -167,6 +167,7 @@ export function cardFor(job: WorkforceOccupation): Card {
       group: job.group,
       wage: job.wage,
       routeCount: routes.length,
+      tested: testedFor(job.soc) !== null,
     }),
     routesIntro:
       routes.length > 0

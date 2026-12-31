@@ -1,16 +1,18 @@
 import { constraints, type Constraint } from "@/content/analysis";
 import type { Claimed } from "@/content/claims";
 import { occupations } from "@/content/occupations";
+import { transitions } from "@/content/transitions";
 import { workforceOccupations } from "@/content/workforce";
 
 /**
- * Why a job has no move out that the study's first screen accepts.
+ * Why a job has few moves out, or none, that the study's first screen accepts.
  *
  * The screen compares a shrinking job with each job O*NET calls related to it and
- * keeps a related job only if it passes four conditions. For nine of the 39
- * starting jobs none passes, and seven of those nine are computer jobs. A reader
- * on one of those screens is shown the tally, so "nothing here" arrives with its
- * reasons rather than as a blank.
+ * keeps a related job only if it passes four conditions. The screen covers 20 of
+ * the 39 starting jobs. For nine of them none passes, and seven of those nine are
+ * computer jobs; for the other 11 between one and three pass, and those are
+ * named. A reader is shown the tally, so "nothing here" or "only these" arrives
+ * with its reasons.
  *
  * Every count is read from the pinned `binding_constraints` export. The exposure
  * cut point is described in words and never printed.
@@ -18,9 +20,14 @@ import { workforceOccupations } from "@/content/workforce";
 
 export type Scarcity = {
   intro: Claimed;
+  /** The related jobs that pass all four, from the published pair table. */
+  passing: { soc: string; title: string }[];
+  /** Present when the December study also tested moves out of this job. */
+  notTheTests: Claimed | null;
   /** One sentence per condition, in the export's order. */
   fails: Claimed[];
-  overlap: Claimed;
+  /** Present when the four counts overlap. */
+  overlap: Claimed | null;
   /** Which condition fails most often. */
   most: Claimed;
   /** Present when this is one of the best-paid starting jobs. */
@@ -69,9 +76,20 @@ export function scarcityFor(job: {
   group: string;
   wage: number | null;
   routeCount: number;
+  tested: boolean;
 }): Scarcity | null {
   const c = constraints.find((row) => row.code === job.soc);
-  if (!c || c.viable !== 0) return null;
+  if (!c) return null;
+
+  const passing = transitions
+    .filter((t) => t.fromId === job.soc)
+    .map((t) => ({ soc: t.toId, title: t.toTitle }));
+  const outcome =
+    passing.length === 0
+      ? `none of the ${c.neighbours} passes all four`
+      : passing.length === 1
+        ? `only one of the ${c.neighbours} passes all four`
+        : `only ${passing.length} of the ${c.neighbours} pass all four`;
 
   const n = c.neighbours;
   const fails: Claimed[] = [
@@ -109,14 +127,25 @@ export function scarcityFor(job: {
 
   return {
     intro: {
-      text: `The study's first screen compared this job with the ${n} jobs most like it. It keeps a related job only if that job passes four conditions, and none of the ${n} passes all four.`,
+      text: `The study's first screen compared this job with the ${n} jobs most like it. It keeps a related job only if that job passes four conditions, and ${outcome}.`,
       claim: CLAIM,
     },
+    passing,
+    notTheTests:
+      passing.length > 0 && job.tested
+        ? {
+            text: "Passing these four conditions is not the same as passing the December tests on this page, which checked hiring and starting pay.",
+            claim: CLAIM,
+          }
+        : null,
     fails,
-    overlap: {
-      text: `A related job can fail more than one condition, so these counts add up to more than ${n}.`,
-      claim: CLAIM,
-    },
+    overlap:
+      c.absent + c.exposed + c.shrinking + c.paysLess > n - c.viable
+        ? {
+            text: `A related job can fail more than one condition, so these counts add up to more than the ${n - c.viable} that fail.`,
+            claim: CLAIM,
+          }
+        : null,
     most: { text: mostCommon(c), claim: CLAIM },
     payCeiling:
       higherPaid != null && higherPaid < 10 && c.paysLess > 0
@@ -133,7 +162,7 @@ export function scarcityFor(job: {
     stricter:
       job.routeCount > 0
         ? {
-            text: "This is a stricter bar than the list of similar jobs on this page, which asks only that a job pay more and use AI less.",
+            text: "This is a different bar from the one behind the list of similar jobs on this page, which asks only that a job pay more and use AI less.",
             claim: CLAIM,
           }
         : null,

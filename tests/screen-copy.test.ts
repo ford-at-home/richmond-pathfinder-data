@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { buildAppendix, rowsForCard, type AppendixRow } from "@/content/appendix";
 import { constraints } from "@/content/analysis";
+import { occupations as analysisOccupations } from "@/content/occupations";
 import { NOT_A_COURSE, routeDuration } from "@/content/bridge";
 import { CLAIMS, claimFor, reviewBy, type ClaimKey } from "@/content/claims";
 import { inRoleFor, SOURCED_IN_ROLE } from "@/content/inRole";
@@ -116,15 +117,35 @@ describe("3 — every empty is a written empty state", () => {
 });
 
 describe("3b — a job with no passing move says why", () => {
-  it("shows the four-condition tally on the nine jobs where none passes, and nowhere else", () => {
-    const shown = cards.filter((c) => c.scarcity !== null).map((c) => c.soc);
-    expect(shown.sort()).toEqual(
+  it("shows the four-condition tally on every starting job the screen covered", () => {
+    const shown = cards.filter((c) => c.scarcity !== null);
+    expect(shown.map((c) => c.soc).sort()).toEqual(
       constraints
-        .filter((c) => c.viable === 0 && workforceOccupations.some((o) => o.soc === c.code))
+        .filter((c) => workforceOccupations.some((o) => o.soc === c.code))
         .map((c) => c.code)
         .sort(),
     );
-    expect(shown).toHaveLength(9);
+    expect(shown).toHaveLength(20);
+    expect(shown.filter((c) => c.scarcity!.passing.length === 0)).toHaveLength(9);
+  });
+
+  it("names exactly as many passing jobs as the pinned count, each with a page", () => {
+    for (const card of cards) {
+      if (!card.scarcity) continue;
+      const row = constraints.find((c) => c.code === card.soc)!;
+      expect(card.scarcity.passing, card.soc).toHaveLength(row.viable);
+      for (const j of card.scarcity.passing) {
+        expect(
+          analysisOccupations.some((o) => o.code === j.soc),
+          j.soc,
+        ).toBe(true);
+      }
+    }
+    const service = cards.find((c) => c.soc === "43-4051")!.scarcity!;
+    expect(service.intro.text).toContain("only one of the 23 passes all four");
+    expect(service.passing.map((j) => j.title)).toEqual([
+      "Claims Adjusters, Examiners, and Investigators",
+    ]);
   });
 
   it("prints the pinned counts for software developers and the family pattern", () => {
