@@ -7,7 +7,7 @@
   .masthead__kicker {
     margin: 0 0 0.75rem;
     font-family: var(--mono);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
@@ -62,7 +62,7 @@
 
   .toc__title {
     font-family: var(--mono);
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--ink-faint);
@@ -94,7 +94,7 @@
   .toc__live {
     display: block;
     font-family: var(--mono);
-    font-size: 0.62rem;
+    font-size: 0.75rem;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--ink);
@@ -311,7 +311,7 @@
   .card__meta {
     margin-top: 0.7rem !important;
     font-family: var(--mono);
-    font-size: 0.68rem !important;
+    font-size: 0.75rem !important;
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--ink-faint) !important;

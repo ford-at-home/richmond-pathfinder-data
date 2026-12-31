@@ -95,6 +95,53 @@ function JobPage() {
             {card.aiUse.text}
           </p>
         </PageHeader>
+
+        {card.tested ? (
+          <PageSection labelledBy="tested">
+            <h2 id="tested" className="font-display text-lg font-semibold text-foreground">
+              Moves tested in December
+            </h2>
+            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
+              {card.tested.text}
+            </p>
+            <p className="mt-5 text-sm">
+              <Link to="/routes" className="editorial-link">
+                See the tested routes
+              </Link>
+            </p>
+          </PageSection>
+        ) : null}
+
+        <PageSection labelledBy="from">
+          <h2 id="from" className="font-display text-lg font-semibold text-foreground">
+            {card.from ? "Jobs that lead here" : "Start from your own job"}
+          </h2>
+          {card.from ? (
+            <>
+              <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
+                {card.from.intro.text}
+              </p>
+              <ul className="mt-2 max-w-2xl text-sm">
+                {card.from.jobs.map((j) => (
+                  <li key={j.soc}>
+                    <Link
+                      to="/job/$soc"
+                      params={{ soc: j.soc }}
+                      className="inline-block py-2 font-medium text-foreground no-underline hover:underline"
+                    >
+                      {j.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : null}
+          <p className="mt-5 text-sm">
+            <Link to="/" className="editorial-link">
+              Look up the job you have now
+            </Link>
+          </p>
+        </PageSection>
       </ProseContainer>
     );
   }
@@ -142,7 +189,7 @@ function JobPage() {
         {card.noRoutes ? (
           <>
             <h2 id="next-jobs" className="font-display text-lg font-semibold text-foreground">
-              Next jobs from here
+              Similar jobs that pay more
             </h2>
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
               {card.noRoutes.text}

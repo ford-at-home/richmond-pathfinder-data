@@ -55,7 +55,7 @@ function FactRows({ f }: { f: RouteFacts | undefined }) {
           "No named posting found"
         ) : (
           <details>
-            <summary className="cursor-pointer text-[color:var(--signal-700)]">
+            <summary className="cursor-pointer py-1.5 text-[color:var(--signal-700)]">
               {f.postings.length} named posting{f.postings.length === 1 ? "" : "s"}
             </summary>
             <ul className="mt-2 list-disc space-y-1.5 pl-5">
@@ -79,7 +79,7 @@ function FactRows({ f }: { f: RouteFacts | undefined }) {
       {f.training.length > 0 ? (
         <Row label="Programs">
           <details>
-            <summary className="cursor-pointer text-[color:var(--signal-700)]">
+            <summary className="cursor-pointer py-1.5 text-[color:var(--signal-700)]">
               {f.training.length} option{f.training.length === 1 ? "" : "s"}
             </summary>
             <ul className="mt-2 list-disc space-y-1.5 pl-5">

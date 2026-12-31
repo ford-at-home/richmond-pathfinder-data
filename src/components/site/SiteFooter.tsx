@@ -13,7 +13,7 @@ export function SiteFooter() {
             {siteConfig.tagline}
           </p>
           <p className="mt-3 annotation max-w-md">
-            Reports are the evidence behind Find a job, reproduced from{" "}
+            Reports are the evidence behind Find your job, reproduced from{" "}
             <a href={pinRepoUrl} className="editorial-link">
               {pinRepo}
             </a>{" "}

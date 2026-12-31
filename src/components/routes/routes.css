@@ -134,6 +134,7 @@
 
 .routes-prose details summary {
   cursor: pointer;
+  padding-block: 0.4rem;
   color: var(--signal-700);
 }
 

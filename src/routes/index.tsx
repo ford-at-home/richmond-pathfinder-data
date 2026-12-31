@@ -27,7 +27,7 @@ function Home() {
 
   return (
     <ProseContainer>
-      <PageHeader title="Find a job" lead={LEAD} />
+      <PageHeader title="Find your job" lead={LEAD} />
 
       <PageSection labelledBy="job-list">
         <span id="job-list" className="sr-only">

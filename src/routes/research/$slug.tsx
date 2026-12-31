@@ -93,8 +93,8 @@ function ResearchStoryPage() {
           ) : null}
           {story.slug === "transition-capacity" ? (
             <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-              The pair table in this report is jobs that already shrank. Find a job is a different
-              starting list.
+              The pair table in this report is jobs that already shrank. Find your job is a
+              different starting list.
             </p>
           ) : null}
           <SkipToDocument />

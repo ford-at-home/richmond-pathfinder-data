@@ -1,8 +1,8 @@
 {
   "repo": "hack4rva/richmond-ai-impact-analysis",
-  "ref": "ff3acde7b023fb66c16bc9705de953b9b9ff7c10",
+  "ref": "18249bd49a92f7867e50e433c7b248cbd7c37237",
   "refName": "main",
-  "pinnedAt": "2026-12-31T08:36:12.864Z",
+  "pinnedAt": "2026-12-31T11:48:47.584Z",
   "routeCount": 105,
   "sourceCount": 33,
   "sources": [
@@ -41,7 +41,7 @@
     "43-9021"
   ],
   "files": {
-    "output/routes_page/page.json": "5bab96689a984d9a250fd32ebf62a4d0c21fc2e03bd8449c46508603e2152eee",
+    "output/routes_page/page.json": "62591bc491471df030e133e5347c54726c9b7bb40a40f376c5e0c152f88739e9",
     "reports/tested-routes.md": "20c71c47e7a4e994e86cde08c3e73fee1c0d4754855c77c3d138256ccd3071d8"
   }
 }

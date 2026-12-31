@@ -1,7 +1,8 @@
+import { SITE_ORIGIN } from "@/config/site";
 import { REPORTS } from "@/content/figures";
 import { workforceOccupations } from "@/content/workforce";
 
-export const SITE_ORIGIN = "https://workforcerichmond.org";
+export { SITE_ORIGIN };
 
 /**
  * Every page a search engine should know about: the door, the 39 job pages,

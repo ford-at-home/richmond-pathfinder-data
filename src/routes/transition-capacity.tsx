@@ -53,7 +53,7 @@ function TransitionCapacityPage() {
       <PageHeader
         eyebrow="Section 02"
         title="Transition Capacity"
-        lead="The published report on whether shrinking jobs have a next step. The live map is Find a job."
+        lead="The published report on whether shrinking jobs have a next step. The live map is Find your job."
         meta={[
           { label: "Geography", value: GEOGRAPHY },
           { label: "Period", value: REPORT_PERIOD },

@@ -5,7 +5,8 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { routesData, routesPin, routesProse } from "@/content/routes";
-import { cardFor } from "@/content/screen/card";
+import { occupations as analysisOccupations } from "@/content/occupations";
+import { cardFor, destinationCardFor } from "@/content/screen/card";
 import { workforceOccupations } from "@/content/workforce";
 
 const ROOT = join(__dirname, "..");
@@ -88,5 +89,47 @@ describe("tested routes", () => {
       }
     }
     expect(marked).toBeGreaterThan(0);
+  });
+
+  it("marks a listed next job the study tested, and says how the test came out", () => {
+    const tested = new Map(routesData.routes.map((r) => [`${r.src}>${r.dst}`, r]));
+    let marked = 0;
+    for (const job of workforceOccupations) {
+      const card = cardFor(job);
+      expect(card.routesIntro?.text ?? "has not been checked").toContain("has not been checked");
+      for (const route of card.routes) {
+        const found = tested.get(`${job.soc}>${route.soc}`);
+        if (!found) {
+          expect(route.tested, `${job.soc} to ${route.soc}`).toBeNull();
+          continue;
+        }
+        marked += 1;
+        expect(route.tested?.text).toContain(
+          found.usable
+            ? "has a known way in"
+            : found.passes_both
+              ? "does not count it as usable"
+              : "did not pass both tests",
+        );
+      }
+    }
+    expect(marked).toBeGreaterThan(0);
+  });
+
+  it("gives a destination-only job screen the starting jobs that list it", () => {
+    const origins = new Set(workforceOccupations.map((o) => o.soc));
+    let linked = 0;
+    for (const o of analysisOccupations.filter((x) => !origins.has(x.code))) {
+      const card = destinationCardFor(o);
+      const from = workforceOccupations.filter((w) =>
+        [...w.aligned, ...w.adjacent].some((d) => d.soc === o.code),
+      );
+      expect(card.from?.jobs.map((j) => j.soc) ?? []).toEqual(from.map((w) => w.soc));
+      if (from.length > 0) linked += 1;
+      const into = routesData.routes.filter((r) => r.dst === o.code);
+      if (into.length === 0) expect(card.tested).toBeNull();
+      else expect(card.tested?.text).toMatch(new RegExp(`tested ${into.length} moves? into`));
+    }
+    expect(linked).toBeGreaterThan(0);
   });
 });

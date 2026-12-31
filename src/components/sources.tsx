@@ -5,7 +5,7 @@ import type { Provenance, Source } from "@/content/types";
 
 export function SourceBadge({ count }: { count: number }) {
   return (
-    <span className="inline-flex items-center gap-1.5 border border-border bg-inset px-2 py-0.5 text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-muted-foreground">
+    <span className="inline-flex items-center gap-1.5 border border-border bg-inset px-2 py-0.5 text-xs font-medium uppercase tracking-[0.08em] text-muted-foreground">
       {count} {count === 1 ? "source" : "sources"}
     </span>
   );

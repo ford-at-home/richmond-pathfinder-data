@@ -50,3 +50,41 @@ export function shrinkingNote(soc: string): Claimed | null {
     claim: "routes.tested",
   };
 }
+
+/**
+ * Present on a next-job row when the study tested that exact move. The wording
+ * follows the study's own definitions: two tests, and a usable route is one that
+ * passes both and has a known way in needing 24 months of training or less.
+ */
+export function pairNote(src: string, dst: string): Claimed | null {
+  const route = routesData.routes.find((r) => r.src === src && r.dst === dst);
+  if (!route) return null;
+  const outcome = route.usable
+    ? "It passed on hiring and starting pay, and has a known way in that takes two years of training or less."
+    : route.passes_both
+      ? "It passed on hiring and starting pay, but the study does not count it as usable."
+      : "It did not pass both tests, on hiring and on starting pay.";
+  return {
+    text: `The December 2026 study tested this move. ${outcome}`,
+    claim: "routes.tested",
+  };
+}
+
+/** For a job that is only somewhere to go: what the study found on moves into it. */
+export function testedInto(soc: string): Claimed | null {
+  const all = routesData.routes.filter((r) => r.dst === soc);
+  if (all.length === 0) return null;
+  const usable = all.filter((r) => r.usable).length;
+  const tested = `The December 2026 study tested ${count(all.length, "move")} into this job against hiring and starting pay.`;
+  const outcome =
+    all.length === 1
+      ? usable === 1
+        ? "It passed both tests and has a known way in that takes two years of training or less."
+        : "It did not both pass the tests and have a known way in that takes two years of training or less."
+      : usable === 0
+        ? "None of them both passed the tests and has a known way in that takes two years of training or less."
+        : usable === 1
+          ? "One of them passed both tests and has a known way in that takes two years of training or less."
+          : `${usable} of them passed both tests and have a known way in that takes two years of training or less.`;
+  return { text: `${tested} ${outcome}`, claim: "routes.tested" };
+}

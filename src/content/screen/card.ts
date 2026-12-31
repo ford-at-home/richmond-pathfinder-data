@@ -1,11 +1,18 @@
 import { bridgeFor, bridgeSummary, routeDuration, type Bridge } from "@/content/bridge";
 import type { Claimed } from "@/content/claims";
 import { inRoleFor, type InRole } from "@/content/inRole";
-import { shrinkingNote, testedFor, type TestedMoves } from "@/content/screen/tested";
+import {
+  pairNote,
+  shrinkingNote,
+  testedFor,
+  testedInto,
+  type TestedMoves,
+} from "@/content/screen/tested";
 import { plainSkillList } from "@/content/skillWords";
 import {
   routesOf,
   sortDestinations,
+  workforceOccupations,
   type Destination,
   type WorkforceOccupation,
 } from "@/content/workforce";
@@ -54,6 +61,8 @@ export type RouteCard = {
   aiUse: Claimed | null;
   /** Present when the December study counts this next job as shrinking. */
   shrinking: Claimed | null;
+  /** Present when the December study tested this exact move. */
+  tested: Claimed | null;
   bridge: Bridge;
 };
 
@@ -79,7 +88,7 @@ function paySentences(wage: number, lead: string): Claimed[] {
   ];
 }
 
-function routeCard(d: Destination): RouteCard {
+function routeCard(origin: string, d: Destination): RouteCard {
   const duration = routeDuration(d);
   const different = plainSkillList(d.build.map((s) => s.name));
 
@@ -108,9 +117,18 @@ function routeCard(d: Destination): RouteCard {
     summary: bridgeSummary(bridgeFor(d), d.build.length),
     aiUse: d.exposure === 0 ? null : BAND_MEANING[band],
     shrinking: shrinkingNote(d.soc),
+    tested: pairNote(origin, d.soc),
     bridge: bridgeFor(d),
   };
 }
+
+/**
+ * The next jobs are matched on what the work involves and on average pay. That is
+ * weaker evidence than the December tests, and the reader is told so once, above
+ * the list, with the tested rows marked one by one.
+ */
+const UNTESTED =
+  "They are matched on what the work involves and on average pay. Unless a row says the December 2026 study tested it, the move has not been checked against hiring or starting pay.";
 
 export function cardFor(job: WorkforceOccupation): Card {
   const routes = sortDestinations(routesOf(job));
@@ -133,12 +151,12 @@ export function cardFor(job: WorkforceOccupation): Card {
         ? {
             text:
               routes.length === 1
-                ? "One other job on this map leads on from here. It pays more and uses AI less."
-                : `${routes.length} other jobs on this map lead on from here. Each one pays more and uses AI less.`,
+                ? `One other job on this map leads on from here. It pays more and uses AI less. ${UNTESTED}`
+                : `${routes.length} other jobs on this map lead on from here. Each one pays more and uses AI less. ${UNTESTED}`,
             claim: "onet.related",
           }
         : null,
-    routes: routes.map(routeCard),
+    routes: routes.map((d) => routeCard(job.soc, d)),
     noRoutes: routes.length === 0 ? EMPTY_ROUTES : null,
     stay: inRoleFor(job.soc),
   };
@@ -151,6 +169,10 @@ export type DestinationCard = {
   group: string;
   lead: Claimed;
   aiUse: Claimed;
+  /** The starting jobs whose screens list this one. Absent where none does. */
+  from: { intro: Claimed; jobs: { soc: string; title: string }[] } | null;
+  /** What the December study found on moves into this job. */
+  tested: Claimed | null;
 };
 
 export function destinationCardFor(job: {
@@ -159,11 +181,26 @@ export function destinationCardFor(job: {
   group: string;
   exposure: number;
 }): DestinationCard {
+  const from = workforceOccupations.filter((o) => routesOf(o).some((d) => d.soc === job.code));
   return {
     soc: job.code,
     title: job.title,
     group: job.group,
     lead: DESTINATION_ONLY,
     aiUse: BAND_MEANING[exposureBand(job.exposure)],
+    from:
+      from.length > 0
+        ? {
+            intro: {
+              text:
+                from.length === 1
+                  ? "One of the 39 starting jobs lists this job as a next job."
+                  : `${from.length} of the 39 starting jobs list this job as a next job.`,
+              claim: "onet.related",
+            },
+            jobs: from.map((o) => ({ soc: o.soc, title: o.title })),
+          }
+        : null,
+    tested: testedInto(job.code),
   };
 }

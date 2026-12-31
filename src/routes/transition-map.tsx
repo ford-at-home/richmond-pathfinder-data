@@ -60,7 +60,7 @@ function TransitionMapPage() {
       <PageHeader
         eyebrow="Section 01"
         title="Transition Map"
-        lead="This table is the analysis screen for declining jobs. To look up an exposed starting job, use Find a job."
+        lead="This table is the analysis screen for declining jobs. To look up an exposed starting job, use Find your job."
         meta={[
           { label: "Geography", value: GEOGRAPHY },
           { label: "Unit", value: "Occupation pairs" },

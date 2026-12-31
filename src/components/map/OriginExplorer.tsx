@@ -115,7 +115,7 @@ export function OriginExplorer({
                 y={originY - 22}
                 textAnchor="middle"
                 className="fill-foreground"
-                fontSize="11"
+                fontSize="12"
                 fontFamily="var(--font-family-mono)"
               >
                 Origin
@@ -155,7 +155,7 @@ export function OriginExplorer({
                     <text
                       x={destX + 16}
                       y={y + 14}
-                      fontSize="11"
+                      fontSize="12"
                       fontFamily="var(--font-family-mono)"
                       className="fill-muted-foreground"
                     >

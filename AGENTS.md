@@ -9,11 +9,12 @@
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
 
-The public door is **Find a job** (`/`): 39 exposed starting jobs in the four
+The public door is **Find your job** (`/`): 39 exposed starting jobs in the four
 families that hold three-quarters of Richmond's measured AI use. `/job/$soc`
 shows the next jobs that pay more and use AI less.
 
-Do not restore six equal research peers as primary nav. Evidence lives at
+Do not restore six equal research peers as primary nav. It holds four items:
+Find your job, Tested routes (`/routes`), Evidence and Feedback. Evidence lives at
 `/research`. `/transition-map` is the 28-row published pair table, not the
 front-door engine. Do not fill the capacity calculator or invent occupation ×
 locality rows. Do not copy mock destinations. Refresh the route slice with

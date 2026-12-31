@@ -8,7 +8,7 @@
    without the caveat that belongs to it. */
   .tier {
     margin: 0 0 0.5rem;
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     font-weight: 600;
     letter-spacing: 0.09em;
     text-transform: uppercase;
@@ -193,7 +193,7 @@
     color: var(--paper);
     border-radius: 999px;
     padding: 0 0.45rem;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
   }
 
   .explorer__grouplist {
@@ -561,7 +561,7 @@
   }
 
   .placebo__detail dt {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     color: var(--ink-faint);
   }
 
@@ -659,7 +659,7 @@
   }
 
   .scarcity__detail dt {
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     color: var(--ink-faint);
   }
 

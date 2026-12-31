@@ -104,7 +104,7 @@ export function DestinationList({ routes }: { routes: RouteCard[] }) {
   return (
     <section aria-labelledby="next-jobs">
       <h2 id="next-jobs" className="font-display text-lg font-semibold text-foreground">
-        Next jobs from here
+        Similar jobs that pay more
       </h2>
       <ul className="mt-6 grid grid-cols-1">
         {routes.map((r) => (
@@ -121,6 +121,7 @@ export function DestinationList({ routes }: { routes: RouteCard[] }) {
               <p className="mt-1 text-sm text-foreground">{r.different.text}</p>
             ) : null}
             {r.aiUse ? <p className="mt-1 annotation">{r.aiUse.text}</p> : null}
+            {r.tested ? <p className="mt-2 text-sm text-foreground">{r.tested.text}</p> : null}
             {r.shrinking ? (
               <p className="mt-2 text-sm text-foreground">{r.shrinking.text}</p>
             ) : null}

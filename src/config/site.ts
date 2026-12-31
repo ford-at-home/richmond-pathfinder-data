@@ -3,6 +3,9 @@
  * Change the project name here and it updates everywhere.
  */
 
+/** The published address. Canonical links and the sitemap are built from it. */
+export const SITE_ORIGIN = "https://workforcerichmond.org";
+
 export const siteConfig = {
   name: "Richmond Workforce Transition",
   shortName: "RWT",
@@ -21,10 +24,15 @@ export type NavItem = {
 
 export const primaryNav: NavItem[] = [
   {
-    label: "Find a job",
+    label: "Find your job",
     to: "/",
     description:
       "See whether AI is already in a job, and which nearby jobs pay more and use it less.",
+  },
+  {
+    label: "Tested routes",
+    to: "/routes",
+    description: "Moves out of shrinking jobs, tested against hiring and starting pay.",
   },
   {
     label: "Evidence",

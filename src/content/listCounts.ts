@@ -23,7 +23,7 @@ export function countSteps(n = listCounts()): CountStep[] {
   return [
     { value: String(n.measured), label: "Jobs in the region" },
     { value: String(n.exposed), label: "Already use AI a lot" },
-    { value: String(n.mapOrigins), label: "Start Find a job" },
+    { value: String(n.mapOrigins), label: "Start Find your job" },
     { value: String(n.publishedPairs), label: "Shrinking-job pairs" },
   ];
 }

@@ -7,9 +7,10 @@ import { getStory, researchStories } from "@/content/research";
 import { localities, qcewCurrent, qcewGeographyComparison, QCEW_YEARS } from "@/content/region";
 
 describe("navigation content", () => {
-  it("puts one product door and one evidence door in primary nav", () => {
+  it("puts the two worker doors, then evidence and feedback, in primary nav", () => {
     expect(primaryNav.map((i) => [i.label, i.to])).toEqual([
-      ["Find a job", "/"],
+      ["Find your job", "/"],
+      ["Tested routes", "/routes"],
       ["Evidence", "/research"],
       ["Feedback", "/feedback"],
     ]);

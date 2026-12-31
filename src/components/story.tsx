@@ -47,7 +47,10 @@ export function FindingList({
         <KeyFinding key={i} index={i + 1}>
           <span dangerouslySetInnerHTML={{ __html: findingHtml(finding) }} />
           <p className="mt-3 text-xs font-sans leading-5 text-muted-foreground">
-            Source: <a href={`${citation.url}#summary-of-findings`} className="editorial-link">{citation.title}</a>
+            Source:{" "}
+            <a href={`${citation.url}#summary-of-findings`} className="editorial-link">
+              {citation.title}
+            </a>
           </p>
         </KeyFinding>
       ))}
@@ -78,7 +81,7 @@ export function ReservedDisclosure({
 
 /**
  * One explanation of 523 / 71 / 39 / 28 so Evidence and the appendix cannot
- * silently disagree with Find a job. Numbers come from listCounts().
+ * silently disagree with Find your job. Numbers come from listCounts().
  */
 export function HowTheNumbersRelate({ variant }: { variant: "evidence" | "appendix" }) {
   const n = listCounts();
@@ -87,8 +90,8 @@ export function HowTheNumbersRelate({ variant }: { variant: "evidence" | "append
   if (variant === "appendix") {
     return (
       <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-        The 25% table has {n.exposed} rows. Find a job starts from {n.mapOrigins} of them. The other
-        rows stay in this document. They are not on the starting list.
+        The 25% table has {n.exposed} rows. Find your job starts from {n.mapOrigins} of them. The
+        other rows stay in this document. They are not on the starting list.
       </p>
     );
   }
@@ -109,8 +112,8 @@ export function HowTheNumbersRelate({ variant }: { variant: "evidence" | "append
         ))}
       </dl>
       <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-        Find a job is the {n.mapOrigins}, not the {n.measured}. The {n.publishedPairs} pairs are for
-        jobs that already shrank — a different cut, not a second map.
+        Find your job is the {n.mapOrigins}, not the {n.measured}. The {n.publishedPairs} pairs are
+        for jobs that already shrank — a different cut, not a second map.
       </p>
     </div>
   );

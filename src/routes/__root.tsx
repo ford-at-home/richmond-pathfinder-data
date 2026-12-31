@@ -14,26 +14,35 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteHeader } from "@/components/site/SiteHeader";
-import { siteConfig } from "@/config/site";
+import { SITE_ORIGIN, siteConfig } from "@/config/site";
 
 function NotFoundComponent() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-4">
-      <div className="max-w-md text-center">
-        <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
-        </p>
-        <div className="mt-6">
-          <Link
-            to="/"
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Go home
-          </Link>
-        </div>
-      </div>
+    <div className="mx-auto w-full max-w-[1280px] px-8 pb-20 pt-10 md:pt-14">
+      <h1 className="page-title">There is no page at this address</h1>
+      <p className="mt-5 section-lead max-w-[66ch]">
+        The link may be old, or the address may have a typing mistake. These pages hold most of what
+        the site has.
+      </p>
+      <ul className="mt-8 max-w-2xl border-t border-border text-sm">
+        {[
+          { to: "/", label: "Find your job", note: "Look up the job you have now." },
+          {
+            to: "/routes",
+            label: "Tested routes",
+            note: "Moves out of shrinking jobs, tested against hiring and starting pay.",
+          },
+          { to: "/research", label: "Evidence", note: "The reports, data and method." },
+          { to: "/feedback", label: "Feedback", note: "Tell us about a broken link." },
+        ].map((item) => (
+          <li key={item.to} className="border-b border-border py-3">
+            <Link to={item.to} className="inline-block py-1 font-medium text-foreground">
+              {item.label}
+            </Link>
+            <span className="block text-muted-foreground">{item.note}</span>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -76,8 +85,17 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
+/** No canonical on the not-found screen, whose last match is the root itself. */
+function canonicalLink(
+  last: { routeId: string; pathname: string } | undefined,
+): { rel: "canonical"; href: string }[] {
+  if (!last || last.routeId === "__root__") return [];
+  const path = last.pathname.replace(/\/+$/, "");
+  return [{ rel: "canonical", href: `${SITE_ORIGIN}${path === "" ? "/" : path}` }];
+}
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
+  head: ({ matches }) => ({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -88,6 +106,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      // One address per page, without the query string a shared explorer view carries.
+      ...canonicalLink(matches.at(-1)),
       {
         rel: "stylesheet",
         href: appCss,
