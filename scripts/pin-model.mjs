@@ -20,7 +20,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const clone = process.env.DATA_STORE ?? join(ROOT, "..", "regional-economic-data");
 const wanted = process.env.DATA_STORE_REF ?? "HEAD";
 const out = join(ROOT, "src", "content", "data", "model");
-const FILES = ["registry.json", "observations.json", "claims.json"];
+// answers.json is the store's small cut of its claims: those that answer a named question.
+const FILES = ["registry.json", "observations.json", "answers.json"];
 
 if (!existsSync(join(clone, ".git"))) {
   throw new Error(

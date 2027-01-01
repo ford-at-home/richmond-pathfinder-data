@@ -186,3 +186,18 @@ site's four families: Insurance Claims and Policy Processing Clerks (1,530
 jobs) and Loan Officers (1,480). A full re-run could not be done from the
 study's clone as it stands: its first step needs a cached table that is not in
 the repository, and its third needs an output file that is not either.
+
+## Eight reports read whole (2027-01-01)
+
+The store now holds 4,998 claims from twelve reports, 4,517 checked word for
+word. Eight were read whole under `claims/READING.md` (72 rules, each from
+something a reader met; the record is `claims/LESSONS.md` in the store): the
+Greater Richmond Partnership and PlanRVA annual reports, the Virginia Board of
+Workforce Development annual report, the Virginia Works wage report, PwC's Jobs
+Barometer (from text alone; the publisher blocks the file), Anthropic's December
+Economic Index report, Microsoft's Work Trend Index, and the Economy chapter of
+Stanford's AI Index. The store records 886 links between claims, 47 of them
+contradictions, most of them a report disagreeing with itself.
+
+This site pins `dist/answers.json`, the small cut of claims that answer a named
+question, not the whole store.

@@ -1,0 +1,1145 @@
+{
+  "questions": [
+    {
+      "id": "developer-employment",
+      "text": "Is work for software developers shrinking as AI spreads?",
+      "domain": "workforce"
+    },
+    {
+      "id": "developer-speed",
+      "text": "Does AI make working software developers faster?",
+      "domain": "technology"
+    }
+  ],
+  "readings": [
+    {
+      "release": "aei-report-2026-12",
+      "reading": "whole",
+      "pages": 17,
+      "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-01; seven claims on page 1 sampled by Claude Fable",
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 43
+        },
+        {
+          "page": 2,
+          "claims": 35
+        },
+        {
+          "page": 3,
+          "claims": 41
+        },
+        {
+          "page": 4,
+          "claims": 41
+        },
+        {
+          "page": 5,
+          "claims": 83
+        },
+        {
+          "page": 6,
+          "claims": 33
+        },
+        {
+          "page": 7,
+          "claims": 37
+        },
+        {
+          "page": 8,
+          "claims": 58
+        },
+        {
+          "page": 9,
+          "claims": 25
+        },
+        {
+          "page": 10,
+          "claims": 31
+        },
+        {
+          "page": 11,
+          "claims": 79
+        },
+        {
+          "page": 12,
+          "claims": 40
+        },
+        {
+          "page": 13,
+          "claims": 1
+        },
+        {
+          "page": 14,
+          "claims": 1
+        },
+        {
+          "page": 15,
+          "claims": 1
+        },
+        {
+          "page": 16,
+          "claims": 9
+        },
+        {
+          "page": 17,
+          "claims": 1
+        }
+      ]
+    },
+    {
+      "release": "ai-index-2026",
+      "reading": "part",
+      "pages": 425,
+      "covers": {
+        "from": 171,
+        "to": 230,
+        "what": "Chapter 4, Economy"
+      },
+      "readBy": "Three Claude Opus subagents (pages 171-190, 191-210, 211-230), from the page text and page images, 2027-01-01; chart pairings checked by script against word positions in the file; highlight-to-body links made by Claude Fable from the readers' reports",
+      "pagesRead": [
+        {
+          "page": 171,
+          "claims": 15
+        },
+        {
+          "page": 172,
+          "claims": 0,
+          "why": "Table of contents for the chapter; no statements."
+        },
+        {
+          "page": 173,
+          "claims": 48
+        },
+        {
+          "page": 174,
+          "claims": 16
+        },
+        {
+          "page": 175,
+          "claims": 13
+        },
+        {
+          "page": 176,
+          "claims": 16
+        },
+        {
+          "page": 177,
+          "claims": 11
+        },
+        {
+          "page": 178,
+          "claims": 55
+        },
+        {
+          "page": 179,
+          "claims": 12
+        },
+        {
+          "page": 180,
+          "claims": 21
+        },
+        {
+          "page": 181,
+          "claims": 18
+        },
+        {
+          "page": 182,
+          "claims": 49
+        },
+        {
+          "page": 183,
+          "claims": 10
+        },
+        {
+          "page": 184,
+          "claims": 34
+        },
+        {
+          "page": 185,
+          "claims": 21
+        },
+        {
+          "page": 186,
+          "claims": 60
+        },
+        {
+          "page": 187,
+          "claims": 11
+        },
+        {
+          "page": 188,
+          "claims": 26
+        },
+        {
+          "page": 189,
+          "claims": 19
+        },
+        {
+          "page": 190,
+          "claims": 24
+        },
+        {
+          "page": 191,
+          "claims": 12
+        },
+        {
+          "page": 192,
+          "claims": 36
+        },
+        {
+          "page": 193,
+          "claims": 16
+        },
+        {
+          "page": 194,
+          "claims": 26
+        },
+        {
+          "page": 195,
+          "claims": 102
+        },
+        {
+          "page": 196,
+          "claims": 103
+        },
+        {
+          "page": 197,
+          "claims": 36
+        },
+        {
+          "page": 198,
+          "claims": 183
+        },
+        {
+          "page": 199,
+          "claims": 23
+        },
+        {
+          "page": 200,
+          "claims": 20
+        },
+        {
+          "page": 201,
+          "claims": 100
+        },
+        {
+          "page": 202,
+          "claims": 26
+        },
+        {
+          "page": 203,
+          "claims": 11
+        },
+        {
+          "page": 204,
+          "claims": 26
+        },
+        {
+          "page": 205,
+          "claims": 30
+        },
+        {
+          "page": 206,
+          "claims": 43
+        },
+        {
+          "page": 207,
+          "claims": 62
+        },
+        {
+          "page": 208,
+          "claims": 63
+        },
+        {
+          "page": 209,
+          "claims": 59
+        },
+        {
+          "page": 210,
+          "claims": 123
+        },
+        {
+          "page": 211,
+          "claims": 57
+        },
+        {
+          "page": 212,
+          "claims": 31
+        },
+        {
+          "page": 213,
+          "claims": 47
+        },
+        {
+          "page": 214,
+          "claims": 43
+        },
+        {
+          "page": 215,
+          "claims": 33
+        },
+        {
+          "page": 216,
+          "claims": 52
+        },
+        {
+          "page": 217,
+          "claims": 83
+        },
+        {
+          "page": 218,
+          "claims": 83
+        },
+        {
+          "page": 219,
+          "claims": 31
+        },
+        {
+          "page": 220,
+          "claims": 42
+        },
+        {
+          "page": 221,
+          "claims": 55
+        },
+        {
+          "page": 222,
+          "claims": 11
+        },
+        {
+          "page": 223,
+          "claims": 13
+        },
+        {
+          "page": 224,
+          "claims": 16
+        },
+        {
+          "page": 225,
+          "claims": 74
+        },
+        {
+          "page": 226,
+          "claims": 73
+        },
+        {
+          "page": 227,
+          "claims": 23
+        },
+        {
+          "page": 228,
+          "claims": 24
+        },
+        {
+          "page": 229,
+          "claims": 28
+        },
+        {
+          "page": 230,
+          "claims": 38
+        }
+      ]
+    },
+    {
+      "release": "ai-jobs-barometer-2026",
+      "reading": "whole",
+      "pages": 29,
+      "readBy": "Claude Opus subagent, from the text alone, 2027-01-01: the publisher blocks the file, so no page was seen and chart pairings rest on text order",
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 0,
+          "why": "Cover. It was not recognized as a page in the text obtained, which opens with only the report's title before page 2; the page was not seen."
+        },
+        {
+          "page": 2,
+          "claims": 0,
+          "why": "Table of contents only."
+        },
+        {
+          "page": 3,
+          "claims": 34
+        },
+        {
+          "page": 4,
+          "claims": 6
+        },
+        {
+          "page": 5,
+          "claims": 28
+        },
+        {
+          "page": 6,
+          "claims": 20
+        },
+        {
+          "page": 7,
+          "claims": 15
+        },
+        {
+          "page": 8,
+          "claims": 21
+        },
+        {
+          "page": 9,
+          "claims": 8
+        },
+        {
+          "page": 10,
+          "claims": 16
+        },
+        {
+          "page": 11,
+          "claims": 8
+        },
+        {
+          "page": 12,
+          "claims": 25
+        },
+        {
+          "page": 13,
+          "claims": 15
+        },
+        {
+          "page": 14,
+          "claims": 8
+        },
+        {
+          "page": 15,
+          "claims": 10
+        },
+        {
+          "page": 16,
+          "claims": 20
+        },
+        {
+          "page": 17,
+          "claims": 10
+        },
+        {
+          "page": 18,
+          "claims": 6
+        },
+        {
+          "page": 19,
+          "claims": 25
+        },
+        {
+          "page": 20,
+          "claims": 32
+        },
+        {
+          "page": 21,
+          "claims": 19
+        },
+        {
+          "page": 22,
+          "claims": 6
+        },
+        {
+          "page": 23,
+          "claims": 17
+        },
+        {
+          "page": 24,
+          "claims": 9
+        },
+        {
+          "page": 25,
+          "claims": 8
+        },
+        {
+          "page": 26,
+          "claims": 20
+        },
+        {
+          "page": 27,
+          "claims": 12
+        },
+        {
+          "page": 28,
+          "claims": 11
+        },
+        {
+          "page": 29,
+          "claims": 25
+        }
+      ]
+    },
+    {
+      "release": "cui-2026",
+      "reading": "selected"
+    },
+    {
+      "release": "grp-annual-report-fy25",
+      "reading": "whole",
+      "pages": 8,
+      "readBy": "Claude (Fable 5.2), from the page text and the page images, 2027-01-01",
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 0,
+          "why": "Cover: the title and the fiscal year only."
+        },
+        {
+          "page": 2,
+          "claims": 10
+        },
+        {
+          "page": 3,
+          "claims": 14
+        },
+        {
+          "page": 4,
+          "claims": 16
+        },
+        {
+          "page": 5,
+          "claims": 16
+        },
+        {
+          "page": 6,
+          "claims": 8
+        },
+        {
+          "page": 7,
+          "claims": 4
+        },
+        {
+          "page": 8,
+          "claims": 0,
+          "why": "A collage of photographs with no words to record."
+        }
+      ]
+    },
+    {
+      "release": "metr-2025-07",
+      "reading": "selected"
+    },
+    {
+      "release": "metr-2026-02",
+      "reading": "selected"
+    },
+    {
+      "release": "ms-work-trend-index-2026",
+      "reading": "whole",
+      "pages": 29,
+      "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-01; eight paired values on page 27 audited against the image by Claude Fable",
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 2
+        },
+        {
+          "page": 2,
+          "claims": 0,
+          "why": "Table of contents only. The section headings that assert something are recorded on their own pages."
+        },
+        {
+          "page": 3,
+          "claims": 17
+        },
+        {
+          "page": 4,
+          "claims": 18
+        },
+        {
+          "page": 5,
+          "claims": 11
+        },
+        {
+          "page": 6,
+          "claims": 25
+        },
+        {
+          "page": 7,
+          "claims": 10
+        },
+        {
+          "page": 8,
+          "claims": 59
+        },
+        {
+          "page": 9,
+          "claims": 23
+        },
+        {
+          "page": 10,
+          "claims": 4
+        },
+        {
+          "page": 11,
+          "claims": 6
+        },
+        {
+          "page": 12,
+          "claims": 26
+        },
+        {
+          "page": 13,
+          "claims": 63
+        },
+        {
+          "page": 14,
+          "claims": 8
+        },
+        {
+          "page": 15,
+          "claims": 5
+        },
+        {
+          "page": 16,
+          "claims": 36
+        },
+        {
+          "page": 17,
+          "claims": 29
+        },
+        {
+          "page": 18,
+          "claims": 15
+        },
+        {
+          "page": 19,
+          "claims": 20
+        },
+        {
+          "page": 20,
+          "claims": 6
+        },
+        {
+          "page": 21,
+          "claims": 21
+        },
+        {
+          "page": 22,
+          "claims": 20
+        },
+        {
+          "page": 23,
+          "claims": 37
+        },
+        {
+          "page": 24,
+          "claims": 22
+        },
+        {
+          "page": 25,
+          "claims": 57
+        },
+        {
+          "page": 26,
+          "claims": 76
+        },
+        {
+          "page": 27,
+          "claims": 138
+        },
+        {
+          "page": 28,
+          "claims": 56
+        },
+        {
+          "page": 29,
+          "claims": 0,
+          "why": "The back cover: a pattern of colored lines radiating from a blank circle, with no words, logo or figures."
+        }
+      ]
+    },
+    {
+      "release": "planrva-annual-report-fy25",
+      "reading": "whole",
+      "pages": 16,
+      "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-01; two pages audited against the images by Claude Fable",
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 0,
+          "why": "Cover: the title, the fiscal year's dates (July 1, 2024 to June 30, 2025) and the web address only."
+        },
+        {
+          "page": 2,
+          "claims": 12
+        },
+        {
+          "page": 3,
+          "claims": 4
+        },
+        {
+          "page": 4,
+          "claims": 2
+        },
+        {
+          "page": 5,
+          "claims": 4
+        },
+        {
+          "page": 6,
+          "claims": 9
+        },
+        {
+          "page": 7,
+          "claims": 3
+        },
+        {
+          "page": 8,
+          "claims": 4
+        },
+        {
+          "page": 9,
+          "claims": 11
+        },
+        {
+          "page": 10,
+          "claims": 13
+        },
+        {
+          "page": 11,
+          "claims": 11
+        },
+        {
+          "page": 12,
+          "claims": 8
+        },
+        {
+          "page": 13,
+          "claims": 12
+        },
+        {
+          "page": 14,
+          "claims": 1
+        },
+        {
+          "page": 15,
+          "claims": 14
+        },
+        {
+          "page": 16,
+          "claims": 0,
+          "why": "Back cover: the slogan, street address and contact details only."
+        }
+      ]
+    },
+    {
+      "release": "study-2026-07",
+      "reading": "selected"
+    },
+    {
+      "release": "va-oews-report-2025",
+      "reading": "whole",
+      "pages": 9,
+      "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-01; tables on pages 3 to 5 compared with a layout extraction by the reader; ten claims on page 4 audited against the image by Claude Fable",
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 0,
+          "why": "Cover: the title, photographs and the publisher's logo only."
+        },
+        {
+          "page": 2,
+          "claims": 36
+        },
+        {
+          "page": 3,
+          "claims": 60
+        },
+        {
+          "page": 4,
+          "claims": 82
+        },
+        {
+          "page": 5,
+          "claims": 116
+        },
+        {
+          "page": 6,
+          "claims": 34
+        },
+        {
+          "page": 7,
+          "claims": 36
+        },
+        {
+          "page": 8,
+          "claims": 30
+        },
+        {
+          "page": 9,
+          "claims": 13
+        }
+      ]
+    },
+    {
+      "release": "vbwd-annual-report-py2025",
+      "reading": "whole",
+      "pages": 12,
+      "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-01; one page sampled against the text by Claude Fable",
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 0,
+          "why": "Cover: the title, subtitle and the program year's dates (July 1, 2025 to June 30, 2026) over two photographs. The text also holds “December 2026”, which is all but invisible on the page; the date is recorded from page 12."
+        },
+        {
+          "page": 2,
+          "claims": 5
+        },
+        {
+          "page": 3,
+          "claims": 1
+        },
+        {
+          "page": 4,
+          "claims": 23
+        },
+        {
+          "page": 5,
+          "claims": 5
+        },
+        {
+          "page": 6,
+          "claims": 18
+        },
+        {
+          "page": 7,
+          "claims": 25
+        },
+        {
+          "page": 8,
+          "claims": 38
+        },
+        {
+          "page": 9,
+          "claims": 7
+        },
+        {
+          "page": 10,
+          "claims": 17
+        },
+        {
+          "page": 11,
+          "claims": 29
+        },
+        {
+          "page": 12,
+          "claims": 2
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "stanford-young-developers-2024",
+      "question": "developer-employment",
+      "release": "ai-index-2026",
+      "quote": "In software development, where AI’s measured productivity gains are clearest, U.S. developers ages 22 to 25 saw employment fall nearly 20% from 2024, even as the headcount for older developers continues to grow.",
+      "page": 11,
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "developers ages 22 to 25"
+      },
+      "direction": "falling",
+      "cites": [
+        "Brynjolfsson et al., 2025, on ADP payroll records"
+      ],
+      "relations": [],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b9a2dcf6be477509235d083c8b88042e977f764e7d2f28fcd16f93e8ab81bac2"
+      }
+    },
+    {
+      "id": "stanford-young-developers-2022",
+      "question": "developer-employment",
+      "release": "ai-index-2026",
+      "quote": "By September 2025, employment for software developers ages 22–25 had fallen close to 20% from its 2022 peak.",
+      "page": 221,
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "developers ages 22 to 25"
+      },
+      "direction": "falling",
+      "cites": [
+        "Brynjolfsson et al., 2025, on ADP payroll records"
+      ],
+      "relations": [
+        {
+          "to": "stanford-young-developers-2024",
+          "kind": "qualifies",
+          "note": "Same report, same fall, two starting points. The summary counts it from 2024 and the chapter counts it from the 2022 peak."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b9a2dcf6be477509235d083c8b88042e977f764e7d2f28fcd16f93e8ab81bac2"
+      }
+    },
+    {
+      "id": "stanford-productivity-range",
+      "question": "developer-speed",
+      "release": "ai-index-2026",
+      "quote": "Studies show productivity gains of 14% to 26% in customer support and software development, with weaker or negative effects in tasks requiring more judgment.",
+      "page": 11,
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "customer support agents and software developers"
+      },
+      "direction": "faster",
+      "cites": [
+        "Several outside studies, summarized"
+      ],
+      "relations": [],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "technology",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b9a2dcf6be477509235d083c8b88042e977f764e7d2f28fcd16f93e8ab81bac2"
+      }
+    },
+    {
+      "id": "pwc-exposure-headcount",
+      "question": "developer-employment",
+      "release": "ai-jobs-barometer-2026",
+      "quote": "The study reveals a potentially counter intuitive finding - greater AI exposure is linked to headcount growth, not decrease.",
+      "page": 3,
+      "about": {
+        "place": "world",
+        "population": "companies, grouped by how exposed their jobs are to AI"
+      },
+      "direction": "rising",
+      "cites": [
+        "PwC's own analysis of over one billion online job advertisements"
+      ],
+      "relations": [
+        {
+          "to": "stanford-young-developers-2024",
+          "kind": "contradicts",
+          "note": "It points the other way, but it counts something else: headcount at whole companies, all ages and all jobs, where Stanford counts developers aged 22 to 25."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
+      }
+    },
+    {
+      "id": "pwc-developers-democratised",
+      "question": "developer-employment",
+      "release": "ai-jobs-barometer-2026",
+      "quote": "Democratised jobs: Jobs reshaped by AI to demand less expertise. Examples: Software developers, loan officers, finance managers.",
+      "page": 5,
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "world",
+        "population": "jobs, grouped by what AI does to the expertise they ask for"
+      },
+      "direction": "mixed",
+      "cites": [
+        "PwC's own classification of jobs"
+      ],
+      "relations": [
+        {
+          "to": "pwc-exposure-headcount",
+          "kind": "qualifies",
+          "note": "The same report puts software developers in its slower-growing group."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
+      }
+    },
+    {
+      "id": "pwc-two-tracks",
+      "question": "developer-employment",
+      "release": "ai-jobs-barometer-2026",
+      "quote": "The 22% of jobs that are being professionalised are growing twice as fast as democratised jobs (52% of jobs) and seeing 42% higher wage growth since 2021.",
+      "page": 3,
+      "about": {
+        "place": "world",
+        "population": "jobs, grouped by what AI does to the expertise they ask for"
+      },
+      "direction": "mixed",
+      "cites": [
+        "PwC's own analysis of over one billion online job advertisements"
+      ],
+      "relations": [
+        {
+          "to": "pwc-developers-democratised",
+          "kind": "qualifies",
+          "note": "This is what being in that group means for growth and pay."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
+      }
+    },
+    {
+      "id": "cui-three-experiments",
+      "question": "developer-speed",
+      "release": "cui-2026",
+      "quote": "our analysis reveals a 26.08% increase (standard error: 10.3%) in completed tasks among developers using the AI tool.",
+      "page": null,
+      "locator": "Abstract",
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "4,867 developers at three companies"
+      },
+      "direction": "faster",
+      "cites": [
+        "The authors' own three field experiments"
+      ],
+      "relations": [
+        {
+          "to": "stanford-productivity-range",
+          "kind": "agrees",
+          "note": "This is the top of Stanford's range."
+        }
+      ],
+      "standing": "proposed",
+      "kind": "finding",
+      "domain": "technology"
+    },
+    {
+      "id": "metr-slower",
+      "question": "developer-speed",
+      "release": "metr-2025-07",
+      "quote": "Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down.",
+      "page": 1,
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "16 experienced developers working in projects they knew well"
+      },
+      "direction": "slower",
+      "cites": [
+        "METR's own randomized trial, 246 tasks"
+      ],
+      "relations": [
+        {
+          "to": "stanford-productivity-range",
+          "kind": "contradicts",
+          "note": "A different group: experienced developers in large projects they had worked on for years, not a company's whole staff."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "technology",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "0e1ef9923df493791b88d09c0a724ed290ee93bf0261c4146c51a347396a18ce"
+      }
+    },
+    {
+      "id": "metr-later",
+      "question": "developer-speed",
+      "release": "metr-2026-02",
+      "quote": "For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%.",
+      "page": null,
+      "locator": "Results",
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "developers from the first trial who took part again, with late-2025 tools"
+      },
+      "direction": "uncertain",
+      "cites": [
+        "METR's own follow-up experiment"
+      ],
+      "relations": [
+        {
+          "to": "metr-slower",
+          "kind": "qualifies",
+          "note": "The same researchers, newer tools: the estimate now leans toward faster, and the range still includes no change."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "technology",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "a9017331c1e796aa6b768603c608c7606796a8e45f0ded25e8ba1679765ddb5e"
+      }
+    },
+    {
+      "id": "study-exposure-no-prediction",
+      "question": "developer-employment",
+      "release": "study-2026-07",
+      "quote": "Exposure does not predict whether an occupation declined — 19.7% of exposed occupations fell in both intervals against 17.4% of everything else, a difference well inside chance.",
+      "page": null,
+      "locator": "Summary",
+      "about": {
+        "place": "metro:40060",
+        "population": "all occupations in the Richmond area, 2023 to 2025"
+      },
+      "direction": "no relationship",
+      "cites": [
+        "oews",
+        "aei-job-exposure-2026-03"
+      ],
+      "relations": [
+        {
+          "to": "pwc-exposure-headcount",
+          "kind": "contradicts",
+          "note": "In Richmond's own counts, how exposed a job is says nothing about whether it shrank or grew."
+        },
+        {
+          "to": "stanford-young-developers-2024",
+          "kind": "qualifies",
+          "note": "The Richmond counts cover every age together, so a fall among the youngest alone would not show."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "0e56c6e062d65e5f528310f20c83e05450a35f43d3d176fb6971ce1ce88e1372"
+      }
+    }
+  ]
+}

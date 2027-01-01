@@ -46,6 +46,16 @@
       "covers": "Budgets, taxes, grants, programs, policy and law"
     },
     {
+      "id": "health",
+      "name": "Health",
+      "covers": "Health care access, public health, safety and wellbeing"
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "covers": "Land, water, air, climate, conservation and natural hazards"
+    },
+    {
       "id": "organization",
       "name": "The publisher itself",
       "covers": "What the publishing organization did, spent, staffed or plans: its own activity, not the region's"
@@ -77,6 +87,696 @@
     {
       "id": "site:ric",
       "name": "Richmond International Airport"
+    },
+    {
+      "id": "region:planrva",
+      "name": "The Richmond Region as PlanRVA defines it",
+      "definedBy": "Town of Ashland; the counties of Charles City, Chesterfield, Goochland, Hanover, Henrico, New Kent and Powhatan; and the City of Richmond"
+    },
+    {
+      "id": "region:lower-chickahominy",
+      "name": "Lower Chickahominy watershed",
+      "definedBy": "The map on page 6, prepared by PlanRVA in December 2020: a watershed within a study area of New Kent, Charles City and James City counties"
+    },
+    {
+      "id": "region:planrva-rural",
+      "name": "Rural localities of PlanRVA's Rural Transportation Analysis",
+      "definedBy": "PlanRVA, page 10: rural communities in Charles City, Goochland, Hanover, New Kent and Powhatan counties"
+    },
+    {
+      "id": "region:vcw-northern",
+      "name": "Northern Virginia as Virginia Career Works – Northern Region serves it",
+      "definedBy": "Virginia Board of Workforce Development annual report, program year 2025, page 11: “seven political jurisdictions”, which it does not name"
+    },
+    {
+      "id": "region:va-lwda-01",
+      "name": "Southwest Region (LWDA I), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Southwest Virginia (LWDA 1)' and labels these localities, spelled as printed: Lee, Scott, Wise, Dickenson, Buchanan, Russell, Tazwell. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-02",
+      "name": "New River/Mount Rogers Region (LWDA II), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'New River/Mount Rogers (LWDA 2)' and labels these localities, spelled as printed: Washington, Smith, Grayson, Wythe, Bland, Giles, Pulaski, Montgomery, Floyd, Carroll. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-03",
+      "name": "Greater Roanoke Region (LWDA III), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Greater Roanoke Region (LWDA 3)' and labels these localities, spelled as printed: Alleghany, Craig, Botetcourt, Roanoke, Franklin. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-04",
+      "name": "Shenandoah Valley Region (LWDA IV), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Shenandoah Valley (LWDA 4)' and labels these localities, spelled as printed: Frederick, Clark, Warren, Page, Rockingham, Highlands, Augusta, Bath, Rockbridge. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-05",
+      "name": "Crater Region (LWDA V), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Crater Area (LWDA 5)' and labels these localities, spelled as printed: Dinwiddie, Prince George, Surry, Sussex, Greensville. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-06",
+      "name": "Piedmont Region (LWDA VI), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Piedmont Workforce Region (LWDA 6)' and labels these localities, spelled as printed: Fauquier, Rappahannok, Culpeper, Madison, Greene, Orange, Albemarle, Louisa, Fluvanna, Nelson. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-07",
+      "name": "Central Region (LWDA VII), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Central Region (LWDA 7)' and labels these localities, spelled as printed: Amherst, Appomattox, Bedford, Campbell. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-08",
+      "name": "South Central Region (LWDA VIII), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'SouthCentral Region (LWDA 8)' and labels these localities, spelled as printed: Buckingham, Cumberland, Amelia, Prince Edward, Nottaway, Charlotte, Lunenburg, Halifax, Mecklenburg, Brunswick. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-09",
+      "name": "Capital Region (LWDA IX), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Capital Region (LWDA 9)' and labels these localities, spelled as printed: Goochland, Hanover, Powhatan, Henrico, New Kent, Charles City, Chesterfield. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-10",
+      "name": "West Piedmont Region (LWDA X), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'West Piedmont Region (LWDA 10)' and labels these localities, spelled as printed: Patrick, Henry, Pittsylvania. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-11",
+      "name": "Northern Region (LWDA XI), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Northern Virginia (LWDA 11)' and labels these localities, spelled as printed: Loudoun, Fairfax, Prince William. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-12",
+      "name": "Alexandria/Arlington Region (LWDA XII), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Arlington/Alexandris (LWDA 12)' and labels these localities, spelled as printed: Arlinton, Alexandria. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-13",
+      "name": "Bay Consortium Region (LWDA XIII), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Bay Consortium (LWDA 13)' and labels these localities, spelled as printed: Stafford, King George, Spotsylvania, Caroline, Westmoreland, Richmond, Essex, Northumberland, Lancaster, King William, King & Queen, Middlesex, Mathews, Glouchester. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:va-lwda-14",
+      "name": "Hampton Roads Region (LWDA XIV), Virginia",
+      "definedBy": "Virginia Works, map on page 6 of the 2025 Occupational Employment and Wage Report, which names it 'Hampton Roads (LWDA 14)' and labels these localities, spelled as printed: James City, Newport News, Hampton, Isle of Wight, Southhampton, Suffolk, Chesapeke, Virginia Beach, Accomack, Northampton. Independent cities are mostly drawn without labels."
+    },
+    {
+      "id": "region:pwc-four-countries",
+      "name": "Canada, Singapore, the UK and the US, as PwC's early-career job postings chart groups them",
+      "definedBy": "PwC, 2026 Global AI Jobs Barometer, page 12: the countries included in its analysis of early-career job postings, chosen for data availability; the US is about 73% of the postings"
+    },
+    {
+      "id": "state:NC",
+      "name": "North Carolina",
+      "definedBy": "U.S. state"
+    },
+    {
+      "id": "country:AU",
+      "name": "Australia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:BR",
+      "name": "Brazil",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:FR",
+      "name": "France",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:DE",
+      "name": "Germany",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:IN",
+      "name": "India",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:IT",
+      "name": "Italy",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:JP",
+      "name": "Japan",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:NL",
+      "name": "Netherlands",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:GB",
+      "name": "United Kingdom",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "region:north-america",
+      "name": "North America as Microsoft's Copilot telemetry counts it",
+      "definedBy": "Microsoft 2026 Work Trend Index Annual Report, page 22: \"Includes North American countries only\"; the countries are not listed"
+    },
+    {
+      "id": "country:AE",
+      "name": "United Arab Emirates",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:BE",
+      "name": "Belgium",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CA",
+      "name": "Canada",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CH",
+      "name": "Switzerland",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CN",
+      "name": "China",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:ES",
+      "name": "Spain",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:IL",
+      "name": "Israel",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:KR",
+      "name": "South Korea",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:SA",
+      "name": "Saudi Arabia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:SE",
+      "name": "Sweden",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:SG",
+      "name": "Singapore",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:TW",
+      "name": "Taiwan",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "region:china-and-europe",
+      "name": "China and Europe combined, as the AI Index Report 2026 adds them",
+      "definedBy": "Stanford AI Index Report 2026, page 182, one combined total for generative AI investment; the chapter does not say which countries Europe covers"
+    },
+    {
+      "id": "region:europe",
+      "name": "Europe, as Quid's investment data groups it in the AI Index Report 2026",
+      "definedBy": "Stanford AI Index Report 2026, pages 182, 183 and 185 (figures 4.2.10, 4.2.11 and 4.2.14); the chapter does not say which countries it covers"
+    },
+    {
+      "id": "state:AK",
+      "name": "Alaska",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:AL",
+      "name": "Alabama",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:AR",
+      "name": "Arkansas",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:AZ",
+      "name": "Arizona",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:CA",
+      "name": "California",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:CO",
+      "name": "Colorado",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:CT",
+      "name": "Connecticut",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:DC",
+      "name": "District of Columbia",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:DE",
+      "name": "Delaware",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:FL",
+      "name": "Florida",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:GA",
+      "name": "Georgia",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:HI",
+      "name": "Hawaii",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:IA",
+      "name": "Iowa",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:ID",
+      "name": "Idaho",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:IL",
+      "name": "Illinois",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:IN",
+      "name": "Indiana",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:KS",
+      "name": "Kansas",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:KY",
+      "name": "Kentucky",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:LA",
+      "name": "Louisiana",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:MA",
+      "name": "Massachusetts",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:MD",
+      "name": "Maryland",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:ME",
+      "name": "Maine",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:MI",
+      "name": "Michigan",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:MN",
+      "name": "Minnesota",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:MO",
+      "name": "Missouri",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:MS",
+      "name": "Mississippi",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:MT",
+      "name": "Montana",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:ND",
+      "name": "North Dakota",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:NE",
+      "name": "Nebraska",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:NH",
+      "name": "New Hampshire",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:NJ",
+      "name": "New Jersey",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:NM",
+      "name": "New Mexico",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:NV",
+      "name": "Nevada",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:NY",
+      "name": "New York",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:OH",
+      "name": "Ohio",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:OK",
+      "name": "Oklahoma",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:OR",
+      "name": "Oregon",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:PA",
+      "name": "Pennsylvania",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:RI",
+      "name": "Rhode Island",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:SC",
+      "name": "South Carolina",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:SD",
+      "name": "South Dakota",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:TN",
+      "name": "Tennessee",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:TX",
+      "name": "Texas",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:UT",
+      "name": "Utah",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:VT",
+      "name": "Vermont",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:WA",
+      "name": "Washington",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:WI",
+      "name": "Wisconsin",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:WV",
+      "name": "West Virginia",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "state:WY",
+      "name": "Wyoming",
+      "definedBy": "U.S. state or district"
+    },
+    {
+      "id": "region:mckinsey-asia-pacific",
+      "name": "Asia-Pacific as McKinsey's survey groups it",
+      "definedBy": "AI Index Report 2026, Figure 4.3.2, page 194; the report does not list its countries. Greater China is shown separately."
+    },
+    {
+      "id": "region:mckinsey-europe",
+      "name": "Europe as McKinsey's survey groups it",
+      "definedBy": "AI Index Report 2026, Figure 4.3.2, page 194; the report does not list its countries"
+    },
+    {
+      "id": "region:mckinsey-north-america",
+      "name": "North America as McKinsey's survey groups it",
+      "definedBy": "AI Index Report 2026, Figure 4.3.2, page 194; the report does not list its countries"
+    },
+    {
+      "id": "region:mckinsey-greater-china",
+      "name": "Greater China as McKinsey's survey groups it",
+      "definedBy": "AI Index Report 2026, Figure 4.3.2, page 194: \"incl. Hong Kong, Taiwan, Macau\""
+    },
+    {
+      "id": "region:mckinsey-developing-markets",
+      "name": "Developing markets as McKinsey's survey groups them",
+      "definedBy": "AI Index Report 2026, Figure 4.3.2, page 194: \"incl. India, Central/South America, MENA\"; no full list is given"
+    },
+    {
+      "id": "region:microsoft-diffusion-europe",
+      "name": "Europe, in the AI Index's averages of Microsoft's AI diffusion data",
+      "definedBy": "AI Index Report 2026, page 200; the report does not define it. The chart on the page uses \"Europe and Central Asia\""
+    },
+    {
+      "id": "region:microsoft-diffusion-north-america",
+      "name": "North America, in the AI Index's averages of Microsoft's AI diffusion data",
+      "definedBy": "AI Index Report 2026, page 200; the report does not define it"
+    },
+    {
+      "id": "region:south-asia",
+      "name": "South Asia as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, Figure 4.3.11, page 200; its countries are not listed"
+    },
+    {
+      "id": "region:sub-saharan-africa",
+      "name": "Sub-Saharan Africa as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, Figure 4.3.11, page 200; its countries are not listed"
+    },
+    {
+      "id": "country:DK",
+      "name": "Denmark",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:NO",
+      "name": "Norway",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:IE",
+      "name": "Ireland",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:NZ",
+      "name": "New Zealand",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:QA",
+      "name": "Qatar",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:AT",
+      "name": "Austria",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:HU",
+      "name": "Hungary",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:PL",
+      "name": "Poland",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CZ",
+      "name": "Czech Republic",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:FI",
+      "name": "Finland",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:BG",
+      "name": "Bulgaria",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:JO",
+      "name": "Jordan",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CR",
+      "name": "Costa Rica",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:HK",
+      "name": "Hong Kong",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:LU",
+      "name": "Luxembourg",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CL",
+      "name": "Chile",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:MX",
+      "name": "Mexico",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:HR",
+      "name": "Croatia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:AR",
+      "name": "Argentina",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CY",
+      "name": "Cyprus",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:EE",
+      "name": "Estonia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:GR",
+      "name": "Greece",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:ID",
+      "name": "Indonesia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:IS",
+      "name": "Iceland",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:LT",
+      "name": "Lithuania",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:LV",
+      "name": "Latvia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:PT",
+      "name": "Portugal",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:RO",
+      "name": "Romania",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:SI",
+      "name": "Slovenia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:SK",
+      "name": "Slovakia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:TR",
+      "name": "Turkey",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:UY",
+      "name": "Uruguay",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:ZA",
+      "name": "South Africa",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "region:aldasoro-europe",
+      "name": "Europe, as Aldasoro et al. (2026) cover it",
+      "definedBy": "Aldasoro et al. (2026) as relayed by the AI Index Report 2026, pages 220 and 221: “European firms”; the countries are not listed"
+    },
+    {
+      "id": "region:g7",
+      "name": "G7 economies",
+      "definedBy": "AI Index Report 2026, pages 220 and 221, relaying Filippucci et al. (OECD, 2025): “G7 economies”; the members are not listed"
+    },
+    {
+      "id": "region:yotzov-four-countries",
+      "name": "The US, UK, DE and AU, as Yotzov et al. (2026) survey them",
+      "definedBy": "AI Index Report 2026, page 221: “6,000 executives (US, UK, DE, AU)”, country codes as printed"
     }
   ],
   "publishers": [
@@ -97,8 +797,8 @@
     },
     {
       "id": "microsoft",
-      "name": "Microsoft Research",
-      "kind": "corporate research lab"
+      "name": "Microsoft",
+      "kind": "company; its research lab published the occupation scores, the company the Work Trend Index"
     },
     {
       "id": "hack4rva",
@@ -129,6 +829,21 @@
       "id": "grp",
       "name": "Greater Richmond Partnership",
       "kind": "regional economic development organization"
+    },
+    {
+      "id": "planrva",
+      "name": "PlanRVA (Richmond Regional Planning District Commission)",
+      "kind": "regional planning commission of nine local governments"
+    },
+    {
+      "id": "vbwd",
+      "name": "Virginia Board of Workforce Development",
+      "kind": "state board advising the Governor, under Virginia Code § 2.2-2472"
+    },
+    {
+      "id": "virginia-works",
+      "name": "Virginia Works (Department of Workforce Development and Advancement)",
+      "kind": "state agency"
     }
   ],
   "sources": [
@@ -211,6 +926,46 @@
       "url": "https://www.grpva.com/news/publications",
       "license": "all rights reserved; short quotation only",
       "cadence": "yearly, each September, for the fiscal year ended 30 June"
+    },
+    {
+      "id": "planrva-annual-report",
+      "publisher": "planrva",
+      "name": "PlanRVA Annual Report",
+      "url": "https://planrva.org/home/document-library",
+      "license": "not stated; short quotation only",
+      "cadence": "yearly, each December, for the fiscal year ended 30 June"
+    },
+    {
+      "id": "vbwd-annual-report",
+      "publisher": "vbwd",
+      "name": "Annual Report to the Governor: A Summary of Actions and Determinations",
+      "url": "https://virginiaworks.gov/im-a-workforce-partner/learn-more-about-the-virginia-board-of-workforce-development/policies",
+      "license": "not stated; short quotation only",
+      "cadence": "yearly, each December, for the federal program year ended 30 June"
+    },
+    {
+      "id": "va-oews-report",
+      "publisher": "virginia-works",
+      "name": "Occupational Employment and Wage Report",
+      "url": "https://virginiaworks.gov/newsroom",
+      "license": "not stated; short quotation only",
+      "cadence": "yearly, each June, for the prior May"
+    },
+    {
+      "id": "aei-report",
+      "publisher": "anthropic",
+      "name": "Anthropic Economic Index report",
+      "url": "https://www.anthropic.com/economic-index",
+      "license": "not stated for the report; short quotation only",
+      "cadence": "periodic; seven reports from February 2025 to December 2026"
+    },
+    {
+      "id": "ms-work-trend-index",
+      "publisher": "microsoft",
+      "name": "Work Trend Index Annual Report",
+      "url": "https://www.microsoft.com/en-us/worklab/work-trend-index",
+      "license": "not stated; short quotation only",
+      "cadence": "yearly, each spring"
     }
   ],
   "releases": [
@@ -315,6 +1070,57 @@
       "retrieved": "2027-01-01",
       "url": "https://www.grpva.com/wp-content/uploads/2025/09/GRP_AnnualReport25.pdf",
       "sha256": "54ddff3ae1af0ad77eaac4c91ee79dafcdabf361ee08cb08a75f5581fc1eb1dd"
+    },
+    {
+      "id": "planrva-annual-report-fy25",
+      "source": "planrva-annual-report",
+      "label": "Fiscal year 2025",
+      "period": "2024-07 to 2025-06",
+      "published": "2025-12-17",
+      "retrieved": "2027-01-01",
+      "url": "https://planrva.org/wp-content/uploads/PlanRVA-Annual-Report-FY25-1.pdf",
+      "note": "The publisher posted two files, on 5 and 17 December 2025. This is the later one.",
+      "sha256": "804651a17ce3a5a56af4fcb576ad10a94dc132bd2f53aa5d8dc2fbd714a3d87a"
+    },
+    {
+      "id": "vbwd-annual-report-py2025",
+      "source": "vbwd-annual-report",
+      "label": "Program year 2025",
+      "period": "2025-07 to 2026-06",
+      "published": "2026-12",
+      "retrieved": "2027-01-01",
+      "url": "https://virginiaworks.gov/wp-content/uploads/2026/12/VBWD-Annual-Report-PY-2025-Final.pdf",
+      "sha256": "6c92437d279fa222b3e55707983866c0ed957d7132ce04efa314cd00465f7dbd"
+    },
+    {
+      "id": "va-oews-report-2025",
+      "source": "va-oews-report",
+      "label": "2025",
+      "period": "2025-05",
+      "published": "2026-06-04",
+      "retrieved": "2027-01-01",
+      "url": "https://virginiaworks.gov/wp-content/uploads/2026/06/2025-OEWS-Press-Release-Report.pdf",
+      "sha256": "2da26e87896b0ebf269abce83fdabbd57448d99db25022350f0633916ee69a7a"
+    },
+    {
+      "id": "aei-report-2026-12",
+      "source": "aei-report",
+      "label": "Undercurrents (seventh report)",
+      "period": "through late 2026",
+      "published": "2026-12-15",
+      "retrieved": "2027-01-01",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "sha256": "b05943a39b318b0c9ada3b2c12794c5a16c9dd3dea3f9f093aba29ace5925a61"
+    },
+    {
+      "id": "ms-work-trend-index-2026",
+      "source": "ms-work-trend-index",
+      "label": "2026: Agents, human agency, and the opportunity for every organization",
+      "period": "2026",
+      "published": "2026-05-05",
+      "retrieved": "2027-01-01",
+      "url": "https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
+      "sha256": "c6a5bab087a6c0817e136591e107084a6c6e727f2cf03419ec27953109b84176"
     }
   ]
 }

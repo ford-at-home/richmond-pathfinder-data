@@ -1,4 +1,4 @@
-import claimsJson from "@/content/data/model/claims.json";
+import claimsJson from "@/content/data/model/answers.json";
 import observationsJson from "@/content/data/model/observations.json";
 import registryJson from "@/content/data/model/registry.json";
 import { occupations } from "@/content/occupations";

@@ -116,7 +116,8 @@ describe("claims", () => {
       else expect(c.check, c.id).toBeUndefined();
     }
     expect(answers.filter((c) => c.standing === "checked")).toHaveLength(9);
-    expect(reportClaims.length).toBeGreaterThan(answers.length);
+    // The site pins only the store's answers file, so every claim here answers a question or is pointed to by one.
+    expect(reportClaims.length).toBeGreaterThanOrEqual(answers.length);
   });
 
   it("holds a real disagreement on each question", () => {
