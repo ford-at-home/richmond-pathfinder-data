@@ -97,7 +97,7 @@ describe("3 — every empty is a written empty state", () => {
     const withoutEvidence = workforceOccupations.filter(
       (o) => !SOURCED_IN_ROLE.includes(o.soc),
     ).length;
-    expect(withoutEvidence).toBe(38);
+    expect(withoutEvidence).toBe(36);
     for (const o of workforceOccupations) {
       const { evidence } = inRoleFor(o.soc);
       expect(evidence.text.endsWith("."), o.soc).toBe(true);

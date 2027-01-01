@@ -16,7 +16,7 @@ import type { Claimed } from "@/content/claims";
  *
  * And there is no default for `evidence`. Where no study was found, the panel
  * says so in its own words rather than falling back to a hedge, because the
- * absence is the finding: for 37 of the 39 starting jobs, nobody has published
+ * absence is the finding: for 36 of the 39 starting jobs, nobody has published
  * anything we would stand behind about doing this job with AI.
  */
 export type InRole = {
@@ -54,6 +54,48 @@ const PANELS: Record<string, InRole> = {
     },
     whoDecides: {
       text: "The extra output goes to the employer by default. It reaches you only if the role is formally redesigned, or if you move into the lead work.",
+      claim: "stay.employer-captures",
+    },
+  },
+
+  // Software Developers. Two sets of experiments that point in different
+  // directions, so both are printed. Picking one would be choosing the answer.
+  "15-1252": {
+    does: {
+      text: "This job already works out what users need, designs and writes software, and changes existing systems.",
+      claim: "onet.tasks",
+    },
+    evidence: {
+      text: "The evidence here is mixed. Across three company experiments covering 4,867 developers, those given an AI coding assistant completed about 26% more tasks, and less experienced developers gained the most. In a separate trial, 16 experienced developers working in projects they knew well took 19% longer with early-2025 AI tools, while believing they had been faster. The same group later saw signs of a speed-up with newer tools, and said its design could not confirm one.",
+      claim: "stay.developer-studies",
+    },
+    mustCheck: {
+      text: "Anything the tool writes, before it ships. These tools produce code that looks right and is not.",
+      claim: "stay.tool-fabricates",
+    },
+    whoDecides: {
+      text: "The first study counted completed tasks, not pay. The extra output goes to the employer by default.",
+      claim: "stay.employer-captures",
+    },
+  },
+
+  // Accountants and Auditors. One field study, observational: users against
+  // non-users at one platform. Said as an association and not as a cause.
+  "13-2011": {
+    does: {
+      text: "This job already examines financial records, reports on what it finds, and checks accounts for errors and for rules not followed.",
+      claim: "onet.tasks",
+    },
+    evidence: {
+      text: "One field study followed accountants at a platform keeping the books of 79 small and mid-sized businesses. Those who used a generative AI tool served more clients a week, spent less of their time on data entry and more on talking with clients and checking quality, and closed the month's books faster. The study compares users with non-users, so it shows what went together, not what the tool caused.",
+      claim: "stay.accountant-study",
+    },
+    mustCheck: {
+      text: "The entries the tool is least sure of. In the study, accountants stepped in most where the tool's own confidence was low.",
+      claim: "stay.accountant-study",
+    },
+    whoDecides: {
+      text: "The study measured clients served and hours, not pay. The extra output goes to the employer by default.",
       claim: "stay.employer-captures",
     },
   },

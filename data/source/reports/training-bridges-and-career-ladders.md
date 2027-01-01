@@ -214,7 +214,7 @@ We did not retrieve Capital Region Workforce Partnership policy documents (ITA c
 | 43-6011 | Executive assistants (lateral) | HS diploma + experience | None | MS Office | Not available | 65% postings vs. 19% incumbents (2014) |
 | 53-3032 | Heavy truck drivers | Postsecondary nondegree | Class A CDL | — | Not available | — |
 
-Sources: https://www.luminafoundation.org/files/resources/moving-the-goalposts.pdf ; https://www.hbs.edu/news/releases/degree-inflation-us-competetiveness ; https://www.hbs.edu/ris/Publication%20Files/Skills-Based%20Hiring_80b90afa-f6b5-4de9-b7f8-5d8232ce20e2.pdf ; https://www.ncsl.org/education/states-consider-elimination-of-degree-requirements ; https://www.governor.virginia.gov/newsroom/news-releases/2023/may/name-1004029-en.html
+Sources: https://www.luminafoundation.org/files/resources/moving-the-goalposts.pdf ; https://www.hbs.edu/news/releases/degree-inflation-us-competetiveness ; https://www.hbs.edu/ris/Publication%20Files/Skills-Based%20Hiring_80b90afa-f6b5-4de9-b7f8-5d8232ce20e2.pdf ; https://www.ncsl.org/education/states-consider-elimination-of-degree-requirements ; https://web.archive.org/web/20251202123702/https://www.governor.virginia.gov/newsroom/news-releases/2023/may/name-1004029-en.html
 
 **Employer skills-based hiring commitments (Capital One, Dominion, VCU Health, CarMax):** none verified in this pass. The only verified employer hiring pathway is VCU Health's hiring of 200 CCWA FastForward completers. Opportunity@Work STARs data was not retrieved.
 
@@ -316,7 +316,7 @@ Source: https://www.bls.gov/cps/cpsaat11.htm (last modified Feb 20, 2026); media
 
 | Date | Employer | Location | Action | Workers | AI cited? | Source URL | Quality |
 |---|---|---|---|---|---|---|---|
-| 2023-05-30 (eff. 2023-07-01) | Commonwealth of Virginia | Statewide | Degree requirements/preferences removed for ~90% of classified positions | >20,000 postings/yr | No | https://www.governor.virginia.gov/newsroom/news-releases/2023/may/name-1004029-en.html | Primary |
+| 2023-05-30 (eff. 2023-07-01) | Commonwealth of Virginia | Statewide | Degree requirements/preferences removed for ~90% of classified positions | >20,000 postings/yr | No | https://web.archive.org/web/20251202123702/https://www.governor.virginia.gov/newsroom/news-releases/2023/may/name-1004029-en.html | Primary |
 | Undated (2025–26) | VCU Health / CCWA | Richmond | 200 FastForward completers hired full-time | 200 | No | https://richmondmagazine.com/news/education/community-colleges-job-training/ | Secondary |
 | 2026-01-28 | PMI-U.S. Corporate Services (Philip Morris) | Richmond | Closure | 135 | No | https://usefootnote.com/layoffs/virginia | Aggregator |
 | 2026-03-03 (IL filing) | Capital One (Discover integration) | Riverwoods, IL & remote | Layoffs phased to Oct 2026 | 1,748 since late 2025 | No | https://chicago.suntimes.com/work/2026/03/05/capital-one-laying-off-warn-1700-employees-riverwoods-discover | Newspaper |

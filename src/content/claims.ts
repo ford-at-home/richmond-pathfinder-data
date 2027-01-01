@@ -199,8 +199,9 @@ export const CLAIMS = {
   "course.published-length": {
     label: "REPORTED",
     basis:
-      "Published length of the training program linked to this destination in the pinned slice",
-    retrieved: PINNED,
+      "Published length of the training program linked to this destination in the pinned slice. Re-read against the providers: the Community College Workforce Alliance January to June 2027 catalog runs Python PCAP from 23 March to 24 August, and PayrollOrg publishes no fixed length for its payroll certification, saying candidates typically prepare for six to twelve weeks",
+    url: CCWA_SPRING_URL,
+    retrieved: "2027-01-01",
     priceStatus: "no price",
     reviewMonths: 6,
   },
@@ -481,6 +482,24 @@ export const CLAIMS = {
     priceStatus: "no price",
     reviewMonths: 12,
   },
+  "stay.developer-studies": {
+    label: "REPORTED",
+    basis:
+      "Cui, Demirer, Jaffe, Musolff, Peng and Salz, “The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers”, Management Science, 2026 (4,867 developers; 26.08% more completed tasks, standard error 10.3%). Becker, Rush, Barnes and Rein (METR), “Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity”, arXiv 2507.09089 (16 developers, 246 tasks, 19% longer), and METR's update of 2026-02-24",
+    url: "https://pubsonline.informs.org/doi/full/10.1287/mnsc.2025.00535",
+    retrieved: "2027-01-01",
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
+  "stay.accountant-study": {
+    label: "REPORTED",
+    basis:
+      "Choi and co-authors, “Human + AI in Accounting: Early Evidence from the Field”, Journal of Accounting Research, 2026 — field data from an accounting platform serving 79 small and mid-sized businesses, over 200,000 transaction records; compares accountants who use the tool with those who do not",
+    url: "https://onlinelibrary.wiley.com/doi/full/10.1111/1475-679X.70052",
+    retrieved: "2027-01-01",
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
   "onet.tasks": {
     label: "REPORTED",
     basis: "O*NET 29.0 Task Statements for this occupation, summarised without adding to them",
@@ -499,8 +518,9 @@ export const CLAIMS = {
   },
   "stay.no-evidence": {
     label: "OPEN",
-    basis: "No in-role AI study or employer guide found for this SOC that names measured outcomes",
-    retrieved: RESEARCHED,
+    basis:
+      "No in-role AI study found for this SOC that measures outcomes for people working in the job. Searched again by job family on 2027-01-01. Found and used: studies of software developers and of accountants. Found and not used: a sales-chat experiment and a telemarketing experiment (one employer each, not these jobs), an HR task experiment run on students, a vendor's own trial with IT administrators, and analyst studies that infer AI use from the data vendor",
+    retrieved: "2027-01-01",
     priceStatus: "no price",
     reviewMonths: 6,
   },
