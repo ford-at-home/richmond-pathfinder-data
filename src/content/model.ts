@@ -12,7 +12,8 @@ import { occupations } from "@/content/occupations";
  * Claims: a report's conclusion in its own words, with the page, the shared
  * question it answers and how it relates to the other answers.
  *
- * All three are owned by the workforce data store, a separate repository, and
+ * All three are owned by the regional economic data store, a separate
+ * repository (ford-at-home/regional-economic-data), and
  * copied here byte for byte by scripts/pin-model.mjs (see model.lock.json).
  * Nothing in this module computes a figure, and nothing here is edited by
  * hand. docs/data-model-portrait.md is the design.
@@ -37,8 +38,10 @@ export type Release = {
   note?: string;
   sha256?: string;
 };
+export type Subject = { type: "occupation" | "industry" | "place" | "organization"; code: string };
 export type Observation = {
-  occupation: string;
+  subject: Subject;
+  domain: string;
   place: string;
   period: string;
   measure: string;
@@ -48,7 +51,8 @@ export type Observation = {
   note?: string;
 };
 export type Program = {
-  occupation: string;
+  subject: Subject;
+  domain: string;
   provider: string;
   program: string;
   city: string;
@@ -66,12 +70,17 @@ export type Program = {
 export type Relation = { to: string; kind: "agrees" | "contradicts" | "qualifies"; note: string };
 export type ReportClaim = {
   id: string;
-  question: string;
+  /** Set where the claim answers a shared question; most claims from a whole reading do not. */
+  question?: string;
   release: string;
-  quote: string;
+  /** A sentence. On a graphic the store records `parts` instead. */
+  quote?: string;
+  parts?: string[];
   page: number | null;
   locator?: string;
-  about: { occupation?: string; place: string; population: string };
+  kind: string;
+  domain: string;
+  about: { subject?: Subject; place: string; population: string };
   direction: string;
   cites: string[];
   relations: Relation[];
@@ -81,6 +90,8 @@ export type ReportClaim = {
 export type Question = { id: string; text: string };
 
 export const registry = registryJson as {
+  domains: { id: string; name: string; covers: string }[];
+  places: { id: string; name: string; definedBy?: string }[];
   publishers: Publisher[];
   sources: Source[];
   releases: Release[];
@@ -89,6 +100,14 @@ export const observations = observationsJson.observations as Observation[];
 export const programs = observationsJson.programs as Program[];
 export const questions = claimsJson.questions as Question[];
 export const reportClaims = claimsJson.claims as ReportClaim[];
+
+const isOccupation = (s: Subject | undefined, soc: string) =>
+  s?.type === "occupation" && s.code === soc;
+/** Claims that answer a shared question with a sentence: the ones a job page can quote. */
+export const answers = reportClaims.filter(
+  (c): c is ReportClaim & { question: string; quote: string } =>
+    c.question != null && c.quote != null,
+);
 
 export type Provenance = { release: Release; source: Source; publisher: Publisher };
 
@@ -102,7 +121,9 @@ export function provenance(releaseId: string): Provenance {
 
 /** Occupations the model holds facts for. One, while this is a proof. */
 export const MODELLED_OCCUPATIONS: readonly string[] = [
-  ...new Set(observations.map((o) => o.occupation)),
+  ...new Set(
+    observations.filter((o) => o.subject.type === "occupation").map((o) => o.subject.code),
+  ),
 ];
 
 /**
@@ -124,20 +145,20 @@ export function occupationRecord(soc: string) {
       retrieved: release.retrieved,
     };
   };
-  const mine = observations.filter((o) => o.occupation === soc);
+  const mine = observations.filter((o) => isOccupation(o.subject, soc));
   // A question belongs to the job when any answer to it is about the job.
   const asked = questions.filter((q) =>
-    reportClaims.some((c) => c.question === q.id && c.about.occupation === soc),
+    answers.some((c) => c.question === q.id && isOccupation(c.about.subject, soc)),
   );
   return {
     occupation: { soc, title },
     observations: mine.map((o) => ({ ...o, cite: cite(o.release) })),
     programs: programs
-      .filter((p) => p.occupation === soc)
+      .filter((p) => isOccupation(p.subject, soc))
       .map((p) => ({ ...p, cite: cite(p.release) })),
     questions: asked.map((q) => ({
       ...q,
-      claims: reportClaims
+      claims: answers
         .filter((c) => c.question === q.id)
         .map((c) => ({ ...c, cite: cite(c.release) })),
     })),

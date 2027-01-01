@@ -1,10 +1,10 @@
 import type { Claimed } from "@/content/claims";
 import {
+  answers,
   MODELLED_OCCUPATIONS,
   observations,
   provenance,
   questions,
-  reportClaims,
 } from "@/content/model";
 
 /**
@@ -36,9 +36,16 @@ const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 export function publishedFor(soc: string): Published | null {
   if (!MODELLED_OCCUPATIONS.includes(soc)) return null;
 
-  const shown = reportClaims.filter((c) => c.standing === "checked");
+  const shown = answers.filter((c) => c.standing === "checked");
   const asked = questions
-    .filter((q) => shown.some((c) => c.question === q.id && c.about.occupation === soc))
+    .filter((q) =>
+      shown.some(
+        (c) =>
+          c.question === q.id &&
+          c.about.subject?.type === "occupation" &&
+          c.about.subject.code === soc,
+      ),
+    )
     .map((q) => ({
       id: q.id,
       text: q.text,
@@ -64,7 +71,7 @@ export function publishedFor(soc: string): Published | null {
 
   const pay = (measure: string) =>
     observations.find(
-      (o) => o.occupation === soc && o.measure === measure && o.place === "metro:40060",
+      (o) => o.subject.code === soc && o.measure === measure && o.place === "metro:40060",
     )?.value;
   const [low, mid, high] = [pay("pay.p10"), pay("pay.median"), pay("pay.p90")];
 

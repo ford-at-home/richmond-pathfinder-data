@@ -1,9 +1,9 @@
 {
-  "store": "workforce-data",
-  "ref": "229132d7eb2002ec98b38ac7461e350ba08a2b64",
+  "store": "ford-at-home/regional-economic-data",
+  "ref": "589cf921c494e1c35050ba5bfccd19f96bc43bb3",
   "files": {
-    "registry.json": "ee131142ba220840b265d00ceaa2124c38dcfee36a4c12abd8ed50b381f1876e",
-    "observations.json": "6e30f4b43ec38ed94c3285571012ba11be10056d014ffeed8518a0b3a47255ad",
-    "claims.json": "2dbbe8f9f4dc6fdecba51dd36f693c86efe4ecbcaea9bda811497140f29ae9d1"
+    "registry.json": "9e68180f8e76f56f4caf0b9c3b58413e7884ddabb3a779b806011fd3cf737a0a",
+    "observations.json": "ec15802895a11e498fd98114159c3cfa6aa8ed3c17226bcf8fdd9af2854ad5e5",
+    "claims.json": "e6f288c732d21ca9a72d1988119f805a07d808b566a43383cedc517a6e28c59e"
   }
 }

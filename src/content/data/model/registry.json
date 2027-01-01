@@ -1,4 +1,84 @@
 {
+  "domains": [
+    {
+      "id": "workforce",
+      "name": "Workforce",
+      "covers": "Jobs, pay, occupations, skills, training, hiring, unemployment, labor force"
+    },
+    {
+      "id": "technology",
+      "name": "Technology and AI",
+      "covers": "Adoption and capability of AI and other technology, and its measured effects on work and firms"
+    },
+    {
+      "id": "business",
+      "name": "Business and investment",
+      "covers": "Firms, announcements, capital investment, industries and sectors, entrepreneurship, exports"
+    },
+    {
+      "id": "output",
+      "name": "Output and income",
+      "covers": "Gross product, productivity, household income, poverty, cost of living"
+    },
+    {
+      "id": "population",
+      "name": "People and places",
+      "covers": "Population, age, migration, households, commuting"
+    },
+    {
+      "id": "housing",
+      "name": "Housing and land",
+      "covers": "Homes, rents, prices, permits, land use"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "covers": "Schools, colleges, enrollment, completions, attainment"
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "covers": "Transportation, energy, water, broadband, sites and buildings"
+    },
+    {
+      "id": "public-finance",
+      "name": "Government and public money",
+      "covers": "Budgets, taxes, grants, programs, policy and law"
+    },
+    {
+      "id": "organization",
+      "name": "The publisher itself",
+      "covers": "What the publishing organization did, spent, staffed or plans: its own activity, not the region's"
+    }
+  ],
+  "places": [
+    {
+      "id": "world",
+      "name": "World"
+    },
+    {
+      "id": "us",
+      "name": "United States"
+    },
+    {
+      "id": "state:VA",
+      "name": "Virginia"
+    },
+    {
+      "id": "metro:40060",
+      "name": "Richmond, VA metropolitan statistical area",
+      "definedBy": "U.S. Office of Management and Budget; BLS area code 40060"
+    },
+    {
+      "id": "region:grp",
+      "name": "Greater Richmond as the Greater Richmond Partnership defines it",
+      "definedBy": "City of Richmond and the counties of Chesterfield, Hanover and Henrico"
+    },
+    {
+      "id": "site:ric",
+      "name": "Richmond International Airport"
+    }
+  ],
   "publishers": [
     {
       "id": "bls",
@@ -44,6 +124,11 @@
       "id": "mgmt-science",
       "name": "Management Science (INFORMS)",
       "kind": "peer-reviewed journal"
+    },
+    {
+      "id": "grp",
+      "name": "Greater Richmond Partnership",
+      "kind": "regional economic development organization"
     }
   ],
   "sources": [
@@ -118,6 +203,14 @@
       "url": "https://pubsonline.informs.org/doi/full/10.1287/mnsc.2025.00535",
       "license": "all rights reserved; short quotation only",
       "cadence": "one paper"
+    },
+    {
+      "id": "grp-annual-report",
+      "publisher": "grp",
+      "name": "Greater Richmond Partnership Annual Report",
+      "url": "https://www.grpva.com/news/publications",
+      "license": "all rights reserved; short quotation only",
+      "cadence": "yearly, each September, for the fiscal year ended 30 June"
     }
   ],
   "releases": [
@@ -212,6 +305,16 @@
       "published": "2026",
       "retrieved": "2027-01-01",
       "url": "https://pubsonline.informs.org/doi/full/10.1287/mnsc.2025.00535"
+    },
+    {
+      "id": "grp-annual-report-fy25",
+      "source": "grp-annual-report",
+      "label": "Fiscal year 2024-2025",
+      "period": "2024-07 to 2025-06",
+      "published": "2025-09",
+      "retrieved": "2027-01-01",
+      "url": "https://www.grpva.com/wp-content/uploads/2025/09/GRP_AnnualReport25.pdf",
+      "sha256": "54ddff3ae1af0ad77eaac4c91ee79dafcdabf361ee08cb08a75f5581fc1eb1dd"
     }
   ]
 }

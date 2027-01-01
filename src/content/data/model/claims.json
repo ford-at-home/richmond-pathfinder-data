@@ -2,11 +2,80 @@
   "questions": [
     {
       "id": "developer-employment",
-      "text": "Is work for software developers shrinking as AI spreads?"
+      "text": "Is work for software developers shrinking as AI spreads?",
+      "domain": "workforce"
     },
     {
       "id": "developer-speed",
-      "text": "Does AI make working software developers faster?"
+      "text": "Does AI make working software developers faster?",
+      "domain": "technology"
+    }
+  ],
+  "readings": [
+    {
+      "release": "ai-index-2026",
+      "reading": "selected"
+    },
+    {
+      "release": "ai-jobs-barometer-2026",
+      "reading": "selected"
+    },
+    {
+      "release": "cui-2026",
+      "reading": "selected"
+    },
+    {
+      "release": "grp-annual-report-fy25",
+      "reading": "whole",
+      "pages": 8,
+      "pagesRead": [
+        {
+          "page": 1,
+          "claims": 0,
+          "why": "Cover: the title and the fiscal year only."
+        },
+        {
+          "page": 2,
+          "claims": 10
+        },
+        {
+          "page": 3,
+          "claims": 14
+        },
+        {
+          "page": 4,
+          "claims": 16
+        },
+        {
+          "page": 5,
+          "claims": 16
+        },
+        {
+          "page": 6,
+          "claims": 8
+        },
+        {
+          "page": 7,
+          "claims": 4
+        },
+        {
+          "page": 8,
+          "claims": 0,
+          "why": "A collage of photographs with no words to record."
+        }
+      ]
+    },
+    {
+      "release": "metr-2025-07",
+      "reading": "selected"
+    },
+    {
+      "release": "metr-2026-02",
+      "reading": "selected"
+    },
+    {
+      "release": "study-2026-07",
+      "reading": "selected"
     }
   ],
   "claims": [
@@ -17,7 +86,10 @@
       "quote": "In software development, where AI’s measured productivity gains are clearest, U.S. developers ages 22 to 25 saw employment fall nearly 20% from 2024, even as the headcount for older developers continues to grow.",
       "page": 11,
       "about": {
-        "occupation": "15-1252",
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
         "place": "us",
         "population": "developers ages 22 to 25"
       },
@@ -27,6 +99,8 @@
       ],
       "relations": [],
       "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
       "check": {
         "on": "2027-01-01",
         "textSha256": "c568946c326ce276fd445ca83e451348fc0cd0861ad7f3902bb681df7ce5a356"
@@ -39,7 +113,10 @@
       "quote": "By September 2025, employment for software developers ages 22–25 had fallen close to 20% from its 2022 peak.",
       "page": 221,
       "about": {
-        "occupation": "15-1252",
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
         "place": "us",
         "population": "developers ages 22 to 25"
       },
@@ -55,6 +132,35 @@
         }
       ],
       "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "c568946c326ce276fd445ca83e451348fc0cd0861ad7f3902bb681df7ce5a356"
+      }
+    },
+    {
+      "id": "stanford-productivity-range",
+      "question": "developer-speed",
+      "release": "ai-index-2026",
+      "quote": "Studies show productivity gains of 14% to 26% in customer support and software development, with weaker or negative effects in tasks requiring more judgment.",
+      "page": 11,
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "customer support agents and software developers"
+      },
+      "direction": "faster",
+      "cites": [
+        "Several outside studies, summarized"
+      ],
+      "relations": [],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "technology",
       "check": {
         "on": "2027-01-01",
         "textSha256": "c568946c326ce276fd445ca83e451348fc0cd0861ad7f3902bb681df7ce5a356"
@@ -82,6 +188,8 @@
         }
       ],
       "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
       "check": {
         "on": "2027-01-01",
         "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
@@ -94,7 +202,10 @@
       "quote": "Democratised jobs: Jobs reshaped by AI to demand less expertise. Examples: Software developers, loan officers, finance managers.",
       "page": 5,
       "about": {
-        "occupation": "15-1252",
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
         "place": "world",
         "population": "jobs, grouped by what AI does to the expertise they ask for"
       },
@@ -110,6 +221,8 @@
         }
       ],
       "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
       "check": {
         "on": "2027-01-01",
         "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
@@ -137,9 +250,2670 @@
         }
       ],
       "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
       "check": {
         "on": "2027-01-01",
         "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
+      }
+    },
+    {
+      "id": "cui-three-experiments",
+      "question": "developer-speed",
+      "release": "cui-2026",
+      "quote": "our analysis reveals a 26.08% increase (standard error: 10.3%) in completed tasks among developers using the AI tool.",
+      "page": null,
+      "locator": "Abstract",
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "4,867 developers at three companies"
+      },
+      "direction": "faster",
+      "cites": [
+        "The authors' own three field experiments"
+      ],
+      "relations": [
+        {
+          "to": "stanford-productivity-range",
+          "kind": "agrees",
+          "note": "This is the top of Stanford's range."
+        }
+      ],
+      "standing": "proposed",
+      "kind": "finding",
+      "domain": "technology"
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-1",
+      "page": 2,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "strategic plan"
+      ],
+      "quote": "This year, our organization reached a significant milestone with the launch of our new five-year Strategic Plan.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "period": "fiscal year 2024-2025",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-2",
+      "page": 2,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "strategic plan",
+        "partners"
+      ],
+      "quote": "Developed through extensive collaboration with business leaders, local governments and regional partners, this plan sets a clear and ambitious course for the future of economic development in our community.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-3",
+      "page": 2,
+      "kind": "aim",
+      "domain": "organization",
+      "topics": [
+        "strategic plan",
+        "business attraction",
+        "talent"
+      ],
+      "quote": "It is designed to build on our region’s strengths, address emerging challenges, and position Greater Richmond as a premier destination for business, talent and economic prosperity.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-4",
+      "page": 2,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "strategic plan",
+        "business recruitment",
+        "industry clusters",
+        "marketing",
+        "research",
+        "competitiveness"
+      ],
+      "parts": [
+        "The plan focuses on four key pillars: advancing business recruitment and cluster development; amplifying",
+        "awareness and shaping perception of the region; delivering world-class research and market intelligence; and elevating regional competitiveness."
+      ],
+      "layout": "prose, split by a caption",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "One sentence; the chair's name and title sit between its two halves in the page text.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-5",
+      "page": 2,
+      "kind": "finding",
+      "domain": "organization",
+      "topics": [
+        "strategic plan",
+        "competitiveness",
+        "resilience"
+      ],
+      "quote": "Each of these areas plays a vital role in ensuring that our economy remains dynamic, increasingly competitive and resilient.",
+      "about": {
+        "place": "region:grp",
+        "population": "the regional economy, as the publisher describes it"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "An assertion by the board chair; no data is given for it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-6",
+      "page": 2,
+      "kind": "finding",
+      "domain": "organization",
+      "topics": [
+        "regional cooperation",
+        "growth"
+      ],
+      "quote": "By aligning our efforts across jurisdictions and industries, we are creating the conditions for long-term prosperity and sustainable growth.",
+      "about": {
+        "place": "region:grp",
+        "population": "the regional economy, as the publisher describes it"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "An assertion by the board chair; no data is given for it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-7",
+      "page": 2,
+      "kind": "finding",
+      "domain": "business",
+      "topics": [
+        "corporate investment",
+        "job creation",
+        "partnerships",
+        "airport"
+      ],
+      "quote": "During the process, we’ve seen encouraging momentum — from new corporate investments and job creation to expanded partnerships with educational institutions and industry leaders as well as our region’s very strategic asset, the Richmond International Airport.",
+      "about": {
+        "place": "region:grp",
+        "population": "the region, as the publisher describes it"
+      },
+      "direction": "rising",
+      "cites": [],
+      "relations": [],
+      "note": "No figures in this sentence; the figures are on pages 3 and 5.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-8",
+      "page": 2,
+      "kind": "finding",
+      "domain": "business",
+      "topics": [
+        "regional outlook"
+      ],
+      "quote": "These achievements are not just economic wins; they are signs of a region that is thriving, forward-thinking and deeply committed to its future.",
+      "about": {
+        "place": "region:grp",
+        "population": "the region, as the publisher describes it"
+      },
+      "direction": "rising",
+      "cites": [],
+      "relations": [],
+      "note": "An assertion by the board chair; no data is given for it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-9",
+      "page": 2,
+      "kind": "aim",
+      "domain": "organization",
+      "topics": [
+        "business attraction",
+        "project pipeline",
+        "reputation"
+      ],
+      "quote": "Whether it’s supporting business attraction, strengthening our project pipeline or enhancing our community’s standing among key decisionmakers, every initiative we undertake is aimed at nourishing the Greater Richmond area and helping it flourish.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p2-10",
+      "page": 2,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "governance",
+        "board"
+      ],
+      "quote": "2024-2025 BOARD OF DIRECTORS",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's board",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "period": "fiscal year 2024-2025",
+      "entities": [
+        "Bobby Ukrop",
+        "Ukrop’s Homestyle Foods",
+        "Jody Rogish",
+        "Henrico County Board",
+        "Sean Davis",
+        "Hanover County Board",
+        "Charlene Whitfield",
+        "Dominion Energy",
+        "John D. O’Neill, Jr.",
+        "Hunton",
+        "John Asbury",
+        "Atlantic Union Bank",
+        "John A. Budesky",
+        "Hanover County",
+        "Dr. Joseph P. Casey",
+        "Chesterfield County",
+        "Dr. Chris Chmura",
+        "Chmura Economics + Analytics",
+        "Matt Conrad",
+        "VCU + VCU Health",
+        "James Holland",
+        "Chesterfield County Board",
+        "Sabrina Joy-Hogg",
+        "City of Richmond",
+        "Kamran Khan",
+        "Altria Group, Inc.",
+        "Christina McClung",
+        "Capital One",
+        "Dr. Cynthia I. Newbille",
+        "City of Richmond City Council",
+        "Lincoln Saunders",
+        "Jessica Schneider",
+        "John Vithoulkas",
+        "Henrico County",
+        "Jeff Wright",
+        "Allianz Partners"
+      ],
+      "note": "The board list: directors and the bodies they come from, named as printed. Which title belongs to which person is laid out in columns and is not recorded here.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-1",
+      "page": 3,
+      "kind": "aim",
+      "domain": "organization",
+      "topics": [
+        "vision",
+        "business investment"
+      ],
+      "quote": "Greater Richmond will be the top mid-sized region in the U.S. for companies to invest.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "Printed under the heading VISION: a goal, not a forecast.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-2",
+      "page": 3,
+      "kind": "aim",
+      "domain": "organization",
+      "topics": [
+        "mission",
+        "jobs",
+        "tax base"
+      ],
+      "quote": "To aggressively generate economic opportunities that create quality jobs for residents in the region and increase the tax base for needed community services.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "Printed under the heading MISSION.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-3",
+      "page": 3,
+      "kind": "figure",
+      "domain": "output",
+      "topics": [
+        "wages"
+      ],
+      "parts": [
+        "48.2b",
+        "Total wages paid in the",
+        "Richmond MSA in 2024"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "metro:40060",
+        "population": "all wages paid in the Richmond MSA"
+      },
+      "direction": "none",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 48.2,
+        "unit": "billion USD",
+        "measures": "total wages paid"
+      },
+      "period": "2024",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-4",
+      "page": 3,
+      "kind": "figure",
+      "domain": "output",
+      "topics": [
+        "wages",
+        "growth"
+      ],
+      "parts": [
+        "11.5b",
+        "Increase in total wages paid",
+        "in the Richmond MSA, 2019-2024"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "metro:40060",
+        "population": "all wages paid in the Richmond MSA"
+      },
+      "direction": "rising",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 11.5,
+        "unit": "billion USD",
+        "measures": "increase in total wages paid"
+      },
+      "period": "2019 to 2024",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-5",
+      "page": 3,
+      "kind": "figure",
+      "domain": "population",
+      "topics": [
+        "migration"
+      ],
+      "parts": [
+        "16,700+",
+        "Net new people moved",
+        "to the Richmond MSA",
+        "in 2024"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "metro:40060",
+        "population": "people moving to and from the Richmond MSA"
+      },
+      "direction": "rising",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 16700,
+        "unit": "people, at least",
+        "measures": "net new people who moved in"
+      },
+      "period": "2024",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-6",
+      "page": 3,
+      "kind": "figure",
+      "domain": "infrastructure",
+      "topics": [
+        "airport",
+        "passengers"
+      ],
+      "parts": [
+        "+6.4%",
+        "Increase in passengers",
+        "at Richmond International Airport",
+        "in July 2025 compared to July 2024"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "site:ric",
+        "population": "passengers at Richmond International Airport"
+      },
+      "direction": "rising",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 6.4,
+        "unit": "percent",
+        "measures": "increase in passengers"
+      },
+      "period": "July 2025 against July 2024",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-7",
+      "page": 3,
+      "kind": "figure",
+      "domain": "population",
+      "topics": [
+        "migration",
+        "college towns"
+      ],
+      "parts": [
+        "20%",
+        "Residents who relocate to the",
+        "Richmond MSA come from other",
+        "college-centric metros in Virginia"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "metro:40060",
+        "population": "residents who relocate to the Richmond MSA"
+      },
+      "direction": "none",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 20,
+        "unit": "percent",
+        "measures": "share of relocating residents who come from other college-centric metros in Virginia"
+      },
+      "note": "No year is given. The page does not say which metros count as college-centric.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-8",
+      "page": 3,
+      "kind": "figure",
+      "domain": "infrastructure",
+      "topics": [
+        "airport",
+        "cargo"
+      ],
+      "parts": [
+        "+10.8%",
+        "Increase in cargo",
+        "at Richmond International Airport",
+        "in July 2025 compared to July 2024"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "site:ric",
+        "population": "cargo at Richmond International Airport"
+      },
+      "direction": "rising",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 10.8,
+        "unit": "percent",
+        "measures": "increase in cargo"
+      },
+      "period": "July 2025 against July 2024",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-9",
+      "page": 3,
+      "kind": "figure",
+      "domain": "infrastructure",
+      "topics": [
+        "airport",
+        "routes"
+      ],
+      "parts": [
+        "+10",
+        "Increase in direct routes originating",
+        "at Richmond International Airport",
+        "from 2021 to 2025"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "site:ric",
+        "population": "direct routes from Richmond International Airport"
+      },
+      "direction": "rising",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 10,
+        "unit": "routes",
+        "measures": "increase in direct routes originating at the airport"
+      },
+      "period": "2021 to 2025",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-10",
+      "page": 3,
+      "kind": "figure",
+      "domain": "workforce",
+      "topics": [
+        "return to office"
+      ],
+      "parts": [
+        "74.6%",
+        "Return-to-office rate in late July 2025,",
+        "compared to Kastle’s top-market",
+        "average of 49.7%"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "metro:40060",
+        "population": "offices in the Richmond market tracked by Kastle Systems"
+      },
+      "direction": "none",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 74.6,
+        "unit": "percent",
+        "measures": "return-to-office rate"
+      },
+      "period": "late July 2025",
+      "note": "The label says Richmond MSA nowhere; the figure sits in the Richmond snapshot and the place is read from that.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-11",
+      "page": 3,
+      "kind": "figure",
+      "domain": "workforce",
+      "topics": [
+        "return to office"
+      ],
+      "parts": [
+        "Return-to-office rate in late July 2025,",
+        "compared to Kastle’s top-market",
+        "average of 49.7%"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "us",
+        "population": "Kastle Systems' top markets"
+      },
+      "direction": "none",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [
+        {
+          "to": "grp-annual-report-fy25-p3-10",
+          "kind": "qualifies",
+          "note": "The comparison the report itself gives: Richmond's offices against the average of Kastle's largest markets."
+        }
+      ],
+      "value": {
+        "number": 49.7,
+        "unit": "percent",
+        "measures": "average return-to-office rate"
+      },
+      "period": "late July 2025",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-12",
+      "page": 3,
+      "kind": "figure",
+      "domain": "workforce",
+      "topics": [
+        "unemployment"
+      ],
+      "parts": [
+        "3.7%",
+        "Unemployment rate",
+        "in the Richmond MSA",
+        "(ending June 2025)"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "metro:40060",
+        "population": "the labor force of the Richmond MSA"
+      },
+      "direction": "none",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "value": {
+        "number": 3.7,
+        "unit": "percent",
+        "measures": "unemployment rate"
+      },
+      "period": "June 2025",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-13",
+      "page": 3,
+      "kind": "figure",
+      "domain": "workforce",
+      "topics": [
+        "unemployment",
+        "chart"
+      ],
+      "parts": [
+        "Dec. 2019",
+        "June 2025",
+        "Unemployment rate",
+        "11.0"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "metro:40060",
+        "population": "the labor force of the Richmond MSA"
+      },
+      "direction": "none",
+      "cites": [
+        "Page sources, given once for the whole page: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems"
+      ],
+      "relations": [],
+      "period": "December 2019 to June 2025",
+      "note": "A line chart of the unemployment rate across this span, on an axis that runs to 11.0. The values along the line are not printed, so none are recorded.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p3-14",
+      "page": 3,
+      "kind": "method",
+      "domain": "organization",
+      "topics": [
+        "sources"
+      ],
+      "quote": "Sources: Chmura Economics & Analytics, JobsEQ; US Census Bureau, American Community Survey; Richmond International Airport; Kastle Systems. Accessed Sept. 2025.",
+      "about": {
+        "place": "metro:40060",
+        "population": "every figure on the page"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "The page names its sources once and does not say which figure rests on which.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-1",
+      "page": 4,
+      "kind": "figure",
+      "domain": "workforce",
+      "topics": [
+        "rankings",
+        "job market"
+      ],
+      "parts": [
+        "11",
+        "Nation’s Hottest",
+        "Job Markets",
+        "– Wall Street Journal"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "places ranked by Wall Street Journal"
+      },
+      "direction": "none",
+      "cites": [
+        "Wall Street Journal"
+      ],
+      "relations": [],
+      "value": {
+        "number": 11,
+        "unit": "rank",
+        "measures": "Nation’s Hottest Job Markets"
+      },
+      "note": "The page gives no year and does not say whether the ranking is of the city or the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-2",
+      "page": 4,
+      "kind": "figure",
+      "domain": "infrastructure",
+      "topics": [
+        "rankings",
+        "climate resilience"
+      ],
+      "parts": [
+        "1",
+        "Most Climate Resilient",
+        "City in the U.S.",
+        "– USA Today"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "places ranked by USA Today"
+      },
+      "direction": "none",
+      "cites": [
+        "USA Today"
+      ],
+      "relations": [],
+      "value": {
+        "number": 1,
+        "unit": "rank",
+        "measures": "Most Climate Resilient City in the U.S."
+      },
+      "note": "The page gives no year and does not say whether the ranking is of the city or the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-3",
+      "page": 4,
+      "kind": "figure",
+      "domain": "infrastructure",
+      "topics": [
+        "rankings",
+        "commuting"
+      ],
+      "parts": [
+        "7",
+        "Best Metro for",
+        "Daily Commuting",
+        "– Splash Travel"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "places ranked by Splash Travel"
+      },
+      "direction": "none",
+      "cites": [
+        "Splash Travel"
+      ],
+      "relations": [],
+      "value": {
+        "number": 7,
+        "unit": "rank",
+        "measures": "Best Metro for Daily Commuting"
+      },
+      "note": "The page gives no year and does not say whether the ranking is of the city or the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-4",
+      "page": 4,
+      "kind": "figure",
+      "domain": "population",
+      "topics": [
+        "rankings",
+        "quality of life"
+      ],
+      "parts": [
+        "14",
+        "Best Place to Live",
+        "in the USA",
+        "– US News & World Report"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "places ranked by US News & World Report"
+      },
+      "direction": "none",
+      "cites": [
+        "US News & World Report"
+      ],
+      "relations": [],
+      "value": {
+        "number": 14,
+        "unit": "rank",
+        "measures": "Best Place to Live in the USA"
+      },
+      "note": "The page gives no year and does not say whether the ranking is of the city or the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-5",
+      "page": 4,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "rankings",
+        "headquarters"
+      ],
+      "parts": [
+        "8",
+        "Best City for a",
+        "Corporate HQ",
+        "– Site Selection Magazine"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "places ranked by Site Selection Magazine"
+      },
+      "direction": "none",
+      "cites": [
+        "Site Selection Magazine"
+      ],
+      "relations": [],
+      "value": {
+        "number": 8,
+        "unit": "rank",
+        "measures": "Best City for a Corporate HQ"
+      },
+      "note": "The page gives no year and does not say whether the ranking is of the city or the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-6",
+      "page": 4,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "rankings",
+        "economic performance"
+      ],
+      "parts": [
+        "39",
+        "Rose 39 spots in",
+        "‘Best Performing Cities’",
+        "– Milken Institute"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "places ranked by the Milken Institute"
+      },
+      "direction": "rising",
+      "cites": [
+        "Milken Institute"
+      ],
+      "relations": [],
+      "value": {
+        "number": 39,
+        "unit": "places risen",
+        "measures": "rise in rank in Best Performing Cities"
+      },
+      "note": "The page gives neither the starting rank, the new rank nor the year.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-7",
+      "page": 4,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "reputation",
+        "site selection",
+        "corporate decision makers"
+      ],
+      "parts": [
+        "2%",
+        "Corporate Decision Maker",
+        "consideration increased",
+        "from 2021-2025"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "corporate decision makers"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 2,
+        "unit": "percent",
+        "measures": "consideration of the Richmond region"
+      },
+      "period": "2021",
+      "note": "The page does not say who was surveyed, by whom, or what “consideration” measures. A line chart shows the years between; its middle values are not printed.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-8",
+      "page": 4,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "reputation",
+        "site selection",
+        "corporate decision makers"
+      ],
+      "parts": [
+        "57%",
+        "Corporate Decision Maker",
+        "consideration increased",
+        "from 2021-2025"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "corporate decision makers"
+      },
+      "direction": "rising",
+      "cites": [],
+      "relations": [
+        {
+          "to": "grp-annual-report-fy25-p4-7",
+          "kind": "qualifies",
+          "note": "The later point of the same series: the same group, four years on."
+        }
+      ],
+      "value": {
+        "number": 57,
+        "unit": "percent",
+        "measures": "consideration of the Richmond region"
+      },
+      "period": "2025",
+      "note": "The page does not say who was surveyed, by whom, or what “consideration” measures. A line chart shows the years between; its middle values are not printed.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-9",
+      "page": 4,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "reputation",
+        "site selection",
+        "site consultants"
+      ],
+      "parts": [
+        "20%",
+        "Site Location Consultant",
+        "consideration increased",
+        "from 2021-2025"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "site location consultants"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 20,
+        "unit": "percent",
+        "measures": "consideration of the Richmond region"
+      },
+      "period": "2021",
+      "note": "The page does not say who was surveyed, by whom, or what “consideration” measures. A line chart shows the years between; its middle values are not printed.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-10",
+      "page": 4,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "reputation",
+        "site selection",
+        "site consultants"
+      ],
+      "parts": [
+        "90%",
+        "Site Location Consultant",
+        "consideration increased",
+        "from 2021-2025"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "site location consultants"
+      },
+      "direction": "rising",
+      "cites": [],
+      "relations": [
+        {
+          "to": "grp-annual-report-fy25-p4-9",
+          "kind": "qualifies",
+          "note": "The later point of the same series: the same group, four years on."
+        }
+      ],
+      "value": {
+        "number": 90,
+        "unit": "percent",
+        "measures": "consideration of the Richmond region"
+      },
+      "period": "2025",
+      "note": "The page does not say who was surveyed, by whom, or what “consideration” measures. A line chart shows the years between; its middle values are not printed.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-11",
+      "page": 4,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "marketing",
+        "social media"
+      ],
+      "parts": [
+        "805k",
+        "Social Media",
+        "Impressions"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 805000,
+        "unit": "impressions",
+        "measures": "social media impressions"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-12",
+      "page": 4,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "marketing",
+        "advertising"
+      ],
+      "parts": [
+        "3.2m",
+        "Digital Advertising",
+        "Impressions"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 3200000,
+        "unit": "impressions",
+        "measures": "digital advertising impressions"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-13",
+      "page": 4,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "marketing",
+        "press"
+      ],
+      "parts": [
+        "593m",
+        "Reach from media",
+        "mentions"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 593000000,
+        "unit": "reach",
+        "measures": "reach from media mentions"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-14",
+      "page": 4,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "research",
+        "prospects"
+      ],
+      "parts": [
+        "189",
+        "Data Assists",
+        "for GRP prospects"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 189,
+        "unit": "data assists",
+        "measures": "data assists for prospects"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-15",
+      "page": 4,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "proposals",
+        "prospects"
+      ],
+      "parts": [
+        "57",
+        "Requests for Information",
+        "proposals completed"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 57,
+        "unit": "proposals",
+        "measures": "requests-for-information proposals completed"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p4-16",
+      "page": 4,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "press",
+        "media outlets"
+      ],
+      "about": {
+        "place": "region:grp",
+        "population": "media outlets shown",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "imageOnly": [
+        "NBC News",
+        "The New York Times",
+        "Freakonomics Radio Network",
+        "reddit",
+        "Chief Executive",
+        "Google",
+        "LinkedIn",
+        "Business Facilities"
+      ],
+      "note": "Eight outlet logos under the publicity figures, with no caption. They are images, so no words on the page can be checked; the names are read from the logos.",
+      "release": "grp-annual-report-fy25",
+      "standing": "proposed"
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-1",
+      "page": 5,
+      "kind": "activity",
+      "domain": "business",
+      "topics": [
+        "announced projects",
+        "company announcements"
+      ],
+      "quote": "FY25 ANNOUNCED PROJECTS",
+      "about": {
+        "place": "region:grp",
+        "population": "companies the Partnership counts as its fiscal-year announcements",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "period": "fiscal year 2024-2025",
+      "imageOnly": [
+        "Exiger",
+        "Haleon",
+        "Iron Mountain",
+        "Nightingale Ice Cream Sandwiches",
+        "REGO (OneRegoID)",
+        "Terracon"
+      ],
+      "note": "Six company logos under this heading. The names are read from the logos and cannot be checked against the page's words. Four photographs follow with no captions.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-2",
+      "page": 5,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "announced jobs"
+      ],
+      "parts": [
+        "364",
+        "Announced",
+        "New Jobs"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "projects the Partnership announced in the fiscal year",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 364,
+        "unit": "jobs",
+        "measures": "announced new jobs"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "Announced, not yet created.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-3",
+      "page": 5,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "capital investment"
+      ],
+      "parts": [
+        "2.7b",
+        "Capital Investment"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "projects the Partnership announced in the fiscal year",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 2.7,
+        "unit": "billion USD",
+        "measures": "announced capital investment"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "In the page text the figure shares a line with the real estate figure beside it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-4",
+      "page": 5,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "real estate"
+      ],
+      "parts": [
+        "1.2m",
+        "Impacted Real Estate",
+        "(sq.ft.)"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "projects the Partnership announced in the fiscal year",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 1.2,
+        "unit": "million square feet",
+        "measures": "impacted real estate"
+      },
+      "period": "fiscal year 2024-2025",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-5",
+      "page": 5,
+      "kind": "finding",
+      "domain": "business",
+      "topics": [
+        "economic impact",
+        "multiplier",
+        "jobs"
+      ],
+      "quote": "For each job created by the GRP’s FY25 announced firms, an additional 1.2 jobs are created elsewhere in the Richmond Region.",
+      "about": {
+        "place": "region:grp",
+        "population": "jobs at firms the Partnership announced, and jobs elsewhere in the region"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 1.2,
+        "unit": "jobs per job",
+        "measures": "additional jobs elsewhere per announced job"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A modeled estimate. The page names neither the model nor who ran it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-6",
+      "page": 5,
+      "kind": "figure",
+      "domain": "business",
+      "topics": [
+        "economic impact",
+        "jobs"
+      ],
+      "parts": [
+        "814",
+        "Direct, Indirect + Induced Jobs"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "projects the Partnership announced in the fiscal year",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [
+        {
+          "to": "grp-annual-report-fy25-p5-2",
+          "kind": "qualifies",
+          "note": "The announced jobs carried through the multiplier: direct jobs at the announced firms plus the jobs the model says follow elsewhere."
+        },
+        {
+          "to": "grp-annual-report-fy25-p5-5",
+          "kind": "agrees",
+          "note": "The total the multiplier sentence leads to."
+        }
+      ],
+      "value": {
+        "number": 814,
+        "unit": "jobs",
+        "measures": "direct, indirect and induced jobs"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A modeled estimate. The page names neither the model nor who ran it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-7",
+      "page": 5,
+      "kind": "finding",
+      "domain": "output",
+      "topics": [
+        "economic impact",
+        "multiplier",
+        "wages"
+      ],
+      "quote": "For each $1 in wages paid to workers in the region, an additional $1.24 in wages ripples across the workforce in Greater Richmond.",
+      "about": {
+        "place": "region:grp",
+        "population": "wages in the region"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 1.24,
+        "unit": "USD per USD",
+        "measures": "additional wages per dollar of wages"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A modeled estimate. The page names neither the model nor who ran it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-8",
+      "page": 5,
+      "kind": "figure",
+      "domain": "output",
+      "topics": [
+        "economic impact",
+        "wages"
+      ],
+      "parts": [
+        "61.6m",
+        "Direct, Indirect + Induced Wages"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "projects the Partnership announced in the fiscal year",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 61.6,
+        "unit": "million USD",
+        "measures": "direct, indirect and induced wages"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A modeled estimate. The page names neither the model nor who ran it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-9",
+      "page": 5,
+      "kind": "finding",
+      "domain": "business",
+      "topics": [
+        "economic impact",
+        "multiplier",
+        "sales"
+      ],
+      "quote": "For each $1 in sales generated, an additional 80¢ in business sales are generated across Greater Richmond’s economy.",
+      "about": {
+        "place": "region:grp",
+        "population": "business sales in the region"
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 0.8,
+        "unit": "USD per USD",
+        "measures": "additional business sales per dollar of sales"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A modeled estimate. The page names neither the model nor who ran it.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-10",
+      "page": 5,
+      "kind": "figure",
+      "domain": "output",
+      "topics": [
+        "economic impact",
+        "wealth"
+      ],
+      "parts": [
+        "228.8m",
+        "Additional Wealth Creation"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "projects the Partnership announced in the fiscal year",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 228.8,
+        "unit": "million USD",
+        "measures": "additional wealth creation"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A modeled estimate. The page names neither the model nor who ran it. “Wealth creation” is not defined on the page.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-11",
+      "page": 5,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "pipeline",
+        "leads"
+      ],
+      "parts": [
+        "273",
+        "Newly-identified",
+        "Projects + Leads"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 273,
+        "unit": "projects and leads",
+        "measures": "newly identified projects and leads"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-12",
+      "page": 5,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "pipeline",
+        "lead source"
+      ],
+      "parts": [
+        "65%",
+        "LEAD SOURCE",
+        "GRP generated"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Partnership's newly identified projects and leads",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 65,
+        "unit": "percent",
+        "measures": "share of leads the Partnership generated itself"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A pie chart. Which slice carries which percentage is read from the chart's colors, not from the page's words.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-13",
+      "page": 5,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "pipeline",
+        "lead source"
+      ],
+      "parts": [
+        "18%",
+        "LEAD SOURCE",
+        "Referrals"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Partnership's newly identified projects and leads",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 18,
+        "unit": "percent",
+        "measures": "share of leads from referrals"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A pie chart. Which slice carries which percentage is read from the chart's colors, not from the page's words.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-14",
+      "page": 5,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "pipeline",
+        "lead source"
+      ],
+      "parts": [
+        "17%",
+        "LEAD SOURCE",
+        "VEDP"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Partnership's newly identified projects and leads",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 17,
+        "unit": "percent",
+        "measures": "share of leads from the Virginia Economic Development Partnership"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "A pie chart. Which slice carries which percentage is read from the chart's colors, not from the page's words.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-15",
+      "page": 5,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "prospect visits"
+      ],
+      "parts": [
+        "35",
+        "Prospect Visits",
+        "to the region"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 35,
+        "unit": "visits",
+        "measures": "prospect visits to the region"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p5-16",
+      "page": 5,
+      "kind": "figure",
+      "domain": "organization",
+      "topics": [
+        "marketing missions",
+        "travel"
+      ],
+      "parts": [
+        "62",
+        "Days traveling",
+        "on missions"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership's own work",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "value": {
+        "number": 62,
+        "unit": "days",
+        "measures": "days traveling on missions"
+      },
+      "period": "fiscal year 2024-2025",
+      "note": "The publisher's own activity in the fiscal year, not a fact about the region.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-1",
+      "page": 6,
+      "kind": "aim",
+      "domain": "organization",
+      "topics": [
+        "target industries",
+        "competitive advantage"
+      ],
+      "quote": "GRP remains committed to its pledge to invest in industry sectors where the Richmond Region has a competitive advantage.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-2",
+      "page": 6,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "strategic plan"
+      ],
+      "quote": "In March, GRP launched its Strategic Plan for the next five years through 2030.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [
+        {
+          "to": "grp-annual-report-fy25-p2-1",
+          "kind": "agrees",
+          "note": "The same launch the chair's letter reports, here with its month and end year."
+        }
+      ],
+      "period": "March 2025 to 2030",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-3",
+      "page": 6,
+      "kind": "aim",
+      "domain": "organization",
+      "topics": [
+        "strategic plan",
+        "competitiveness",
+        "consultant"
+      ],
+      "quote": "With direction from the Board of Directors and consultant EY, the organization’s mission and vision stays the same but activities will grow to improve the region’s competitiveness amongst its peers.",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "entities": [
+        "EY"
+      ],
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-4",
+      "page": 6,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "strategic plan",
+        "business recruitment",
+        "industry clusters",
+        "marketing",
+        "research",
+        "competitiveness"
+      ],
+      "parts": [
+        "Advancing business recruitment + cluster development",
+        "Amplifying awareness + shaping perception of the region",
+        "Delivering world-class research + market intelligence",
+        "Elevating regional competitiveness"
+      ],
+      "layout": "graphic",
+      "about": {
+        "place": "region:grp",
+        "population": "the Greater Richmond Partnership",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [
+        {
+          "to": "grp-annual-report-fy25-p2-4",
+          "kind": "agrees",
+          "note": "The four pillars again, as a diagram; the same four the letter lists."
+        }
+      ],
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-5",
+      "page": 6,
+      "kind": "testimony",
+      "domain": "organization",
+      "topics": [
+        "site consultants",
+        "reputation"
+      ],
+      "quote": "“A world class regional economic development team.”",
+      "about": {
+        "place": "region:grp",
+        "population": "an unnamed site consultant, quoted by the publisher",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "Printed under “WHAT SITE CONSULTANTS ARE SAYING” with no name, firm or date.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-6",
+      "page": 6,
+      "kind": "testimony",
+      "domain": "organization",
+      "topics": [
+        "site consultants",
+        "reputation"
+      ],
+      "quote": "“When this process started, people were saying ‘Why Richmond?’ And today the industry is saying, ‘Of course, Richmond!’”",
+      "about": {
+        "place": "region:grp",
+        "population": "an unnamed site consultant, quoted by the publisher",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "Printed under “WHAT SITE CONSULTANTS ARE SAYING” with no name, firm or date.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-7",
+      "page": 6,
+      "kind": "testimony",
+      "domain": "organization",
+      "topics": [
+        "site consultants",
+        "reputation"
+      ],
+      "quote": "“The team is extremely impressive and I’m confident that potential clients visiting the area would agree.”",
+      "about": {
+        "place": "region:grp",
+        "population": "an unnamed site consultant, quoted by the publisher",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "Printed under “WHAT SITE CONSULTANTS ARE SAYING” with no name, firm or date.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p6-8",
+      "page": 6,
+      "kind": "testimony",
+      "domain": "organization",
+      "topics": [
+        "site consultants",
+        "reputation"
+      ],
+      "quote": "“Thanks again for a great tour. One the best I’ve experienced!”",
+      "about": {
+        "place": "region:grp",
+        "population": "an unnamed site consultant, quoted by the publisher",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "note": "Printed under “WHAT SITE CONSULTANTS ARE SAYING” with no name, firm or date.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p7-1",
+      "page": 7,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "funders",
+        "local government"
+      ],
+      "quote": "PUBLIC SECTOR PARTNERS",
+      "about": {
+        "place": "region:grp",
+        "population": "the Partnership's public funders",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "imageOnly": [
+        "City of Richmond",
+        "Chesterfield County",
+        "Hanover County",
+        "Henrico County"
+      ],
+      "note": "Four government seals under this heading. Read from the seals; not checkable against the page's words.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p7-2",
+      "page": 7,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "funders",
+        "investors",
+        "leadership circle"
+      ],
+      "quote": "REGIONAL LEADERSHIP CIRCLE",
+      "about": {
+        "place": "region:grp",
+        "population": "the Partnership's largest private investors",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "entities": [
+        "Jim &",
+        "Bobbie",
+        "Ukrop"
+      ],
+      "imageOnly": [
+        "Champion: Altria",
+        "Champion: Dominion Energy",
+        "Advocate: Atlantic Union Bank",
+        "Advocate: Capital One",
+        "Advocate: Ukrop’s Homestyle Foods",
+        "Advocate: University of Richmond",
+        "Advocate: VCU",
+        "Director: Accenture",
+        "Director: AdvantaStaff",
+        "Director: Allianz Partners",
+        "Director: Bank of America",
+        "Director: Bon Secours Richmond Health System",
+        "Director: CarMax",
+        "Director: Coca-Cola Consolidated",
+        "Director: Community Foundation for a greater Richmond",
+        "Director: CoStar Group",
+        "Director: Fahrenheit Advisors",
+        "Director: Genworth / CareScout",
+        "Director: Hourigan",
+        "Director: Hunton",
+        "Director: Jim & Bobbie Ukrop",
+        "Director: JMI",
+        "Director: Joyner Fine Properties",
+        "Director: Kinsale Capital Group",
+        "Director: Lansing Building Products",
+        "Director: Markel Group",
+        "Director: McGuireWoods",
+        "Director: NurseSpring",
+        "Director: The Port of Virginia",
+        "Director: Richmond Times-Dispatch",
+        "Director: threads Uniform Agency",
+        "Director: Truist",
+        "Director: Wells Fargo"
+      ],
+      "note": "Three tiers (Champion, Advocate, Director) shown as logos. Only “Jim & Bobbie Ukrop” is printed as words. One Director logo could not be read from the page image and is left out.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p7-3",
+      "page": 7,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "funders",
+        "investors"
+      ],
+      "quote": "PREMIUM INVESTORS",
+      "about": {
+        "place": "region:grp",
+        "population": "the Partnership's premium investors",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "entities": [
+        "Anthem Blue Cross Blue Shield",
+        "ARCO Design/Build",
+        "ASGN",
+        "Balzer & Associates",
+        "Baskervill",
+        "Blue Ridge Bank",
+        "Bohler Engineering",
+        "Chmura Economics & Analytics",
+        "Clark Construction Group",
+        "ColonialWebb",
+        "Cushman & Wakefield | Thalhimer",
+        "Davenport & Co.",
+        "Dewberry",
+        "DPR Construction",
+        "EMC Mechanical Services",
+        "EY",
+        "Forvis Mazars",
+        "Froehling & Robertson",
+        "Fulton Bank",
+        "Gilbane Building Co.",
+        "GRACRE",
+        "Gumenick Properties",
+        "Hanbury",
+        "Hirschler",
+        "HKS, Inc.",
+        "The Hodges Partnership",
+        "The Monument Companies",
+        "Progressive Design",
+        "QTS Data Centers",
+        "TowneBank",
+        "Two Tango Collaborative",
+        "Virginia Bio",
+        "W. M. Jordan Company",
+        "Whiting-Turner Contracting",
+        "Wildfire",
+        "Williams Mullen"
+      ],
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "grp-annual-report-fy25-p7-4",
+      "page": 7,
+      "kind": "activity",
+      "domain": "organization",
+      "topics": [
+        "funders",
+        "investors"
+      ],
+      "quote": "STANDARD INVESTORS",
+      "about": {
+        "place": "region:grp",
+        "population": "the Partnership's standard investors",
+        "subject": {
+          "type": "organization",
+          "code": "grp"
+        }
+      },
+      "direction": "none",
+      "cites": [],
+      "relations": [],
+      "entities": [
+        "ALLY Construction Services",
+        "Anton Paar",
+        "Atlantic Constructors, Inc.",
+        "Barton Malow",
+        "ChamberRVA",
+        "Children’s Hospital of Richmond",
+        "Collegiate School",
+        "Columbia Gas of Virginia",
+        "Community College Workforce",
+        "Alliance (CCWA)",
+        "Creative",
+        "Deloitte",
+        "Entec Systems",
+        "Executive Leadership Forum",
+        "Google",
+        "GrayCo",
+        "Harlan Construction",
+        "Harris Williams & Co.",
+        "Jefferson River Capital",
+        "JLL",
+        "JWC Foundation",
+        "Kaufman & Canoles",
+        "Kings Dominion",
+        "KPMG",
+        "Lingerfelt",
+        "Marsh McLennan Agency",
+        "Meta Platforms",
+        "NewMarket",
+        "Patient First",
+        "Porter Realty Co.",
+        "PwC",
+        "Richmond Association of REALTORS",
+        "RVA Tech",
+        "South State Bank",
+        "Sports Backers",
+        "Startup Virginia",
+        "Swedish Match",
+        "SwimRVA",
+        "Timmons Group",
+        "Troutman Pepper Locke",
+        "Universal Corporation",
+        "Virginia Maritime Association",
+        "Virginia Museum of Fine Arts",
+        "Wegmans",
+        "West Cary Group",
+        "Whittington Consulting",
+        "WM Stone Logistics"
+      ],
+      "note": "“Community College Workforce Alliance (CCWA)” is printed across two lines and is listed here as its two lines.",
+      "release": "grp-annual-report-fy25",
+      "standing": "checked",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "b75dfae591dfda235dd5cca896feb1ae62996b030c5b6bf374599ed615e05556"
+      }
+    },
+    {
+      "id": "metr-slower",
+      "question": "developer-speed",
+      "release": "metr-2025-07",
+      "quote": "Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down.",
+      "page": 1,
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "16 experienced developers working in projects they knew well"
+      },
+      "direction": "slower",
+      "cites": [
+        "METR's own randomized trial, 246 tasks"
+      ],
+      "relations": [
+        {
+          "to": "stanford-productivity-range",
+          "kind": "contradicts",
+          "note": "A different group: experienced developers in large projects they had worked on for years, not a company's whole staff."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "technology",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "0e1ef9923df493791b88d09c0a724ed290ee93bf0261c4146c51a347396a18ce"
+      }
+    },
+    {
+      "id": "metr-later",
+      "question": "developer-speed",
+      "release": "metr-2026-02",
+      "quote": "For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%.",
+      "page": null,
+      "locator": "Results",
+      "about": {
+        "subject": {
+          "type": "occupation",
+          "code": "15-1252"
+        },
+        "place": "us",
+        "population": "developers from the first trial who took part again, with late-2025 tools"
+      },
+      "direction": "uncertain",
+      "cites": [
+        "METR's own follow-up experiment"
+      ],
+      "relations": [
+        {
+          "to": "metr-slower",
+          "kind": "qualifies",
+          "note": "The same researchers, newer tools: the estimate now leans toward faster, and the range still includes no change."
+        }
+      ],
+      "standing": "checked",
+      "kind": "finding",
+      "domain": "technology",
+      "check": {
+        "on": "2027-01-01",
+        "textSha256": "a9017331c1e796aa6b768603c608c7606796a8e45f0ded25e8ba1679765ddb5e"
       }
     },
     {
@@ -171,113 +2945,11 @@
         }
       ],
       "standing": "checked",
+      "kind": "finding",
+      "domain": "workforce",
       "check": {
         "on": "2027-01-01",
         "textSha256": "0e56c6e062d65e5f528310f20c83e05450a35f43d3d176fb6971ce1ce88e1372"
-      }
-    },
-    {
-      "id": "stanford-productivity-range",
-      "question": "developer-speed",
-      "release": "ai-index-2026",
-      "quote": "Studies show productivity gains of 14% to 26% in customer support and software development, with weaker or negative effects in tasks requiring more judgment.",
-      "page": 11,
-      "about": {
-        "occupation": "15-1252",
-        "place": "us",
-        "population": "customer support agents and software developers"
-      },
-      "direction": "faster",
-      "cites": [
-        "Several outside studies, summarized"
-      ],
-      "relations": [],
-      "standing": "checked",
-      "check": {
-        "on": "2027-01-01",
-        "textSha256": "c568946c326ce276fd445ca83e451348fc0cd0861ad7f3902bb681df7ce5a356"
-      }
-    },
-    {
-      "id": "cui-three-experiments",
-      "question": "developer-speed",
-      "release": "cui-2026",
-      "quote": "our analysis reveals a 26.08% increase (standard error: 10.3%) in completed tasks among developers using the AI tool.",
-      "page": null,
-      "locator": "Abstract",
-      "about": {
-        "occupation": "15-1252",
-        "place": "us",
-        "population": "4,867 developers at three companies"
-      },
-      "direction": "faster",
-      "cites": [
-        "The authors' own three field experiments"
-      ],
-      "relations": [
-        {
-          "to": "stanford-productivity-range",
-          "kind": "agrees",
-          "note": "This is the top of Stanford's range."
-        }
-      ],
-      "standing": "proposed"
-    },
-    {
-      "id": "metr-slower",
-      "question": "developer-speed",
-      "release": "metr-2025-07",
-      "quote": "Surprisingly, we find that allowing AI actually increases completion time by 19%—AI tooling slowed developers down.",
-      "page": 1,
-      "about": {
-        "occupation": "15-1252",
-        "place": "us",
-        "population": "16 experienced developers working in projects they knew well"
-      },
-      "direction": "slower",
-      "cites": [
-        "METR's own randomized trial, 246 tasks"
-      ],
-      "relations": [
-        {
-          "to": "stanford-productivity-range",
-          "kind": "contradicts",
-          "note": "A different group: experienced developers in large projects they had worked on for years, not a company's whole staff."
-        }
-      ],
-      "standing": "checked",
-      "check": {
-        "on": "2027-01-01",
-        "textSha256": "0e1ef9923df493791b88d09c0a724ed290ee93bf0261c4146c51a347396a18ce"
-      }
-    },
-    {
-      "id": "metr-later",
-      "question": "developer-speed",
-      "release": "metr-2026-02",
-      "quote": "For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%.",
-      "page": null,
-      "locator": "Results",
-      "about": {
-        "occupation": "15-1252",
-        "place": "us",
-        "population": "developers from the first trial who took part again, with late-2025 tools"
-      },
-      "direction": "uncertain",
-      "cites": [
-        "METR's own follow-up experiment"
-      ],
-      "relations": [
-        {
-          "to": "metr-slower",
-          "kind": "qualifies",
-          "note": "The same researchers, newer tools: the estimate now leans toward faster, and the range still includes no change."
-        }
-      ],
-      "standing": "checked",
-      "check": {
-        "on": "2027-01-01",
-        "textSha256": "a9017331c1e796aa6b768603c608c7606796a8e45f0ded25e8ba1679765ddb5e"
       }
     }
   ]

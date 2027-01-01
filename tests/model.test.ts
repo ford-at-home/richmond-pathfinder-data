@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import {
+  answers,
   observations,
   occupationRecord,
   programs,
@@ -34,12 +35,19 @@ describe("facts", () => {
   it("keys every row by occupation, place and period and points it at a release", () => {
     const keys = new Set<string>();
     for (const o of observations) {
-      expect(o.occupation).toMatch(/^\d{2}-\d{4}$/);
-      expect(o.place).toMatch(/^(us|state:[A-Z]{2}|metro:\d{5})$/);
+      expect(o.subject.code).toMatch(/^\d{2}-\d{4}$/);
+      expect(
+        registry.domains.some((d) => d.id === o.domain),
+        o.domain,
+      ).toBe(true);
+      expect(
+        registry.places.some((p) => p.id === o.place),
+        o.place,
+      ).toBe(true);
       expect(o.period).toMatch(/^\d{4}(-\d{2})?$/);
       expect(typeof o.value).toBe("number");
       provenance(o.release);
-      const key = [o.occupation, o.place, o.period, o.measure, o.release].join("|");
+      const key = [o.subject.code, o.place, o.period, o.measure, o.release].join("|");
       expect(keys.has(key), key).toBe(false);
       keys.add(key);
     }
@@ -79,8 +87,18 @@ describe("claims", () => {
     const ids = new Set(reportClaims.map((c) => c.id));
     expect(ids.size).toBe(reportClaims.length);
     for (const c of reportClaims) {
+      if (c.question != null) {
+        expect(
+          questions.some((q) => q.id === c.question),
+          c.id,
+        ).toBe(true);
+      }
       expect(
-        questions.some((q) => q.id === c.question),
+        registry.domains.some((d) => d.id === c.domain),
+        c.id,
+      ).toBe(true);
+      expect(
+        registry.places.some((p) => p.id === c.about.place),
         c.id,
       ).toBe(true);
       provenance(c.release);
@@ -97,12 +115,13 @@ describe("claims", () => {
       if (c.standing === "checked") expect(c.check?.textSha256, c.id).toMatch(/^[0-9a-f]{64}$/);
       else expect(c.check, c.id).toBeUndefined();
     }
-    expect(reportClaims.filter((c) => c.standing === "checked")).toHaveLength(9);
+    expect(answers.filter((c) => c.standing === "checked")).toHaveLength(9);
+    expect(reportClaims.length).toBeGreaterThan(answers.length);
   });
 
   it("holds a real disagreement on each question", () => {
     for (const q of questions) {
-      const mine = reportClaims.filter((c) => c.question === q.id);
+      const mine = answers.filter((c) => c.question === q.id);
       expect(new Set(mine.map((c) => provenance(c.release).publisher.id)).size).toBeGreaterThan(1);
       expect(
         mine.some((c) => c.relations.some((r) => r.kind === "contradicts")),

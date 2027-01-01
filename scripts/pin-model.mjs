@@ -1,13 +1,13 @@
 /**
- * Copies the data model's published files from a commit of the workforce data
- * store, byte for byte, and records the commit and each file's SHA-256.
+ * Copies the data model's published files from a commit of the regional economic
+ * data store, byte for byte, and records the commit and each file's SHA-256.
  *
  * The store owns the registry, the facts and the claims. This site renders
  * them and adds no number or quotation of its own: change them in the store,
  * then run this.
  *
  * Run: node scripts/pin-model.mjs
- * Override source: DATA_STORE=/path/to/workforce-data
+ * Override source: DATA_STORE=/path/to/regional-economic-data
  * Override commit: DATA_STORE_REF=<sha or branch> (default HEAD)
  */
 import { execFileSync } from "node:child_process";
@@ -17,7 +17,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const clone = process.env.DATA_STORE ?? join(ROOT, "..", "workforce-data");
+const clone = process.env.DATA_STORE ?? join(ROOT, "..", "regional-economic-data");
 const wanted = process.env.DATA_STORE_REF ?? "HEAD";
 const out = join(ROOT, "src", "content", "data", "model");
 const FILES = ["registry.json", "observations.json", "claims.json"];
@@ -40,6 +40,6 @@ for (const name of FILES) {
 }
 writeFileSync(
   join(out, "model.lock.json"),
-  JSON.stringify({ store: "workforce-data", ref, files }, null, 2) + "\n",
+  JSON.stringify({ store: "ford-at-home/regional-economic-data", ref, files }, null, 2) + "\n",
 );
 console.log(`Pinned the data model at ${ref.slice(0, 7)}: ${FILES.join(", ")}`);

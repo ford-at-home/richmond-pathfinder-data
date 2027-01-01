@@ -160,9 +160,29 @@ a program-to-occupation crosswalk or a broader occupation code first.
 ## The store has its own home (2027-01-01)
 
 The registry, the pull and watch scripts, the facts builder, the claims and the
-quote check moved to a separate repository, `workforce-data`, so they outlive
+quote check moved to a separate repository, `regional-economic-data`, so they outlive
 this site. This site copies the store's three published files at a pinned
 commit with `node scripts/pin-model.mjs` and edits none of them. The store's
 `pulls/watch.py` compares each watched publisher file with the hash in the
 registry and lists new dated releases. The store is a local repository until
 Ford decides where it is published.
+
+## Wider than workforce (2027-01-01)
+
+The store is regional economic data, and workforce is one domain of it. It is
+public at `ford-at-home/regional-economic-data`. Rows are keyed by subject,
+place, period and domain, and a report is read whole: every page accounted
+for, every statement recorded, in whatever domain it falls. The first whole
+reading is the Greater Richmond Partnership's annual report for fiscal year
+2024-2025: 8 pages, 68 claims in six domains. The reading rules are in the
+store, `claims/READING.md`. This site shows only the claims that answer a
+question about one of its jobs.
+
+On the December exposure release: the study stays on the March file for now.
+Applied to Richmond's 2025 employment, the December scores put 84 occupations
+at or above 0.25 where March puts 71, holding 148,310 jobs against 143,640
+(25.4% of the total against 24.6%). Two of the thirteen newcomers are in the
+site's four families: Insurance Claims and Policy Processing Clerks (1,530
+jobs) and Loan Officers (1,480). A full re-run could not be done from the
+study's clone as it stands: its first step needs a cached table that is not in
+the repository, and its third needs an output file that is not either.

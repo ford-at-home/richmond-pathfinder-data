@@ -1,7 +1,11 @@
 {
   "observations": [
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "employment",
@@ -10,7 +14,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "pay.mean",
@@ -19,7 +27,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "pay.p10",
@@ -28,7 +40,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "pay.p25",
@@ -37,7 +53,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "pay.median",
@@ -46,7 +66,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "pay.p75",
@@ -55,7 +79,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "pay.p90",
@@ -64,7 +92,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "location-quotient",
@@ -73,7 +105,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2025-05",
       "measure": "employment.relative-standard-error",
@@ -82,7 +118,11 @@
       "release": "oews-2025-05"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2023-05",
       "measure": "employment",
@@ -92,7 +132,11 @@
       "note": "OEWS May 2023 as carried in the study's three-year table."
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2024-05",
       "measure": "employment",
@@ -102,7 +146,11 @@
       "note": "OEWS May 2024 as carried in the study's three-year table."
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "technology",
       "place": "us",
       "period": "2026-03",
       "measure": "ai.observed-exposure",
@@ -111,7 +159,11 @@
       "release": "aei-job-exposure-2026-03"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "technology",
       "place": "us",
       "period": "2026-12",
       "measure": "ai.observed-exposure",
@@ -120,7 +172,11 @@
       "release": "aei-job-exposure-2026-12"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "technology",
       "place": "us",
       "period": "2025",
       "measure": "ai.applicability",
@@ -129,7 +185,11 @@
       "release": "ms-working-with-ai-1.1"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "state:VA",
       "period": "2027-01",
       "measure": "training.programs-naming-job",
@@ -138,7 +198,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "metro:40060",
       "period": "2027-01",
       "measure": "training.programs-naming-job",
@@ -148,7 +212,11 @@
       "note": "Counted by provider ZIP code starting 230, 231, 232, 238."
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "state:VA",
       "period": "2027-01",
       "measure": "training.programs-naming-job.online-only",
@@ -157,7 +225,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "place": "state:VA",
       "period": "2027-01",
       "measure": "training.programs-naming-job.with-earnings",
@@ -168,7 +240,11 @@
   ],
   "programs": [
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "ADV Technical Institute",
       "program": "Information Technology Infrastructure Library - ITILv4",
       "city": "Ashburn",
@@ -184,7 +260,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Danville Community College",
       "program": "PLC Allen Bradley",
       "city": "Danville",
@@ -200,7 +280,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "George Mason University Continuing and Professional Edu",
       "program": "Data Science and Analytics",
       "city": "Fairfax",
@@ -216,7 +300,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "George Mason University Continuing and Professional Edu",
       "program": "Data Wrangling, Visualization, and Reporting",
       "city": "Fairfax",
@@ -232,7 +320,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "JOBMARKET TRAINING.COM LLC",
       "program": "Big Data: Splunk Certified Core User Class",
       "city": "Sterling",
@@ -248,7 +340,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "JobMarket Training.com LLC dba Intellectual Point",
       "program": "AI in the Data Center",
       "city": "Sterling",
@@ -264,7 +360,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "JobMarket Training.com LLC dba Intellectual Point",
       "program": "UiPath Certified Professional Automation Developer Associate Training (formerly UiPath RPA Associate  (UiRPA)",
       "city": "Sterling",
@@ -280,7 +380,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "JobMarket Training.com LLC dba Intellectual Point",
       "program": "UiPath Certified Professional Automation Developer Professional Training",
       "city": "Sterling",
@@ -296,7 +400,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "LINXEVE Academy",
       "program": "SQL DBA",
       "city": "Alexandria",
@@ -312,7 +420,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Mountain Empire Community College",
       "program": "Software Development I Career Studies Certificate",
       "city": "Big Stone Gap",
@@ -328,7 +440,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Mountain Empire Community College",
       "program": "Software Development II Career Studies Certificate",
       "city": "Big Stone Gap",
@@ -344,7 +460,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Northern Virginia Community College",
       "program": "Automation Testing I",
       "city": "Annandale",
@@ -360,7 +480,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Northern Virginia Community College",
       "program": "Automation Testing II",
       "city": "Annandale",
@@ -376,7 +500,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Old Dominion University",
       "program": "Software Development Certificate",
       "city": "Norfolk",
@@ -392,7 +520,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "PeopleNTech Institute of Information Technology, Inc.",
       "program": "Software Testing",
       "city": "Falls Church",
@@ -408,7 +540,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Security University",
       "program": "Advanced Cloud Security and Applied SecDevOps",
       "city": "Herndon",
@@ -424,7 +560,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Southside Virginia Community College",
       "program": "IT Career Studies Certificate for Applications Software Specialist",
       "city": "Keysville",
@@ -440,7 +580,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Three T Institute",
       "program": "SAFE Agile Scrum",
       "city": "Herndon",
@@ -456,7 +600,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Virginia Career Solutions",
       "program": "Cisco CCNA",
       "city": "Mclean",
@@ -472,7 +620,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Virginia Career Solutions",
       "program": "CompTIA Linux+",
       "city": "Mclean",
@@ -488,7 +640,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Virginia Highlands Community College",
       "program": "Software Applications Specialist (CSC)",
       "city": "Abingdon",
@@ -504,7 +660,11 @@
       "release": "etp-2027-01"
     },
     {
-      "occupation": "15-1252",
+      "subject": {
+        "type": "occupation",
+        "code": "15-1252"
+      },
+      "domain": "workforce",
       "provider": "Virginia Western Community College",
       "program": "IT: Web Programmer CSC",
       "city": "Roanoke",
