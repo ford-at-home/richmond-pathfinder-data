@@ -114,12 +114,11 @@ pins it to the page.
 The model is built for one job, Software Developers, to find out whether it
 holds before it is widened.
 
-- **Registry and facts:** `scripts/model/build_facts.py` reads the publishers'
-  files and writes `src/content/data/model/registry.json` and
-  `observations.json`. 18 facts and 22 Virginia training programs, each
+- **Registry and facts:** the store's `facts/build.py` reads the publishers'
+  files and writes the registry and the facts. 18 facts and 22 Virginia training programs, each
   pointing at a release with the file's hash.
-- **Claims:** `src/content/data/model/claims.json` holds ten quoted conclusions
-  on two questions. `scripts/model/check-quotes.mjs` found nine word for word in
+- **Claims:** `claims/claims.json` in the store holds ten quoted conclusions
+  on two questions. The store's `claims/check.py` found nine word for word in
   the report texts, on the stated pages. The tenth (Cui and co-authors) is left
   "proposed" because the journal refused automated reading; it is in the data
   and not on the page.
@@ -130,14 +129,17 @@ holds before it is widened.
 
 What the proof turned up:
 
-1. **A publisher revised its file in place.** Anthropic replaced
-   `job_exposure.csv` on 16 December 2026 ("Update observed exposure with
-   improved O\*NET task matching"). 91 of 756 occupations changed, 90 of them
-   upward. Software Developers went from 0.288 to 0.6894. Fifteen occupations
-   now cross the study's 0.25 line that did not in the March file; none of the
-   39 starting jobs falls below it. The study is built on the March file. The
-   registry keeps both as separate releases, which is the case the release
-   layer exists for.
+1. **A publisher put out a new release and nothing on our side noticed.**
+   Anthropic published a second `job_exposure.csv` on 16 December 2026
+   ("Update observed exposure with improved O\*NET task matching"), in a
+   folder dated 2026_12 beside the March one. 91 of 756 occupations differ, 90
+   of them upward. Software Developers went from 0.288 to 0.6894. Fifteen
+   occupations cross the study's 0.25 line in the December file that did not
+   in March; none of the 39 starting jobs falls below it. The study is built
+   on the March file, which is still published unchanged. The registry keeps
+   both as separate releases. (An earlier version of this note said the file
+   had been revised in place. That was wrong: an old download address had
+   stopped working, and the March file had moved, not changed.)
 2. **One report can disagree with itself.** Stanford's summary dates the fall
    in young developers' employment "from 2024"; its chapter dates the same
    fall "from its 2022 peak". Both are stored, linked as "qualifies".
@@ -154,3 +156,13 @@ What the proof turned up:
 
 Not in the proof: college completions, Census microdata and O\*NET, which need
 a program-to-occupation crosswalk or a broader occupation code first.
+
+## The store has its own home (2027-01-01)
+
+The registry, the pull and watch scripts, the facts builder, the claims and the
+quote check moved to a separate repository, `workforce-data`, so they outlive
+this site. This site copies the store's three published files at a pinned
+commit with `node scripts/pin-model.mjs` and edits none of them. The store's
+`pulls/watch.py` compares each watched publisher file with the hash in the
+registry and lists new dated releases. The store is a local repository until
+Ford decides where it is published.

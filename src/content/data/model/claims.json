@@ -22,13 +22,15 @@
         "population": "developers ages 22 to 25"
       },
       "direction": "falling",
-      "cites": ["Brynjolfsson et al., 2025, on ADP payroll records"],
+      "cites": [
+        "Brynjolfsson et al., 2025, on ADP payroll records"
+      ],
       "relations": [],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "c568946c326ce276fd445ca83e451348fc0cd0861ad7f3902bb681df7ce5a356"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "stanford-young-developers-2022",
@@ -42,7 +44,9 @@
         "population": "developers ages 22 to 25"
       },
       "direction": "falling",
-      "cites": ["Brynjolfsson et al., 2025, on ADP payroll records"],
+      "cites": [
+        "Brynjolfsson et al., 2025, on ADP payroll records"
+      ],
       "relations": [
         {
           "to": "stanford-young-developers-2024",
@@ -50,11 +54,11 @@
           "note": "Same report, same fall, two starting points. The summary counts it from 2024 and the chapter counts it from the 2022 peak."
         }
       ],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "c568946c326ce276fd445ca83e451348fc0cd0861ad7f3902bb681df7ce5a356"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "pwc-exposure-headcount",
@@ -67,7 +71,9 @@
         "population": "companies, grouped by how exposed their jobs are to AI"
       },
       "direction": "rising",
-      "cites": ["PwC's own analysis of over one billion online job advertisements"],
+      "cites": [
+        "PwC's own analysis of over one billion online job advertisements"
+      ],
       "relations": [
         {
           "to": "stanford-young-developers-2024",
@@ -75,11 +81,11 @@
           "note": "It points the other way, but it counts something else: headcount at whole companies, all ages and all jobs, where Stanford counts developers aged 22 to 25."
         }
       ],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "pwc-developers-democratised",
@@ -93,7 +99,9 @@
         "population": "jobs, grouped by what AI does to the expertise they ask for"
       },
       "direction": "mixed",
-      "cites": ["PwC's own classification of jobs"],
+      "cites": [
+        "PwC's own classification of jobs"
+      ],
       "relations": [
         {
           "to": "pwc-exposure-headcount",
@@ -101,11 +109,11 @@
           "note": "The same report puts software developers in its slower-growing group."
         }
       ],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "pwc-two-tracks",
@@ -118,7 +126,9 @@
         "population": "jobs, grouped by what AI does to the expertise they ask for"
       },
       "direction": "mixed",
-      "cites": ["PwC's own analysis of over one billion online job advertisements"],
+      "cites": [
+        "PwC's own analysis of over one billion online job advertisements"
+      ],
       "relations": [
         {
           "to": "pwc-developers-democratised",
@@ -126,11 +136,11 @@
           "note": "This is what being in that group means for growth and pay."
         }
       ],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "21df6fa2152dc53c89c341944d76904460d7a1ae98a9c008020ff7dcf81357e1"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "study-exposure-no-prediction",
@@ -144,7 +154,10 @@
         "population": "all occupations in the Richmond area, 2023 to 2025"
       },
       "direction": "no relationship",
-      "cites": ["oews", "aei-job-exposure-2026-03"],
+      "cites": [
+        "oews",
+        "aei-job-exposure-2026-03"
+      ],
       "relations": [
         {
           "to": "pwc-exposure-headcount",
@@ -157,11 +170,11 @@
           "note": "The Richmond counts cover every age together, so a fall among the youngest alone would not show."
         }
       ],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "0e56c6e062d65e5f528310f20c83e05450a35f43d3d176fb6971ce1ce88e1372"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "stanford-productivity-range",
@@ -175,13 +188,15 @@
         "population": "customer support agents and software developers"
       },
       "direction": "faster",
-      "cites": ["Several outside studies, summarized"],
+      "cites": [
+        "Several outside studies, summarized"
+      ],
       "relations": [],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "c568946c326ce276fd445ca83e451348fc0cd0861ad7f3902bb681df7ce5a356"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "cui-three-experiments",
@@ -196,7 +211,9 @@
         "population": "4,867 developers at three companies"
       },
       "direction": "faster",
-      "cites": ["The authors' own three field experiments"],
+      "cites": [
+        "The authors' own three field experiments"
+      ],
       "relations": [
         {
           "to": "stanford-productivity-range",
@@ -218,7 +235,9 @@
         "population": "16 experienced developers working in projects they knew well"
       },
       "direction": "slower",
-      "cites": ["METR's own randomized trial, 246 tasks"],
+      "cites": [
+        "METR's own randomized trial, 246 tasks"
+      ],
       "relations": [
         {
           "to": "stanford-productivity-range",
@@ -226,11 +245,11 @@
           "note": "A different group: experienced developers in large projects they had worked on for years, not a company's whole staff."
         }
       ],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "0e1ef9923df493791b88d09c0a724ed290ee93bf0261c4146c51a347396a18ce"
-      },
-      "standing": "checked"
+      }
     },
     {
       "id": "metr-later",
@@ -245,7 +264,9 @@
         "population": "developers from the first trial who took part again, with late-2025 tools"
       },
       "direction": "uncertain",
-      "cites": ["METR's own follow-up experiment"],
+      "cites": [
+        "METR's own follow-up experiment"
+      ],
       "relations": [
         {
           "to": "metr-slower",
@@ -253,11 +274,11 @@
           "note": "The same researchers, newer tools: the estimate now leans toward faster, and the range still includes no change."
         }
       ],
+      "standing": "checked",
       "check": {
         "on": "2027-01-01",
         "textSha256": "a9017331c1e796aa6b768603c608c7606796a8e45f0ded25e8ba1679765ddb5e"
-      },
-      "standing": "checked"
+      }
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "store": "workforce-data",
+  "ref": "229132d7eb2002ec98b38ac7461e350ba08a2b64",
+  "files": {
+    "registry.json": "ee131142ba220840b265d00ceaa2124c38dcfee36a4c12abd8ed50b381f1876e",
+    "observations.json": "6e30f4b43ec38ed94c3285571012ba11be10056d014ffeed8518a0b3a47255ad",
+    "claims.json": "2dbbe8f9f4dc6fdecba51dd36f693c86efe4ecbcaea9bda811497140f29ae9d1"
+  }
+}

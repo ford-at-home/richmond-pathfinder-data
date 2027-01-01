@@ -69,7 +69,7 @@
       "name": "Anthropic Economic Index, observed exposure by occupation",
       "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
       "license": "CC BY (data)",
-      "cadence": "irregular; the file is revised in place"
+      "cadence": "irregular; each release is a dated folder"
     },
     {
       "id": "ms-working-with-ai",
@@ -143,16 +143,16 @@
       "label": "File created 5 March 2026",
       "published": "2026-03-05",
       "retrieved": "2026-07",
-      "note": "The copy the study is built on.",
+      "note": "The copy the study is built on. Still published, in the folder 2026_03.",
       "sha256": "4f0a3adf5feeb2ec5f5d02ab18cc5e851a2a4b8470bde84c0c9335017be12d68"
     },
     {
       "id": "aei-job-exposure-2026-12",
       "source": "aei-job-exposure",
-      "label": "File revised 16 December 2026",
+      "label": "Release of December 2026",
       "published": "2026-12-16",
       "retrieved": "2027-01-01",
-      "note": "Publisher's commit note: “Update observed exposure with improved O*NET task matching”. Same file name, new values.",
+      "note": "Publisher’s commit note: “Update observed exposure with improved O*NET task matching”. Published beside the March file, in the folder 2026_12; the March file was not replaced.",
       "sha256": "f389916ccd58cafb20fe2dc4baf40c12f4f666899c0619788f59b4c0f2b9811b"
     },
     {
@@ -177,7 +177,8 @@
       "label": "2026 report",
       "period": "2026",
       "retrieved": "2027-01-01",
-      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
+      "sha256": "1a74c3d9eb4b76002132aadef827b61b4d3fd678cdf07145f66021139d6c367c"
     },
     {
       "id": "ai-jobs-barometer-2026",

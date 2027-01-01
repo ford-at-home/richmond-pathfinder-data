@@ -55,7 +55,7 @@ describe("facts", () => {
     expect(at("pay.median", "2025-05")).toBeLessThan(at("pay.p90", "2025-05"));
   });
 
-  it("keeps both releases of the exposure file, because the publisher revised it in place", () => {
+  it("keeps both releases of the exposure file, because the two give different scores", () => {
     const scores = observations.filter((o) => o.measure === "ai.observed-exposure");
     expect(scores.map((o) => o.release).sort()).toEqual([
       "aei-job-exposure-2026-03",
@@ -134,5 +134,22 @@ describe("one occupation, served whole", () => {
     expect(shown).toHaveLength(9);
     expect(shown.some((c) => c.id === "cui-three-experiments")).toBe(false);
     expect(cardFor(occupationBySoc("43-4051")!).published).toBeNull();
+  });
+});
+
+describe("the pin", () => {
+  it("holds the store's files byte for byte", async () => {
+    const { createHash } = await import("node:crypto");
+    const { readFileSync } = await import("node:fs");
+    const dir = new URL("../src/content/data/model/", import.meta.url);
+    const lock = JSON.parse(readFileSync(new URL("model.lock.json", dir), "utf8")) as {
+      ref: string;
+      files: Record<string, string>;
+    };
+    expect(lock.ref).toMatch(/^[0-9a-f]{40}$/);
+    for (const [name, sha] of Object.entries(lock.files)) {
+      const bytes = readFileSync(new URL(name, dir));
+      expect(createHash("sha256").update(bytes).digest("hex"), name).toBe(sha);
+    }
   });
 });

@@ -145,7 +145,7 @@
       "value": 0,
       "unit": "programs",
       "release": "etp-2027-01",
-      "note": "Counted by provider ZIP code starting 230, 231, 232 or 238."
+      "note": "Counted by provider ZIP code starting 230, 231, 232, 238."
     },
     {
       "occupation": "15-1252",
@@ -168,6 +168,7 @@
   ],
   "programs": [
     {
+      "occupation": "15-1252",
       "provider": "ADV Technical Institute",
       "program": "Information Technology Infrastructure Library - ITILv4",
       "city": "Ashburn",
@@ -183,6 +184,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Danville Community College",
       "program": "PLC Allen Bradley",
       "city": "Danville",
@@ -198,6 +200,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "George Mason University Continuing and Professional Edu",
       "program": "Data Science and Analytics",
       "city": "Fairfax",
@@ -213,6 +216,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "George Mason University Continuing and Professional Edu",
       "program": "Data Wrangling, Visualization, and Reporting",
       "city": "Fairfax",
@@ -228,6 +232,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "JOBMARKET TRAINING.COM LLC",
       "program": "Big Data: Splunk Certified Core User Class",
       "city": "Sterling",
@@ -243,6 +248,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "JobMarket Training.com LLC dba Intellectual Point",
       "program": "AI in the Data Center",
       "city": "Sterling",
@@ -258,6 +264,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "JobMarket Training.com LLC dba Intellectual Point",
       "program": "UiPath Certified Professional Automation Developer Associate Training (formerly UiPath RPA Associate  (UiRPA)",
       "city": "Sterling",
@@ -273,6 +280,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "JobMarket Training.com LLC dba Intellectual Point",
       "program": "UiPath Certified Professional Automation Developer Professional Training",
       "city": "Sterling",
@@ -288,6 +296,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "LINXEVE Academy",
       "program": "SQL DBA",
       "city": "Alexandria",
@@ -303,6 +312,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Mountain Empire Community College",
       "program": "Software Development I Career Studies Certificate",
       "city": "Big Stone Gap",
@@ -318,6 +328,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Mountain Empire Community College",
       "program": "Software Development II Career Studies Certificate",
       "city": "Big Stone Gap",
@@ -333,6 +344,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Northern Virginia Community College",
       "program": "Automation Testing I",
       "city": "Annandale",
@@ -348,6 +360,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Northern Virginia Community College",
       "program": "Automation Testing II",
       "city": "Annandale",
@@ -363,6 +376,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Old Dominion University",
       "program": "Software Development Certificate",
       "city": "Norfolk",
@@ -378,6 +392,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "PeopleNTech Institute of Information Technology, Inc.",
       "program": "Software Testing",
       "city": "Falls Church",
@@ -393,6 +408,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Security University",
       "program": "Advanced Cloud Security and Applied SecDevOps",
       "city": "Herndon",
@@ -408,6 +424,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Southside Virginia Community College",
       "program": "IT Career Studies Certificate for Applications Software Specialist",
       "city": "Keysville",
@@ -423,6 +440,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Three T Institute",
       "program": "SAFE Agile Scrum",
       "city": "Herndon",
@@ -438,6 +456,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Virginia Career Solutions",
       "program": "Cisco CCNA",
       "city": "Mclean",
@@ -453,6 +472,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Virginia Career Solutions",
       "program": "CompTIA Linux+",
       "city": "Mclean",
@@ -468,6 +488,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Virginia Highlands Community College",
       "program": "Software Applications Specialist (CSC)",
       "city": "Abingdon",
@@ -483,6 +504,7 @@
       "release": "etp-2027-01"
     },
     {
+      "occupation": "15-1252",
       "provider": "Virginia Western Community College",
       "program": "IT: Web Programmer CSC",
       "city": "Roanoke",

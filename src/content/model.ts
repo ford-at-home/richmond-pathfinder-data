@@ -12,9 +12,10 @@ import { occupations } from "@/content/occupations";
  * Claims: a report's conclusion in its own words, with the page, the shared
  * question it answers and how it relates to the other answers.
  *
- * The facts are written by scripts/model/build_facts.py from the publishers'
- * files and the claims are checked by scripts/model/check-quotes.mjs. Nothing
- * in this module computes a figure. docs/data-model-portrait.md is the design.
+ * All three are owned by the workforce data store, a separate repository, and
+ * copied here byte for byte by scripts/pin-model.mjs (see model.lock.json).
+ * Nothing in this module computes a figure, and nothing here is edited by
+ * hand. docs/data-model-portrait.md is the design.
  */
 export type Publisher = { id: string; name: string; kind: string };
 export type Source = {
@@ -47,6 +48,7 @@ export type Observation = {
   note?: string;
 };
 export type Program = {
+  occupation: string;
   provider: string;
   program: string;
   city: string;
@@ -130,7 +132,9 @@ export function occupationRecord(soc: string) {
   return {
     occupation: { soc, title },
     observations: mine.map((o) => ({ ...o, cite: cite(o.release) })),
-    programs: programs.map((p) => ({ ...p, cite: cite(p.release) })),
+    programs: programs
+      .filter((p) => p.occupation === soc)
+      .map((p) => ({ ...p, cite: cite(p.release) })),
     questions: asked.map((q) => ({
       ...q,
       claims: reportClaims

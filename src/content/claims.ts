@@ -485,7 +485,7 @@ export const CLAIMS = {
   "model.quoted": {
     label: "REPORTED",
     basis:
-      "Quoted from the named report. scripts/model/check-quotes.mjs found the sentence word for word in a copy of the report's text, on the stated page, and recorded the text's hash in src/content/data/model/claims.json. The sentence is the publisher's conclusion, not this site's",
+      "Quoted from the named report. The data store's quote check found the sentence word for word in a copy of the report's text, on the stated page, and recorded the text's hash beside the claim. The sentence is the publisher's conclusion, not this site's",
     retrieved: "2027-01-01",
     priceStatus: "no price",
     reviewMonths: 12,
