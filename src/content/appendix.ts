@@ -112,6 +112,14 @@ export function rowsForCard(card: Card): AppendixRow[] {
     ...rows(`${soc} / scarcity / stricter`, card.scarcity?.stricter),
     ...rows(`${soc} / scarcity / change`, card.scarcity?.change),
     ...rows(`${soc} / scarcity / family`, card.scarcity?.family),
+    ...rows(`${soc} / published / intro`, card.published?.intro),
+    ...rows(`${soc} / published / pay-range`, card.published?.payRange),
+    ...(card.published?.questions ?? []).flatMap((q) =>
+      q.claims.flatMap((c) => [
+        ...rows(`${soc} / published-${c.id} / quote`, c.quote),
+        ...rows(`${soc} / published-${c.id} / note`, c.notes),
+      ]),
+    ),
     ...rows(`${soc} / routes / intro`, card.routesIntro),
     ...rows(`${soc} / routes / none`, card.noRoutes),
     ...card.routes.flatMap((r, i) => routeRows(soc, r, i)),

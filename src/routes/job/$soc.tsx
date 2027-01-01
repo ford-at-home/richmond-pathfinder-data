@@ -182,6 +182,7 @@ function JobPage() {
             { id: "next-jobs", label: "Similar jobs" },
             ...(card.build.length > 0 ? [{ id: "build", label: "Building the skills" }] : []),
             { id: "staying", label: "Staying in this job" },
+            ...(card.published ? [{ id: "published", label: "What reports say" }] : []),
             { id: "free-help", label: "Free help" },
           ]}
         />
@@ -316,6 +317,54 @@ function JobPage() {
       ) : null}
 
       <Staying stay={card.stay} />
+
+      {card.published ? (
+        <PageSection labelledBy="published">
+          <h2 id="published" className="font-display text-lg font-semibold text-foreground">
+            What published reports say about this job
+          </h2>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground">
+            {card.published.intro.text}
+          </p>
+          {card.published.questions.map((q) => (
+            <div key={q.id} className="mt-8 max-w-2xl">
+              <h3 className="text-sm font-semibold text-foreground">{q.text}</h3>
+              <ul className="mt-3 space-y-5">
+                {q.claims.map((c) => (
+                  <li key={c.id} className="border-l border-foreground pl-4">
+                    <p className="label-sm">{c.publisher}</p>
+                    <blockquote className="mt-1 text-sm leading-relaxed text-foreground">
+                      “{c.quote.text}”
+                    </blockquote>
+                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                      Counts: {c.who}.{" "}
+                      <a href={c.url} className="editorial-link" rel="noreferrer">
+                        {c.report}
+                        {c.where ? `, ${c.where}` : ""}
+                      </a>
+                    </p>
+                    {c.notes.map((n) => (
+                      <p key={n.text} className="mt-2 text-sm leading-relaxed text-foreground">
+                        {n.text}
+                      </p>
+                    ))}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+          {card.published.payRange ? (
+            <p className="mt-8 max-w-2xl text-sm leading-relaxed text-foreground">
+              {card.published.payRange.text}
+            </p>
+          ) : null}
+          <p className="mt-5 text-sm">
+            <a href={`/api/occupations/${card.soc}`} className="editorial-link">
+              This job as data, with every source
+            </a>
+          </p>
+        </PageSection>
+      ) : null}
 
       <PageSection labelledBy="free-help">
         <h2 id="free-help" className="font-display text-lg font-semibold text-foreground">

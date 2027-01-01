@@ -16,11 +16,11 @@ numbers it cites and across to other conclusions on the same question.
 
 ## The spine
 
-| Key | Standard | Example | Where it gets hard |
-|---|---|---|---|
-| Occupation | 2018 federal occupation code, six digits | `43-6014` | Census groups some jobs into broader codes: 30 of the 39 starting jobs match exactly. The training provider file writes codes two ways |
-| Place | Federal area codes: metro, county, sub-county survey area | `40060` | Workforce regions and planning districts are groups of counties and need a lookup |
-| Period | The date the data describes, stored apart from the date it was released | `2025-05` | May 2025 wages were released in May 2026 |
+| Key        | Standard                                                                | Example   | Where it gets hard                                                                                                                     |
+| ---------- | ----------------------------------------------------------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Occupation | 2018 federal occupation code, six digits                                | `43-6014` | Census groups some jobs into broader codes: 30 of the 39 starting jobs match exactly. The training provider file writes codes two ways |
+| Place      | Federal area codes: metro, county, sub-county survey area               | `40060`   | Workforce regions and planning districts are groups of counties and need a lookup                                                      |
+| Period     | The date the data describes, stored apart from the date it was released | `2025-05` | May 2025 wages were released in May 2026                                                                                               |
 
 ## Layer 1: registry
 
@@ -35,10 +35,10 @@ overwritten, so an old answer can be reproduced.
 
 `observation`: occupation, place, period, measure, value, release.
 
-| occupation | place | period | measure | value | release |
-|---|---|---|---|---|---|
-| 15-1252 | 40060 | 2025-05 | employment | 7,680 | oews-2025 |
-| 15-1252 | 40060 | 2025-05 | mean_pay | 139,340 | oews-2025 |
+| occupation | place | period  | measure    | value   | release   |
+| ---------- | ----- | ------- | ---------- | ------- | --------- |
+| 15-1252    | 40060 | 2025-05 | employment | 7,680   | oews-2025 |
+| 15-1252    | 40060 | 2025-05 | mean_pay   | 139,340 | oews-2025 |
 
 A `measure` is defined once: name, unit, and whose definition it follows. Two AI
 scores from two publishers are two measures and are never averaged into one.
@@ -48,15 +48,15 @@ occupations) and `occupation_link` (related on paper; tested in the December stu
 
 ## Layer 3: claims
 
-| Field | What it holds |
-|---|---|
-| Quote and page | The publisher's exact words and where they appear |
-| Question | The shared question it answers, written once and reused across publishers |
-| About | The occupations, places and periods it covers, using the spine |
-| Direction | Up, down, no change or mixed, for the measure the question asks about |
-| Cites | The releases it rests on, where the report names them |
-| Relation | Agrees with, contradicts or qualifies another claim on the same question |
-| Standing | Proposed by a model, or checked by a person against the page |
+| Field          | What it holds                                                             |
+| -------------- | ------------------------------------------------------------------------- |
+| Quote and page | The publisher's exact words and where they appear                         |
+| Question       | The shared question it answers, written once and reused across publishers |
+| About          | The occupations, places and periods it covers, using the spine            |
+| Direction      | Up, down, no change or mixed, for the measure the question asks about     |
+| Cites          | The releases it rests on, where the report names them                     |
+| Relation       | Agrees with, contradicts or qualifies another claim on the same question  |
+| Standing       | Proposed by a model, or checked by a person against the page              |
 
 ### One question, three publishers
 
@@ -93,14 +93,14 @@ pins it to the page.
 
 ## What the API would answer
 
-| Request | Returns |
-|---|---|
-| `/occupations/15-1252` | The job and its latest facts, each with its release |
-| `/observations?occupation=&place=&measure=` | Rows from the facts table |
-| `/sources` | The registry: publishers, releases, terms, last checked |
-| `/questions` | The shared questions, with a count of claims by direction |
-| `/questions/{id}/claims` | Every claim on a question, grouped by direction |
-| `/claims?occupation=15-1252` | Everything any report has concluded about one job |
+| Request                                     | Returns                                                   |
+| ------------------------------------------- | --------------------------------------------------------- |
+| `/occupations/15-1252`                      | The job and its latest facts, each with its release       |
+| `/observations?occupation=&place=&measure=` | Rows from the facts table                                 |
+| `/sources`                                  | The registry: publishers, releases, terms, last checked   |
+| `/questions`                                | The shared questions, with a count of claims by direction |
+| `/questions/{id}/claims`                    | Every claim on a question, grouped by direction           |
+| `/claims?occupation=15-1252`                | Everything any report has concluded about one job         |
 
 ## Open decisions
 
@@ -108,3 +108,49 @@ pins it to the page.
 - Whether a claim no person has checked is ever shown, and how it is marked.
 - Each annual report's terms for quoting and for reusing its figures.
 - Where this lives: beside the analysis, or in a repository of its own.
+
+## The one-job proof (built 2027-01-01)
+
+The model is built for one job, Software Developers, to find out whether it
+holds before it is widened.
+
+- **Registry and facts:** `scripts/model/build_facts.py` reads the publishers'
+  files and writes `src/content/data/model/registry.json` and
+  `observations.json`. 18 facts and 22 Virginia training programs, each
+  pointing at a release with the file's hash.
+- **Claims:** `src/content/data/model/claims.json` holds ten quoted conclusions
+  on two questions. `scripts/model/check-quotes.mjs` found nine word for word in
+  the report texts, on the stated pages. The tenth (Cui and co-authors) is left
+  "proposed" because the journal refused automated reading; it is in the data
+  and not on the page.
+- **One address:** `/api/occupations/15-1252` returns all of it, with the
+  source written on every row. Any other code answers 404.
+- **On the site:** the job page carries "What published reports say about this
+  job", built from the checked claims only.
+
+What the proof turned up:
+
+1. **A publisher revised its file in place.** Anthropic replaced
+   `job_exposure.csv` on 16 December 2026 ("Update observed exposure with
+   improved O\*NET task matching"). 91 of 756 occupations changed, 90 of them
+   upward. Software Developers went from 0.288 to 0.6894. Fifteen occupations
+   now cross the study's 0.25 line that did not in the March file; none of the
+   39 starting jobs falls below it. The study is built on the March file. The
+   registry keeps both as separate releases, which is the case the release
+   layer exists for.
+2. **One report can disagree with itself.** Stanford's summary dates the fall
+   in young developers' employment "from 2024"; its chapter dates the same
+   fall "from its 2022 peak". Both are stored, linked as "qualifies".
+3. **A contradiction is usually a difference in who was counted.** PwC's
+   "headcount growth, not decrease" counts whole companies; Stanford counts
+   developers aged 22 to 25. Every relation carries a sentence saying so.
+4. **No program in the federal training file that names this job is in the
+   Richmond area** (by provider ZIP code). Six of the 22 are online only, and
+   one reports earnings.
+5. **The PwC report could not be downloaded directly** (its site refuses
+   automated requests). Its text was read through a fetch service, with page
+   numbers taken from the running header. The other texts are direct
+   downloads.
+
+Not in the proof: college completions, Census microdata and O\*NET, which need
+a program-to-occupation crosswalk or a broader occupation code first.

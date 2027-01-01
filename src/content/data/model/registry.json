@@ -1,0 +1,216 @@
+{
+  "publishers": [
+    {
+      "id": "bls",
+      "name": "U.S. Bureau of Labor Statistics",
+      "kind": "federal statistical agency"
+    },
+    {
+      "id": "dol-eta",
+      "name": "U.S. Department of Labor, Employment and Training Administration",
+      "kind": "federal agency"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "kind": "AI company"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Research",
+      "kind": "corporate research lab"
+    },
+    {
+      "id": "hack4rva",
+      "name": "Richmond AI impact analysis (Hack for RVA)",
+      "kind": "civic volunteer study"
+    },
+    {
+      "id": "stanford-hai",
+      "name": "Stanford Institute for Human-Centered AI",
+      "kind": "university institute"
+    },
+    {
+      "id": "pwc",
+      "name": "PwC",
+      "kind": "professional services firm"
+    },
+    {
+      "id": "metr",
+      "name": "METR (Model Evaluation and Threat Research)",
+      "kind": "nonprofit research organization"
+    },
+    {
+      "id": "mgmt-science",
+      "name": "Management Science (INFORMS)",
+      "kind": "peer-reviewed journal"
+    }
+  ],
+  "sources": [
+    {
+      "id": "oews",
+      "publisher": "bls",
+      "name": "Occupational Employment and Wage Statistics, metropolitan file",
+      "url": "https://www.bls.gov/oes/tables.htm",
+      "license": "U.S. government work, public domain",
+      "cadence": "yearly"
+    },
+    {
+      "id": "etp",
+      "publisher": "dol-eta",
+      "name": "Eligible Training Provider results",
+      "url": "https://www.trainingproviderresults.gov/",
+      "license": "U.S. government work, public domain",
+      "cadence": "yearly"
+    },
+    {
+      "id": "aei-job-exposure",
+      "publisher": "anthropic",
+      "name": "Anthropic Economic Index, observed exposure by occupation",
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "license": "CC BY (data)",
+      "cadence": "irregular; the file is revised in place"
+    },
+    {
+      "id": "ms-working-with-ai",
+      "publisher": "microsoft",
+      "name": "Working with AI, AI applicability scores",
+      "url": "https://github.com/microsoft/working-with-ai",
+      "license": "CC BY 4.0",
+      "cadence": "irregular"
+    },
+    {
+      "id": "study",
+      "publisher": "hack4rva",
+      "name": "AI exposure and employment change in the Richmond region",
+      "url": "https://github.com/hack4rva/richmond-ai-impact-analysis",
+      "license": "see repository",
+      "cadence": "irregular"
+    },
+    {
+      "id": "ai-index",
+      "publisher": "stanford-hai",
+      "name": "AI Index Report",
+      "url": "https://hai.stanford.edu/ai-index",
+      "license": "CC BY-ND 4.0, as the report states",
+      "cadence": "yearly"
+    },
+    {
+      "id": "ai-jobs-barometer",
+      "publisher": "pwc",
+      "name": "Global AI Jobs Barometer",
+      "url": "https://www.pwc.com/gx/en/services/ai/ai-jobs-barometer.html",
+      "license": "all rights reserved; short quotation only",
+      "cadence": "yearly"
+    },
+    {
+      "id": "metr-uplift",
+      "publisher": "metr",
+      "name": "Developer productivity studies",
+      "url": "https://metr.org/",
+      "license": "see each paper",
+      "cadence": "irregular"
+    },
+    {
+      "id": "cui-field-experiments",
+      "publisher": "mgmt-science",
+      "name": "Cui, Demirer, Jaffe, Musolff, Peng and Salz: three field experiments with software developers",
+      "url": "https://pubsonline.informs.org/doi/full/10.1287/mnsc.2025.00535",
+      "license": "all rights reserved; short quotation only",
+      "cadence": "one paper"
+    }
+  ],
+  "releases": [
+    {
+      "id": "oews-2025-05",
+      "source": "oews",
+      "label": "May 2025",
+      "period": "2025-05",
+      "retrieved": "2026-07",
+      "note": "The copy the study holds.",
+      "sha256": "faf00eee127763c8c082d8fb862717ef2ad3a75f16f8975dc1e70935f27bcbb0"
+    },
+    {
+      "id": "etp-2027-01",
+      "source": "etp",
+      "label": "Program file as downloaded 1 January 2027",
+      "retrieved": "2027-01-01",
+      "sha256": "6fccbedc99d4f98e86d8fa1df005adf55489704ae617067211c9e48d3ab1df77"
+    },
+    {
+      "id": "aei-job-exposure-2026-03",
+      "source": "aei-job-exposure",
+      "label": "File created 5 March 2026",
+      "published": "2026-03-05",
+      "retrieved": "2026-07",
+      "note": "The copy the study is built on.",
+      "sha256": "4f0a3adf5feeb2ec5f5d02ab18cc5e851a2a4b8470bde84c0c9335017be12d68"
+    },
+    {
+      "id": "aei-job-exposure-2026-12",
+      "source": "aei-job-exposure",
+      "label": "File revised 16 December 2026",
+      "published": "2026-12-16",
+      "retrieved": "2027-01-01",
+      "note": "Publisher's commit note: “Update observed exposure with improved O*NET task matching”. Same file name, new values.",
+      "sha256": "f389916ccd58cafb20fe2dc4baf40c12f4f666899c0619788f59b4c0f2b9811b"
+    },
+    {
+      "id": "ms-working-with-ai-1.1",
+      "source": "ms-working-with-ai",
+      "label": "Version 1.1",
+      "retrieved": "2027-01-01",
+      "sha256": "204c7e6a5ec704156212f88a6282dba7508c8b90e5df7c0d590088b2b44aa7d2"
+    },
+    {
+      "id": "study-2026-07",
+      "source": "study",
+      "label": "Analysis pinned July 2026",
+      "published": "2026-07",
+      "retrieved": "2026-07-31",
+      "url": "https://workforcerichmond.org/research/ai-exposure-and-employment-change",
+      "sha256": "16df84994d7be898eadc3db8b2f702af9e868a7e9d6748696130aeea98bdae90"
+    },
+    {
+      "id": "ai-index-2026",
+      "source": "ai-index",
+      "label": "2026 report",
+      "period": "2026",
+      "retrieved": "2027-01-01",
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
+    },
+    {
+      "id": "ai-jobs-barometer-2026",
+      "source": "ai-jobs-barometer",
+      "label": "2026 report",
+      "period": "2026",
+      "published": "2026-06",
+      "retrieved": "2027-01-01",
+      "url": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/2026-global-ai-jobs-barometer-full-report.pdf"
+    },
+    {
+      "id": "metr-2025-07",
+      "source": "metr-uplift",
+      "label": "arXiv 2507.09089, July 2025",
+      "published": "2025-07",
+      "retrieved": "2027-01-01",
+      "url": "https://arxiv.org/abs/2507.09089"
+    },
+    {
+      "id": "metr-2026-02",
+      "source": "metr-uplift",
+      "label": "Update of 24 February 2026",
+      "published": "2026-02-24",
+      "retrieved": "2027-01-01",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+    },
+    {
+      "id": "cui-2026",
+      "source": "cui-field-experiments",
+      "label": "Management Science, 2026",
+      "published": "2026",
+      "retrieved": "2027-01-01",
+      "url": "https://pubsonline.informs.org/doi/full/10.1287/mnsc.2025.00535"
+    }
+  ]
+}

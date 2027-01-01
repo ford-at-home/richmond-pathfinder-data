@@ -7,6 +7,7 @@ import {
 } from "@/content/bridge";
 import type { Claimed } from "@/content/claims";
 import { inRoleFor, type InRole } from "@/content/inRole";
+import { publishedFor, type Published } from "@/content/screen/published";
 import { scarcityFor, type Scarcity } from "@/content/screen/scarcity";
 import {
   pairNote,
@@ -51,6 +52,7 @@ export type Card = {
   tested: TestedMoves | null;
   /** Why few related jobs, or none, pass the study's first screen. Absent where it did not look. */
   scarcity: Scarcity | null;
+  published: Published | null;
   /** Present when at least one route exists. */
   routesIntro: Claimed | null;
   routes: RouteCard[];
@@ -169,6 +171,7 @@ export function cardFor(job: WorkforceOccupation): Card {
       routeCount: routes.length,
       tested: testedFor(job.soc) !== null,
     }),
+    published: publishedFor(job.soc),
     routesIntro:
       routes.length > 0
         ? {

@@ -21,6 +21,7 @@ import { Route as JobSocRouteImport } from './routes/job/$soc'
 import { Route as ReportSlugRouteImport } from './routes/report/$slug'
 import { Route as ResearchIndexRouteImport } from './routes/research/index'
 import { Route as ResearchSlugRouteImport } from './routes/research/$slug'
+import { Route as ApiOccupationsSocRouteImport } from './routes/api/occupations/$soc'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -82,6 +83,11 @@ const ResearchSlugRoute = ResearchSlugRouteImport.update({
   path: '/research/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiOccupationsSocRoute = ApiOccupationsSocRouteImport.update({
+  id: '/api/occupations/$soc',
+  path: '/api/occupations/$soc',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -96,6 +102,7 @@ export interface FileRoutesByFullPath {
   '/report/$slug': typeof ReportSlugRoute
   '/research/$slug': typeof ResearchSlugRoute
   '/research/': typeof ResearchIndexRoute
+  '/api/occupations/$soc': typeof ApiOccupationsSocRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -110,6 +117,7 @@ export interface FileRoutesByTo {
   '/report/$slug': typeof ReportSlugRoute
   '/research/$slug': typeof ResearchSlugRoute
   '/research': typeof ResearchIndexRoute
+  '/api/occupations/$soc': typeof ApiOccupationsSocRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -125,6 +133,7 @@ export interface FileRoutesById {
   '/report/$slug': typeof ReportSlugRoute
   '/research/$slug': typeof ResearchSlugRoute
   '/research/': typeof ResearchIndexRoute
+  '/api/occupations/$soc': typeof ApiOccupationsSocRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -141,6 +150,7 @@ export interface FileRouteTypes {
     | '/report/$slug'
     | '/research/$slug'
     | '/research/'
+    | '/api/occupations/$soc'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -155,6 +165,7 @@ export interface FileRouteTypes {
     | '/report/$slug'
     | '/research/$slug'
     | '/research'
+    | '/api/occupations/$soc'
   id:
     | '__root__'
     | '/'
@@ -169,6 +180,7 @@ export interface FileRouteTypes {
     | '/report/$slug'
     | '/research/$slug'
     | '/research/'
+    | '/api/occupations/$soc'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -184,6 +196,7 @@ export interface RootRouteChildren {
   ReportSlugRoute: typeof ReportSlugRoute
   ResearchSlugRoute: typeof ResearchSlugRoute
   ResearchIndexRoute: typeof ResearchIndexRoute
+  ApiOccupationsSocRoute: typeof ApiOccupationsSocRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -272,6 +285,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResearchSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/occupations/$soc': {
+      id: '/api/occupations/$soc'
+      path: '/api/occupations/$soc'
+      fullPath: '/api/occupations/$soc'
+      preLoaderRoute: typeof ApiOccupationsSocRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -288,6 +308,7 @@ const rootRouteChildren: RootRouteChildren = {
   ReportSlugRoute: ReportSlugRoute,
   ResearchSlugRoute: ResearchSlugRoute,
   ResearchIndexRoute: ResearchIndexRoute,
+  ApiOccupationsSocRoute: ApiOccupationsSocRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

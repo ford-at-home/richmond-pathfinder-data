@@ -482,6 +482,31 @@ export const CLAIMS = {
     priceStatus: "no price",
     reviewMonths: 12,
   },
+  "model.quoted": {
+    label: "REPORTED",
+    basis:
+      "Quoted from the named report. scripts/model/check-quotes.mjs found the sentence word for word in a copy of the report's text, on the stated page, and recorded the text's hash in src/content/data/model/claims.json. The sentence is the publisher's conclusion, not this site's",
+    retrieved: "2027-01-01",
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
+  "model.relation": {
+    label: "MODELLED",
+    basis:
+      "This site's own reading of how two quoted statements relate: whether they count the same people, over the same years, and point the same way. Written by hand from the two reports",
+    retrieved: "2027-01-01",
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
+  "oews.percentiles": {
+    label: "REPORTED",
+    basis:
+      "BLS Occupational Employment and Wage Statistics, May 2025, Richmond metropolitan area: annual pay at the 10th percentile, the median and the 90th percentile",
+    url: "https://www.bls.gov/oes/tables.htm",
+    retrieved: "2027-01-01",
+    priceStatus: "no price",
+    reviewMonths: 12,
+  },
   "stay.developer-studies": {
     label: "REPORTED",
     basis:
