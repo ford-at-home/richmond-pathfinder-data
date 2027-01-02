@@ -56,6 +56,21 @@
       "covers": "Land, water, air, climate, conservation and natural hazards"
     },
     {
+      "id": "research",
+      "name": "Research and science",
+      "covers": "Scientific and technical research: publications, patents, models released, benchmarks' makers, discoveries, and who produces them"
+    },
+    {
+      "id": "policy",
+      "name": "Policy and governance",
+      "covers": "Laws, regulation, government strategy, standards and institutions that govern a field; what governments say and do, apart from what they spend (public-finance)"
+    },
+    {
+      "id": "public-opinion",
+      "name": "Public opinion",
+      "covers": "What surveyed people say they think, feel, trust or expect"
+    },
+    {
       "id": "organization",
       "name": "The publisher itself",
       "covers": "What the publishing organization did, spent, staffed or plans: its own activity, not the region's"
@@ -777,6 +792,371 @@
       "id": "region:yotzov-four-countries",
       "name": "The US, UK, DE and AU, as Yotzov et al. (2026) survey them",
       "definedBy": "AI Index Report 2026, page 221: “6,000 executives (US, UK, DE, AU)”, country codes as printed"
+    },
+    {
+      "id": "region:eu",
+      "name": "European Union",
+      "definedBy": "AI Index Report 2026, page 4, naming the EU AI Act; the member states are not listed"
+    },
+    {
+      "id": "region:us-canada",
+      "name": "The United States and Canada combined",
+      "definedBy": "AI Index Report 2026, page 12: “the U.S. and Canada”, as its AI PhD counts group them"
+    },
+    {
+      "id": "country:CO",
+      "name": "Colombia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:PE",
+      "name": "Peru",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:KE",
+      "name": "Kenya",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:MY",
+      "name": "Malaysia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "region:chegg-15",
+      "name": "The 15 countries of the Chegg Global Student Survey",
+      "definedBy": "AI Index Report 2026, page 303, Figure 7.2.16: Indonesia, Malaysia, Saudi Arabia, Spain, Brazil, South Korea, India, Kenya, Mexico, South Africa, Canada, Australia, Turkey, United States and United Kingdom"
+    },
+    {
+      "id": "region:oecd-ict-sample",
+      "name": "Countries in the OECD data on ICT graduates",
+      "definedBy": "AI Index Report 2026, pages 291, 298 and 301: OECD members and several other countries, without India, China and much of Africa; page 301 names those charted"
+    },
+    {
+      "id": "region:china-beijing-guangdong-hangzhou",
+      "name": "Beijing, Guangdong, and Hangzhou",
+      "definedBy": "Stanford AI Index 2026, page 318: the three areas of China that began requiring AI education in the 2025–26 school year"
+    },
+    {
+      "id": "region:europe-central-asia",
+      "name": "Europe and Central Asia as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, Figures 8.3.1, 8.3.3, 8.3.4 and 8.3.6, pages 333 to 340; its countries are not listed"
+    },
+    {
+      "id": "region:latin-america-caribbean",
+      "name": "Latin America and the Caribbean as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, Figures 8.3.1, 8.3.3, 8.3.4 and 8.3.6, pages 333 to 340; its countries are not listed"
+    },
+    {
+      "id": "region:middle-east-north-africa",
+      "name": "Middle East and North Africa as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, Figures 8.3.1, 8.3.3, 8.3.4 and 8.3.6, pages 333 to 340; its countries are not listed"
+    },
+    {
+      "id": "region:east-asia-pacific",
+      "name": "East Asia and Pacific as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, Figure 8.3.3, page 335; its countries are not listed and the page does not say whether China is included"
+    },
+    {
+      "id": "region:east-asia-pacific-excluding-china",
+      "name": "East Asia and Pacific without China, as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, pages 333 and 336: “excluding China”, which has its own line; on page 340 no China data is shown. Its countries are not listed"
+    },
+    {
+      "id": "region:north-america-ai-index",
+      "name": "North America as the AI Index groups countries",
+      "definedBy": "AI Index Report 2026, Figures 8.3.1 and 8.3.3, pages 333 and 335; its countries are not listed and the United States is not shown apart"
+    },
+    {
+      "id": "region:north-america-excluding-us",
+      "name": "North America without the United States, as the AI Index charts it",
+      "definedBy": "AI Index Report 2026, Figures 8.3.4 and 8.3.6, pages 336 and 340: labeled “North America” with the United States shown apart; page 336 gives Canada the same count of models"
+    },
+    {
+      "id": "region:africa",
+      "name": "Africa",
+      "definedBy": "The African continent; the AI Index Report 2026 does not list its countries"
+    },
+    {
+      "id": "region:g20",
+      "name": "G20 countries",
+      "definedBy": "AI Index Report 2026, page 341: “G20 countries”; the page does not list them or say how the European Union is treated"
+    },
+    {
+      "id": "region:ai-index-europe-contracts",
+      "name": "European countries whose AI-related public contracts the AI Index counts",
+      "definedBy": "AI Index Report 2026, pages 325 and 353: several European countries including the United Kingdom, from public contract data"
+    },
+    {
+      "id": "country:ET",
+      "name": "Ethiopia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:GH",
+      "name": "Ghana",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:NG",
+      "name": "Nigeria",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:LK",
+      "name": "Sri Lanka",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:NP",
+      "name": "Nepal",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:JM",
+      "name": "Jamaica",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:MT",
+      "name": "Malta",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:RU",
+      "name": "Russia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:TH",
+      "name": "Thailand",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "region:ai-index-southeast-asia",
+      "name": "Southeast Asian countries as the AI Index’s public opinion chapter groups them",
+      "definedBy": "AI Index Report 2026, Chapter 9, pages 362 and 364: Malaysia, Thailand, Indonesia and Singapore are the ones named; no full list is given"
+    },
+    {
+      "id": "region:ai-index-north-america-europe",
+      "name": "North America and Europe together, as the AI Index’s public opinion chapter groups them",
+      "definedBy": "AI Index Report 2026, Chapter 9, pages 360, 366, 369 and 370; the countries are not listed"
+    },
+    {
+      "id": "region:ai-index-europe-ipsos",
+      "name": "European countries in the Ipsos AI Monitor, as the AI Index speaks of them",
+      "definedBy": "AI Index Report 2026, page 364: “Several European countries”; not listed, and the examples printed include China"
+    },
+    {
+      "id": "region:ai-index-europe-notable-models",
+      "name": "Europe, as the AI Index groups it when counting notable AI models",
+      "definedBy": "AI Index Report 2026, page 18 (Figure 1.1.2); the countries are not listed"
+    },
+    {
+      "id": "region:us-and-china",
+      "name": "United States and China together",
+      "definedBy": "AI Index Report 2026, pages 15, 24 and 25: the two countries compared in one statement or chart"
+    },
+    {
+      "id": "region:github-europe",
+      "name": "Europe, as the AI Index groups GitHub projects",
+      "definedBy": "AI Index Report 2026, pages 43 to 45, relaying GitHub, 2025; the countries are not listed"
+    },
+    {
+      "id": "region:github-rest-of-world",
+      "name": "The rest of the world in the AI Index’s GitHub charts (outside the United States, Europe, China and India)",
+      "definedBy": "AI Index Report 2026, pages 43 to 45, relaying GitHub, 2025: the group charted beside the United States, Europe, China and India"
+    },
+    {
+      "id": "region:iea-europe",
+      "name": "Europe, as the International Energy Agency’s data center figures group it",
+      "definedBy": "AI Index Report 2026, page 41, relaying International Energy Agency (2025); the countries are not listed"
+    },
+    {
+      "id": "region:iea-asia-excluding-china",
+      "name": "Asia excluding China, as the International Energy Agency’s data center figures group it",
+      "definedBy": "AI Index Report 2026, page 41, relaying International Energy Agency (2025); the countries are not listed"
+    },
+    {
+      "id": "region:ai-index-europe-research",
+      "name": "Europe, as the AI Index’s publication and patent charts group it",
+      "definedBy": "AI Index Report 2026, Chapter 1, pages 51 to 61: charted beside single countries; its countries are not listed. Page 52 charts \"Europe and Central Asia\" separately. For patents, page 387 assigns each to the authority that first granted it, so European patent offices are probably meant"
+    },
+    {
+      "id": "region:ameriflux",
+      "name": "North America as the AmeriFlux network covers it",
+      "definedBy": "AI Index Report 2026, page 247: \"North American network\"; the countries are not listed"
+    },
+    {
+      "id": "region:icos",
+      "name": "Europe as the ICOS network covers it",
+      "definedBy": "AI Index Report 2026, page 247: a European network \"across 12 countries\"; the countries are not listed"
+    },
+    {
+      "id": "region:japanflux",
+      "name": "Japan and East Asia as the JapanFlux dataset covers them",
+      "definedBy": "AI Index Report 2026, page 247: \"Japan and East Asia\"; the countries are not listed"
+    },
+    {
+      "id": "country:KZ",
+      "name": "Kazakhstan",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:PK",
+      "name": "Pakistan",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:YE",
+      "name": "Yemen",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:KW",
+      "name": "Kuwait",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:CM",
+      "name": "Cameroon",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "region:raise-health-europe",
+      "name": "Europe, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-east-asia",
+      "name": "East Asia, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-north-america",
+      "name": "North America, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-south-asia",
+      "name": "South Asia, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-middle-east",
+      "name": "Middle East, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-sub-saharan-africa",
+      "name": "Sub-Saharan Africa, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-southeast-asia",
+      "name": "Southeast Asia, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-north-africa",
+      "name": "North Africa, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-latin-america",
+      "name": "Latin America, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:raise-health-oceania",
+      "name": "Oceania, as RAISE Health counts publications",
+      "definedBy": "AI Index Report 2026, Figure 6.4.5, page 287, relaying RAISE Health; its countries are not listed"
+    },
+    {
+      "id": "region:mckinsey-rai-asia-pacific",
+      "name": "Asia-Pacific without China and with India, as the McKinsey responsible AI survey groups it",
+      "definedBy": "AI Index Report 2026, Figure 3.3.1"
+    },
+    {
+      "id": "region:mckinsey-rai-latin-america",
+      "name": "Latin America as the McKinsey responsible AI survey groups it",
+      "definedBy": "AI Index Report 2026, Figure 3.3.1"
+    },
+    {
+      "id": "region:girai-africa",
+      "name": "Africa, as the Global Index on Responsible AI groups countries",
+      "definedBy": "AI Index Report 2026, Figure 3.7.4, page 157, relaying the Global Index on Responsible AI, 2024; its countries are not listed"
+    },
+    {
+      "id": "region:girai-asia-oceania",
+      "name": "Asia and Oceania, as the Global Index on Responsible AI groups countries",
+      "definedBy": "AI Index Report 2026, Figure 3.7.4, page 157, relaying the Global Index on Responsible AI, 2024; its countries are not listed"
+    },
+    {
+      "id": "region:girai-caribbean",
+      "name": "The Caribbean, as the Global Index on Responsible AI groups countries",
+      "definedBy": "AI Index Report 2026, Figure 3.7.4, page 157, relaying the Global Index on Responsible AI, 2024; its countries are not listed"
+    },
+    {
+      "id": "region:girai-europe",
+      "name": "Europe, as the Global Index on Responsible AI groups countries",
+      "definedBy": "AI Index Report 2026, Figure 3.7.4, page 157, relaying the Global Index on Responsible AI, 2024; its countries are not listed"
+    },
+    {
+      "id": "region:girai-middle-east",
+      "name": "The Middle East, as the Global Index on Responsible AI groups countries",
+      "definedBy": "AI Index Report 2026, Figure 3.7.4, page 157, relaying the Global Index on Responsible AI, 2024; its countries are not listed"
+    },
+    {
+      "id": "region:girai-north-america",
+      "name": "North America, as the Global Index on Responsible AI groups countries",
+      "definedBy": "AI Index Report 2026, Figure 3.7.4, page 157, relaying the Global Index on Responsible AI, 2024; its countries are not listed"
+    },
+    {
+      "id": "region:girai-south-central-america",
+      "name": "South and Central America, as the Global Index on Responsible AI groups countries",
+      "definedBy": "AI Index Report 2026, Figure 3.7.4, page 157, relaying the Global Index on Responsible AI, 2024; its countries are not listed"
+    },
+    {
+      "id": "region:ai-index-central-asia",
+      "name": "Central Asia, as the AI Index describes country maps of responsible AI",
+      "definedBy": "AI Index Report 2026, page 155; its countries are not listed"
+    },
+    {
+      "id": "region:ai-index-europe-rai",
+      "name": "Europe, as the responsible AI chapter of the AI Index uses the word",
+      "definedBy": "AI Index Report 2026, pages 149 and 150: “Europe”, “Western Europe”; its countries are not listed"
+    },
+    {
+      "id": "country:AM",
+      "name": "Armenia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:BH",
+      "name": "Bahrain",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:EG",
+      "name": "Egypt",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:MA",
+      "name": "Morocco",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:TN",
+      "name": "Tunisia",
+      "definedBy": "ISO 3166 country"
+    },
+    {
+      "id": "country:VN",
+      "name": "Vietnam",
+      "definedBy": "ISO 3166 country"
     }
   ],
   "publishers": [

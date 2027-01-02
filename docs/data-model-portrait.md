@@ -199,11 +199,13 @@ Economic Index report, Microsoft's Work Trend Index, and the Economy chapter of
 Stanford's AI Index. The store records 886 links between claims, 47 of them
 contradictions, most of them a report disagreeing with itself.
 
-Update, 2027-01-02: the store holds 5,184 claims, all checked: 4,703 word for
-word against the text and 481, whose words exist only inside pictures, by a
-second reader against the page image (none differed). The appendix to the
-Stanford chapter (pages 396 to 404) is read, adding 186 claims. Links between
-claims: 1,044, of them 56 contradictions.
+Update, 2027-01-02 (later the same day): the Stanford AI Index is now read
+whole, all 425 pages, by 27 readers in four rounds. The store holds 17,985
+claims; 17,984 are checked: 15,283 word for word against the text and 2,701,
+whose words exist only inside pictures, by a second reader against the page
+image. One stays unchecked because a data dot covers a digit. Links between
+claims: 5,118, of them 385 contradictions, nearly all a report disagreeing with
+itself.
 
 This site pins `dist/answers.json`, the small cut of claims that answer a named
 question, not the whole store.

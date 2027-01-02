@@ -90,14 +90,141 @@
     },
     {
       "release": "ai-index-2026",
-      "reading": "part",
+      "reading": "whole",
       "pages": 425,
-      "covers": {
-        "from": 171,
-        "to": 230,
-        "what": "Chapter 4, Economy"
-      },
       "alsoCovers": [
+        {
+          "from": 1,
+          "to": 12,
+          "what": "Front matter and Top Takeaways",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 13,
+          "to": 31,
+          "what": "Chapter 1, Research and Development (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 32,
+          "to": 48,
+          "what": "Chapter 1, Research and Development (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 49,
+          "to": 68,
+          "what": "Chapter 1, Research and Development (third part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 69,
+          "to": 87,
+          "what": "Chapter 2, Technical Performance (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 88,
+          "to": 106,
+          "what": "Chapter 2, Technical Performance (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 107,
+          "to": 125,
+          "what": "Chapter 2, Technical Performance (third part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 126,
+          "to": 140,
+          "what": "Chapter 3, Responsible AI (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 141,
+          "to": 155,
+          "what": "Chapter 3, Responsible AI (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 156,
+          "to": 170,
+          "what": "Chapter 3, Responsible AI (third part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 171,
+          "to": 230,
+          "what": "Chapter 4, Economy",
+          "readBy": "Three Claude Opus subagents (pages 171-190, 191-210, 211-230), from the page text and page images, 2027-01-01; chart pairings checked by script against word positions in the file; highlight-to-body links made by Claude Fable from the readers' reports"
+        },
+        {
+          "from": 231,
+          "to": 242,
+          "what": "Chapter 5, Science (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 243,
+          "to": 254,
+          "what": "Chapter 5, Science (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 255,
+          "to": 269,
+          "what": "Chapter 6, Medicine (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 270,
+          "to": 287,
+          "what": "Chapter 6, Medicine (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 288,
+          "to": 305,
+          "what": "Chapter 7, Education (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 306,
+          "to": 322,
+          "what": "Chapter 7, Education (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 323,
+          "to": 341,
+          "what": "Chapter 8, Policy and Governance (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 342,
+          "to": 359,
+          "what": "Chapter 8, Policy and Governance (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 360,
+          "to": 372,
+          "what": "Chapter 9, Public Opinion (first part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 373,
+          "to": 384,
+          "what": "Chapter 9, Public Opinion (second part)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 385,
+          "to": 395,
+          "what": "Appendix, Chapters 1 to 3",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
         {
           "from": 396,
           "to": 398,
@@ -109,10 +236,702 @@
           "to": 404,
           "what": "Appendix, Chapter 4 Economy (pages 399-404, the rest)",
           "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 405,
+          "to": 425,
+          "what": "Appendix, Chapters 5 to 9",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
         }
       ],
-      "readBy": "Three Claude Opus subagents (pages 171-190, 191-210, 211-230), from the page text and page images, 2027-01-01; chart pairings checked by script against word positions in the file; highlight-to-body links made by Claude Fable from the readers' reports",
+      "readBy": "Twenty-seven Claude Opus subagents, each a run of pages, from the page text and page images, 2027-01-01 and 2027-01-02 (the runs are listed in alsoCovers); picture-only values confirmed by separate Opus second readers against the page images; links between readers' pages made by the readers from the filed claims and applied by the clerk, Claude Fable",
       "pagesRead": [
+        {
+          "page": 1,
+          "claims": 0,
+          "why": "Cover: title, year and logos only."
+        },
+        {
+          "page": 2,
+          "claims": 2
+        },
+        {
+          "page": 3,
+          "claims": 22
+        },
+        {
+          "page": 4,
+          "claims": 34
+        },
+        {
+          "page": 5,
+          "claims": 19
+        },
+        {
+          "page": 6,
+          "claims": 15
+        },
+        {
+          "page": 7,
+          "claims": 6
+        },
+        {
+          "page": 8,
+          "claims": 0,
+          "why": "Contributors by chapter: an acknowledgment that lists names only, with no title, employer or statement of what each did."
+        },
+        {
+          "page": 9,
+          "claims": 8
+        },
+        {
+          "page": 10,
+          "claims": 50
+        },
+        {
+          "page": 11,
+          "claims": 61
+        },
+        {
+          "page": 12,
+          "claims": 32
+        },
+        {
+          "page": 13,
+          "claims": 19
+        },
+        {
+          "page": 14,
+          "claims": 0,
+          "why": "Table of contents for Chapter 1: section titles and page numbers only."
+        },
+        {
+          "page": 15,
+          "claims": 48
+        },
+        {
+          "page": 16,
+          "claims": 13
+        },
+        {
+          "page": 17,
+          "claims": 28
+        },
+        {
+          "page": 18,
+          "claims": 7
+        },
+        {
+          "page": 19,
+          "claims": 21
+        },
+        {
+          "page": 20,
+          "claims": 28
+        },
+        {
+          "page": 21,
+          "claims": 43
+        },
+        {
+          "page": 22,
+          "claims": 84
+        },
+        {
+          "page": 23,
+          "claims": 13
+        },
+        {
+          "page": 24,
+          "claims": 10
+        },
+        {
+          "page": 25,
+          "claims": 8
+        },
+        {
+          "page": 26,
+          "claims": 134
+        },
+        {
+          "page": 27,
+          "claims": 30
+        },
+        {
+          "page": 28,
+          "claims": 11
+        },
+        {
+          "page": 29,
+          "claims": 12
+        },
+        {
+          "page": 30,
+          "claims": 30
+        },
+        {
+          "page": 31,
+          "claims": 84
+        },
+        {
+          "page": 32,
+          "claims": 26
+        },
+        {
+          "page": 33,
+          "claims": 25
+        },
+        {
+          "page": 34,
+          "claims": 22
+        },
+        {
+          "page": 35,
+          "claims": 4
+        },
+        {
+          "page": 36,
+          "claims": 20
+        },
+        {
+          "page": 37,
+          "claims": 55
+        },
+        {
+          "page": 38,
+          "claims": 45
+        },
+        {
+          "page": 39,
+          "claims": 15
+        },
+        {
+          "page": 40,
+          "claims": 16
+        },
+        {
+          "page": 41,
+          "claims": 15
+        },
+        {
+          "page": 42,
+          "claims": 16
+        },
+        {
+          "page": 43,
+          "claims": 14
+        },
+        {
+          "page": 44,
+          "claims": 21
+        },
+        {
+          "page": 45,
+          "claims": 28
+        },
+        {
+          "page": 46,
+          "claims": 114
+        },
+        {
+          "page": 47,
+          "claims": 138
+        },
+        {
+          "page": 48,
+          "claims": 24
+        },
+        {
+          "page": 49,
+          "claims": 24
+        },
+        {
+          "page": 50,
+          "claims": 17
+        },
+        {
+          "page": 51,
+          "claims": 29
+        },
+        {
+          "page": 52,
+          "claims": 21
+        },
+        {
+          "page": 53,
+          "claims": 30
+        },
+        {
+          "page": 54,
+          "claims": 35
+        },
+        {
+          "page": 55,
+          "claims": 54
+        },
+        {
+          "page": 56,
+          "claims": 99
+        },
+        {
+          "page": 57,
+          "claims": 28
+        },
+        {
+          "page": 58,
+          "claims": 14
+        },
+        {
+          "page": 59,
+          "claims": 26
+        },
+        {
+          "page": 60,
+          "claims": 21
+        },
+        {
+          "page": 61,
+          "claims": 25
+        },
+        {
+          "page": 62,
+          "claims": 16
+        },
+        {
+          "page": 63,
+          "claims": 45
+        },
+        {
+          "page": 64,
+          "claims": 25
+        },
+        {
+          "page": 65,
+          "claims": 128
+        },
+        {
+          "page": 66,
+          "claims": 54
+        },
+        {
+          "page": 67,
+          "claims": 316
+        },
+        {
+          "page": 68,
+          "claims": 26
+        },
+        {
+          "page": 69,
+          "claims": 16
+        },
+        {
+          "page": 70,
+          "claims": 0,
+          "why": "Table of contents of Chapter 2."
+        },
+        {
+          "page": 71,
+          "claims": 0,
+          "why": "Table of contents of Chapter 2, continued, with a decorative picture."
+        },
+        {
+          "page": 72,
+          "claims": 45
+        },
+        {
+          "page": 73,
+          "claims": 21
+        },
+        {
+          "page": 74,
+          "claims": 28
+        },
+        {
+          "page": 75,
+          "claims": 15
+        },
+        {
+          "page": 76,
+          "claims": 24
+        },
+        {
+          "page": 77,
+          "claims": 21
+        },
+        {
+          "page": 78,
+          "claims": 35
+        },
+        {
+          "page": 79,
+          "claims": 34
+        },
+        {
+          "page": 80,
+          "claims": 15
+        },
+        {
+          "page": 81,
+          "claims": 30
+        },
+        {
+          "page": 82,
+          "claims": 26
+        },
+        {
+          "page": 83,
+          "claims": 16
+        },
+        {
+          "page": 84,
+          "claims": 37
+        },
+        {
+          "page": 85,
+          "claims": 13
+        },
+        {
+          "page": 86,
+          "claims": 36
+        },
+        {
+          "page": 87,
+          "claims": 28
+        },
+        {
+          "page": 88,
+          "claims": 50
+        },
+        {
+          "page": 89,
+          "claims": 38
+        },
+        {
+          "page": 90,
+          "claims": 18
+        },
+        {
+          "page": 91,
+          "claims": 41
+        },
+        {
+          "page": 92,
+          "claims": 29
+        },
+        {
+          "page": 93,
+          "claims": 20
+        },
+        {
+          "page": 94,
+          "claims": 30
+        },
+        {
+          "page": 95,
+          "claims": 40
+        },
+        {
+          "page": 96,
+          "claims": 42
+        },
+        {
+          "page": 97,
+          "claims": 33
+        },
+        {
+          "page": 98,
+          "claims": 25
+        },
+        {
+          "page": 99,
+          "claims": 66
+        },
+        {
+          "page": 100,
+          "claims": 17
+        },
+        {
+          "page": 101,
+          "claims": 30
+        },
+        {
+          "page": 102,
+          "claims": 24
+        },
+        {
+          "page": 103,
+          "claims": 22
+        },
+        {
+          "page": 104,
+          "claims": 34
+        },
+        {
+          "page": 105,
+          "claims": 14
+        },
+        {
+          "page": 106,
+          "claims": 26
+        },
+        {
+          "page": 107,
+          "claims": 26
+        },
+        {
+          "page": 108,
+          "claims": 27
+        },
+        {
+          "page": 109,
+          "claims": 26
+        },
+        {
+          "page": 110,
+          "claims": 30
+        },
+        {
+          "page": 111,
+          "claims": 25
+        },
+        {
+          "page": 112,
+          "claims": 15
+        },
+        {
+          "page": 113,
+          "claims": 24
+        },
+        {
+          "page": 114,
+          "claims": 15
+        },
+        {
+          "page": 115,
+          "claims": 34
+        },
+        {
+          "page": 116,
+          "claims": 20
+        },
+        {
+          "page": 117,
+          "claims": 36
+        },
+        {
+          "page": 118,
+          "claims": 58
+        },
+        {
+          "page": 119,
+          "claims": 76
+        },
+        {
+          "page": 120,
+          "claims": 20
+        },
+        {
+          "page": 121,
+          "claims": 28
+        },
+        {
+          "page": 122,
+          "claims": 19
+        },
+        {
+          "page": 123,
+          "claims": 38
+        },
+        {
+          "page": 124,
+          "claims": 22
+        },
+        {
+          "page": 125,
+          "claims": 36
+        },
+        {
+          "page": 126,
+          "claims": 17
+        },
+        {
+          "page": 127,
+          "claims": 0,
+          "why": "Chapter contents page: section titles and page numbers only."
+        },
+        {
+          "page": 128,
+          "claims": 50
+        },
+        {
+          "page": 129,
+          "claims": 18
+        },
+        {
+          "page": 130,
+          "claims": 18
+        },
+        {
+          "page": 131,
+          "claims": 18
+        },
+        {
+          "page": 132,
+          "claims": 24
+        },
+        {
+          "page": 133,
+          "claims": 17
+        },
+        {
+          "page": 134,
+          "claims": 28
+        },
+        {
+          "page": 135,
+          "claims": 63
+        },
+        {
+          "page": 136,
+          "claims": 44
+        },
+        {
+          "page": 137,
+          "claims": 37
+        },
+        {
+          "page": 138,
+          "claims": 365
+        },
+        {
+          "page": 139,
+          "claims": 25
+        },
+        {
+          "page": 140,
+          "claims": 33
+        },
+        {
+          "page": 141,
+          "claims": 68
+        },
+        {
+          "page": 142,
+          "claims": 98
+        },
+        {
+          "page": 143,
+          "claims": 54
+        },
+        {
+          "page": 144,
+          "claims": 49
+        },
+        {
+          "page": 145,
+          "claims": 35
+        },
+        {
+          "page": 146,
+          "claims": 36
+        },
+        {
+          "page": 147,
+          "claims": 36
+        },
+        {
+          "page": 148,
+          "claims": 40
+        },
+        {
+          "page": 149,
+          "claims": 33
+        },
+        {
+          "page": 150,
+          "claims": 16
+        },
+        {
+          "page": 151,
+          "claims": 18
+        },
+        {
+          "page": 152,
+          "claims": 61
+        },
+        {
+          "page": 153,
+          "claims": 22
+        },
+        {
+          "page": 154,
+          "claims": 13
+        },
+        {
+          "page": 155,
+          "claims": 23
+        },
+        {
+          "page": 156,
+          "claims": 28
+        },
+        {
+          "page": 157,
+          "claims": 24
+        },
+        {
+          "page": 158,
+          "claims": 52
+        },
+        {
+          "page": 159,
+          "claims": 50
+        },
+        {
+          "page": 160,
+          "claims": 42
+        },
+        {
+          "page": 161,
+          "claims": 36
+        },
+        {
+          "page": 162,
+          "claims": 33
+        },
+        {
+          "page": 163,
+          "claims": 60
+        },
+        {
+          "page": 164,
+          "claims": 255
+        },
+        {
+          "page": 165,
+          "claims": 27
+        },
+        {
+          "page": 166,
+          "claims": 50
+        },
+        {
+          "page": 167,
+          "claims": 27
+        },
+        {
+          "page": 168,
+          "claims": 23
+        },
+        {
+          "page": 169,
+          "claims": 10
+        },
+        {
+          "page": 170,
+          "claims": 44
+        },
         {
           "page": 171,
           "claims": 15
@@ -355,6 +1174,675 @@
           "claims": 38
         },
         {
+          "page": 231,
+          "claims": 10
+        },
+        {
+          "page": 232,
+          "claims": 0,
+          "why": "Table of contents of the chapter; no assertions."
+        },
+        {
+          "page": 233,
+          "claims": 42
+        },
+        {
+          "page": 234,
+          "claims": 33
+        },
+        {
+          "page": 235,
+          "claims": 15
+        },
+        {
+          "page": 236,
+          "claims": 13
+        },
+        {
+          "page": 237,
+          "claims": 29
+        },
+        {
+          "page": 238,
+          "claims": 42
+        },
+        {
+          "page": 239,
+          "claims": 34
+        },
+        {
+          "page": 240,
+          "claims": 42
+        },
+        {
+          "page": 241,
+          "claims": 42
+        },
+        {
+          "page": 242,
+          "claims": 22
+        },
+        {
+          "page": 243,
+          "claims": 26
+        },
+        {
+          "page": 244,
+          "claims": 33
+        },
+        {
+          "page": 245,
+          "claims": 40
+        },
+        {
+          "page": 246,
+          "claims": 27
+        },
+        {
+          "page": 247,
+          "claims": 34
+        },
+        {
+          "page": 248,
+          "claims": 31
+        },
+        {
+          "page": 249,
+          "claims": 43
+        },
+        {
+          "page": 250,
+          "claims": 31
+        },
+        {
+          "page": 251,
+          "claims": 15
+        },
+        {
+          "page": 252,
+          "claims": 33
+        },
+        {
+          "page": 253,
+          "claims": 24
+        },
+        {
+          "page": 254,
+          "claims": 91
+        },
+        {
+          "page": 255,
+          "claims": 14
+        },
+        {
+          "page": 256,
+          "claims": 0,
+          "why": "The chapter’s table of contents: headings and page numbers only."
+        },
+        {
+          "page": 257,
+          "claims": 41
+        },
+        {
+          "page": 258,
+          "claims": 31
+        },
+        {
+          "page": 259,
+          "claims": 27
+        },
+        {
+          "page": 260,
+          "claims": 25
+        },
+        {
+          "page": 261,
+          "claims": 26
+        },
+        {
+          "page": 262,
+          "claims": 31
+        },
+        {
+          "page": 263,
+          "claims": 26
+        },
+        {
+          "page": 264,
+          "claims": 27
+        },
+        {
+          "page": 265,
+          "claims": 35
+        },
+        {
+          "page": 266,
+          "claims": 14
+        },
+        {
+          "page": 267,
+          "claims": 11
+        },
+        {
+          "page": 268,
+          "claims": 14
+        },
+        {
+          "page": 269,
+          "claims": 14
+        },
+        {
+          "page": 270,
+          "claims": 23
+        },
+        {
+          "page": 271,
+          "claims": 23
+        },
+        {
+          "page": 272,
+          "claims": 33
+        },
+        {
+          "page": 273,
+          "claims": 21
+        },
+        {
+          "page": 274,
+          "claims": 70
+        },
+        {
+          "page": 275,
+          "claims": 30
+        },
+        {
+          "page": 276,
+          "claims": 38
+        },
+        {
+          "page": 277,
+          "claims": 46
+        },
+        {
+          "page": 278,
+          "claims": 31
+        },
+        {
+          "page": 279,
+          "claims": 25
+        },
+        {
+          "page": 280,
+          "claims": 18
+        },
+        {
+          "page": 281,
+          "claims": 16
+        },
+        {
+          "page": 282,
+          "claims": 23
+        },
+        {
+          "page": 283,
+          "claims": 73
+        },
+        {
+          "page": 284,
+          "claims": 24
+        },
+        {
+          "page": 285,
+          "claims": 22
+        },
+        {
+          "page": 286,
+          "claims": 22
+        },
+        {
+          "page": 287,
+          "claims": 42
+        },
+        {
+          "page": 288,
+          "claims": 13
+        },
+        {
+          "page": 289,
+          "claims": 0,
+          "why": "Table of contents of the chapter; no assertions."
+        },
+        {
+          "page": 290,
+          "claims": 29
+        },
+        {
+          "page": 291,
+          "claims": 22
+        },
+        {
+          "page": 292,
+          "claims": 25
+        },
+        {
+          "page": 293,
+          "claims": 32
+        },
+        {
+          "page": 294,
+          "claims": 20
+        },
+        {
+          "page": 295,
+          "claims": 32
+        },
+        {
+          "page": 296,
+          "claims": 40
+        },
+        {
+          "page": 297,
+          "claims": 30
+        },
+        {
+          "page": 298,
+          "claims": 71
+        },
+        {
+          "page": 299,
+          "claims": 62
+        },
+        {
+          "page": 300,
+          "claims": 74
+        },
+        {
+          "page": 301,
+          "claims": 175
+        },
+        {
+          "page": 302,
+          "claims": 33
+        },
+        {
+          "page": 303,
+          "claims": 65
+        },
+        {
+          "page": 304,
+          "claims": 35
+        },
+        {
+          "page": 305,
+          "claims": 21
+        },
+        {
+          "page": 306,
+          "claims": 122
+        },
+        {
+          "page": 307,
+          "claims": 31
+        },
+        {
+          "page": 308,
+          "claims": 40
+        },
+        {
+          "page": 309,
+          "claims": 103
+        },
+        {
+          "page": 310,
+          "claims": 27
+        },
+        {
+          "page": 311,
+          "claims": 27
+        },
+        {
+          "page": 312,
+          "claims": 29
+        },
+        {
+          "page": 313,
+          "claims": 12
+        },
+        {
+          "page": 314,
+          "claims": 32
+        },
+        {
+          "page": 315,
+          "claims": 67
+        },
+        {
+          "page": 316,
+          "claims": 44
+        },
+        {
+          "page": 317,
+          "claims": 13
+        },
+        {
+          "page": 318,
+          "claims": 24
+        },
+        {
+          "page": 319,
+          "claims": 32
+        },
+        {
+          "page": 320,
+          "claims": 43
+        },
+        {
+          "page": 321,
+          "claims": 97
+        },
+        {
+          "page": 322,
+          "claims": 11
+        },
+        {
+          "page": 323,
+          "claims": 10
+        },
+        {
+          "page": 324,
+          "claims": 0,
+          "why": "Table of contents of Chapter 8: section titles and page numbers only."
+        },
+        {
+          "page": 325,
+          "claims": 38
+        },
+        {
+          "page": 326,
+          "claims": 12
+        },
+        {
+          "page": 327,
+          "claims": 12
+        },
+        {
+          "page": 328,
+          "claims": 11
+        },
+        {
+          "page": 329,
+          "claims": 8
+        },
+        {
+          "page": 330,
+          "claims": 11
+        },
+        {
+          "page": 331,
+          "claims": 27
+        },
+        {
+          "page": 332,
+          "claims": 9
+        },
+        {
+          "page": 333,
+          "claims": 34
+        },
+        {
+          "page": 334,
+          "claims": 24
+        },
+        {
+          "page": 335,
+          "claims": 14
+        },
+        {
+          "page": 336,
+          "claims": 40
+        },
+        {
+          "page": 337,
+          "claims": 8
+        },
+        {
+          "page": 338,
+          "claims": 5
+        },
+        {
+          "page": 339,
+          "claims": 18
+        },
+        {
+          "page": 340,
+          "claims": 18
+        },
+        {
+          "page": 341,
+          "claims": 20
+        },
+        {
+          "page": 342,
+          "claims": 23
+        },
+        {
+          "page": 343,
+          "claims": 18
+        },
+        {
+          "page": 344,
+          "claims": 31
+        },
+        {
+          "page": 345,
+          "claims": 60
+        },
+        {
+          "page": 346,
+          "claims": 40
+        },
+        {
+          "page": 347,
+          "claims": 35
+        },
+        {
+          "page": 348,
+          "claims": 39
+        },
+        {
+          "page": 349,
+          "claims": 12
+        },
+        {
+          "page": 350,
+          "claims": 136
+        },
+        {
+          "page": 351,
+          "claims": 23
+        },
+        {
+          "page": 352,
+          "claims": 9
+        },
+        {
+          "page": 353,
+          "claims": 31
+        },
+        {
+          "page": 354,
+          "claims": 31
+        },
+        {
+          "page": 355,
+          "claims": 82
+        },
+        {
+          "page": 356,
+          "claims": 74
+        },
+        {
+          "page": 357,
+          "claims": 24
+        },
+        {
+          "page": 358,
+          "claims": 52
+        },
+        {
+          "page": 359,
+          "claims": 28
+        },
+        {
+          "page": 360,
+          "claims": 10
+        },
+        {
+          "page": 361,
+          "claims": 0,
+          "why": "Table of contents only."
+        },
+        {
+          "page": 362,
+          "claims": 53
+        },
+        {
+          "page": 363,
+          "claims": 51
+        },
+        {
+          "page": 364,
+          "claims": 45
+        },
+        {
+          "page": 365,
+          "claims": 518
+        },
+        {
+          "page": 366,
+          "claims": 17
+        },
+        {
+          "page": 367,
+          "claims": 246
+        },
+        {
+          "page": 368,
+          "claims": 63
+        },
+        {
+          "page": 369,
+          "claims": 8
+        },
+        {
+          "page": 370,
+          "claims": 25
+        },
+        {
+          "page": 371,
+          "claims": 12
+        },
+        {
+          "page": 372,
+          "claims": 40
+        },
+        {
+          "page": 373,
+          "claims": 60
+        },
+        {
+          "page": 374,
+          "claims": 26
+        },
+        {
+          "page": 375,
+          "claims": 31
+        },
+        {
+          "page": 376,
+          "claims": 13
+        },
+        {
+          "page": 377,
+          "claims": 83
+        },
+        {
+          "page": 378,
+          "claims": 25
+        },
+        {
+          "page": 379,
+          "claims": 150
+        },
+        {
+          "page": 380,
+          "claims": 44
+        },
+        {
+          "page": 381,
+          "claims": 132
+        },
+        {
+          "page": 382,
+          "claims": 107
+        },
+        {
+          "page": 383,
+          "claims": 123
+        },
+        {
+          "page": 384,
+          "claims": 84
+        },
+        {
+          "page": 385,
+          "claims": 35
+        },
+        {
+          "page": 386,
+          "claims": 58
+        },
+        {
+          "page": 387,
+          "claims": 35
+        },
+        {
+          "page": 388,
+          "claims": 37
+        },
+        {
+          "page": 389,
+          "claims": 26
+        },
+        {
+          "page": 390,
+          "claims": 5
+        },
+        {
+          "page": 391,
+          "claims": 0,
+          "why": "Only the Works Cited list for Chapter 2, which starts on page 390 and ends on page 392: references, with no statement of the report's own."
+        },
+        {
+          "page": 392,
+          "claims": 0,
+          "why": "Only the last four entries of the Works Cited list for Chapter 2; the rest of the page is blank."
+        },
+        {
+          "page": 393,
+          "claims": 9
+        },
+        {
+          "page": 394,
+          "claims": 0,
+          "why": "Only the Works Cited list for Chapter 3, which starts on page 393: references, with no statement of the report's own."
+        },
+        {
+          "page": 395,
+          "claims": 0,
+          "why": "Only the end of the Works Cited list for Chapter 3. Page 396 opens the appendix for Chapter 4."
+        },
+        {
           "page": 396,
           "claims": 37
         },
@@ -390,6 +1878,101 @@
           "page": 404,
           "claims": 0,
           "why": "Only the end of the Works Cited list for Chapter 4, which starts on page 403: references, with no statement of the report's own. The Economy appendix ends here; page 405 opens Chapter 5."
+        },
+        {
+          "page": 405,
+          "claims": 6
+        },
+        {
+          "page": 406,
+          "claims": 0,
+          "why": "Works cited for Chapter 5, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 407,
+          "claims": 0,
+          "why": "Works cited for Chapter 5, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 408,
+          "claims": 0,
+          "why": "Works cited for Chapter 5, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 409,
+          "claims": 0,
+          "why": "Works cited for Chapter 5, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 410,
+          "claims": 20
+        },
+        {
+          "page": 411,
+          "claims": 4
+        },
+        {
+          "page": 412,
+          "claims": 7
+        },
+        {
+          "page": 413,
+          "claims": 10
+        },
+        {
+          "page": 414,
+          "claims": 0,
+          "why": "Works cited for Chapter 6, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 415,
+          "claims": 0,
+          "why": "Works cited for Chapter 6, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 416,
+          "claims": 0,
+          "why": "Works cited for Chapter 6, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 417,
+          "claims": 0,
+          "why": "Works cited for Chapter 6, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 418,
+          "claims": 0,
+          "why": "Works cited for Chapter 6, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 419,
+          "claims": 14
+        },
+        {
+          "page": 420,
+          "claims": 0,
+          "why": "Works cited for Chapter 7, continued. A list of sources, not recorded as claims."
+        },
+        {
+          "page": 421,
+          "claims": 17
+        },
+        {
+          "page": 422,
+          "claims": 37
+        },
+        {
+          "page": 423,
+          "claims": 10
+        },
+        {
+          "page": 424,
+          "claims": 2
+        },
+        {
+          "page": 425,
+          "claims": 0,
+          "why": "The end of the works cited for Chapter 9, and the last page of the report. A list of sources, not recorded as claims."
         }
       ]
     },
