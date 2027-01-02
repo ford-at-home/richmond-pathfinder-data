@@ -1,9 +1,9 @@
 {
   "store": "ford-at-home/regional-economic-data",
-  "ref": "9d51279a93230902961ccfbf7a9a77edb0de8950",
+  "ref": "1d08c761c6d09d15b6e5c95ec14b642d368e5c5c",
   "files": {
     "registry.json": "d420e845a7f12f9c03db97c34e23ac3afcccc7ad18d6382d9cdcd6c2ab19c0a0",
     "observations.json": "ec15802895a11e498fd98114159c3cfa6aa8ed3c17226bcf8fdd9af2854ad5e5",
-    "answers.json": "287bf1e2b2f4476e1b03449230f1705aea6a184a107bdabd8e17778481decab4"
+    "answers.json": "b36669ab95807da77c73459bfcc7e09101a10792b7c063e260a0eb425f72cb7b"
   }
 }

@@ -97,6 +97,20 @@
         "to": 230,
         "what": "Chapter 4, Economy"
       },
+      "alsoCovers": [
+        {
+          "from": 396,
+          "to": 398,
+          "what": "Appendix, Chapter 4 Economy (pages 396-398)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        },
+        {
+          "from": 399,
+          "to": 404,
+          "what": "Appendix, Chapter 4 Economy (pages 399-404, the rest)",
+          "readBy": "Claude Opus subagent, from the page text and page images, 2027-01-02"
+        }
+      ],
       "readBy": "Three Claude Opus subagents (pages 171-190, 191-210, 211-230), from the page text and page images, 2027-01-01; chart pairings checked by script against word positions in the file; highlight-to-body links made by Claude Fable from the readers' reports",
       "pagesRead": [
         {
@@ -339,6 +353,43 @@
         {
           "page": 230,
           "claims": 38
+        },
+        {
+          "page": 396,
+          "claims": 37
+        },
+        {
+          "page": 397,
+          "claims": 31
+        },
+        {
+          "page": 398,
+          "claims": 6
+        },
+        {
+          "page": 399,
+          "claims": 27
+        },
+        {
+          "page": 400,
+          "claims": 22
+        },
+        {
+          "page": 401,
+          "claims": 27
+        },
+        {
+          "page": 402,
+          "claims": 31
+        },
+        {
+          "page": 403,
+          "claims": 5
+        },
+        {
+          "page": 404,
+          "claims": 0,
+          "why": "Only the end of the Works Cited list for Chapter 4, which starts on page 403: references, with no statement of the report's own. The Economy appendix ends here; page 405 opens Chapter 5."
         }
       ]
     },
@@ -1034,9 +1085,13 @@
           "note": "This is the top of Stanford's range."
         }
       ],
-      "standing": "proposed",
+      "standing": "checked",
       "kind": "finding",
-      "domain": "technology"
+      "domain": "technology",
+      "check": {
+        "on": "2027-01-02",
+        "textSha256": "28f535ba721de6ab449cc225008665f62bc5fd4538406c9ff639f33335670e78"
+      }
     },
     {
       "id": "metr-slower",

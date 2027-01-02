@@ -85,7 +85,7 @@ export type ReportClaim = {
   cites: string[];
   relations: Relation[];
   standing: "proposed" | "checked";
-  check?: { on: string; textSha256: string };
+  check?: { on: string; textSha256?: string; against?: string; by?: string };
 };
 export type Question = { id: string; text: string };
 

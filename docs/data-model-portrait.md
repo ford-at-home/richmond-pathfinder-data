@@ -119,9 +119,9 @@ holds before it is widened.
   pointing at a release with the file's hash.
 - **Claims:** `claims/claims.json` in the store holds ten quoted conclusions
   on two questions. The store's `claims/check.py` found nine word for word in
-  the report texts, on the stated pages. The tenth (Cui and co-authors) is left
-  "proposed" because the journal refused automated reading; it is in the data
-  and not on the page.
+  the report texts, on the stated pages. The tenth (Cui and co-authors) was
+  left "proposed" until 2027-01-02, when its quote was found in the journal's
+  abstract; it is now checked and on the page.
 - **One address:** `/api/occupations/15-1252` returns all of it, with the
   source written on every row. Any other code answers 404.
 - **On the site:** the job page carries "What published reports say about this
@@ -198,6 +198,12 @@ Barometer (from text alone; the publisher blocks the file), Anthropic's December
 Economic Index report, Microsoft's Work Trend Index, and the Economy chapter of
 Stanford's AI Index. The store records 886 links between claims, 47 of them
 contradictions, most of them a report disagreeing with itself.
+
+Update, 2027-01-02: the store holds 5,184 claims, all checked: 4,703 word for
+word against the text and 481, whose words exist only inside pictures, by a
+second reader against the page image (none differed). The appendix to the
+Stanford chapter (pages 396 to 404) is read, adding 186 claims. Links between
+claims: 1,044, of them 56 contradictions.
 
 This site pins `dist/answers.json`, the small cut of claims that answer a named
 question, not the whole store.

@@ -115,7 +115,7 @@ describe("claims", () => {
       if (c.standing === "checked") expect(c.check?.textSha256, c.id).toMatch(/^[0-9a-f]{64}$/);
       else expect(c.check, c.id).toBeUndefined();
     }
-    expect(answers.filter((c) => c.standing === "checked")).toHaveLength(9);
+    expect(answers.filter((c) => c.standing === "checked")).toHaveLength(10);
     // The site pins only the store's answers file, so every claim here answers a question or is pointed to by one.
     expect(reportClaims.length).toBeGreaterThanOrEqual(answers.length);
   });
@@ -151,8 +151,9 @@ describe("one occupation, served whole", () => {
   it("puts only checked quotations on the job page", () => {
     const card = cardFor(occupationBySoc("15-1252")!);
     const shown = card.published!.questions.flatMap((q) => q.claims);
-    expect(shown).toHaveLength(9);
-    expect(shown.some((c) => c.id === "cui-three-experiments")).toBe(false);
+    expect(shown).toHaveLength(10);
+    // Checked since 2027-01-02, against the journal's abstract.
+    expect(shown.some((c) => c.id === "cui-three-experiments")).toBe(true);
     expect(cardFor(occupationBySoc("43-4051")!).published).toBeNull();
   });
 });
